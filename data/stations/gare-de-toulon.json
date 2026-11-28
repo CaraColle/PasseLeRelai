@@ -279,7 +279,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-27T13:55:06Z",
+      "timestamp_osm_base": "2026-07-28T02:16:18Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -300,25 +300,11 @@
         "tags": {
           "check_date": "2026-07-15",
           "check_date:opening_hours": "2026-07-15",
-          "contact:city": "Toulon",
-          "contact:facebook": "https://www.facebook.com/librairie.charlemagne",
-          "contact:housenumber": "50",
-          "contact:instagram": "https://www.instagram.com/librairies_charlemagne/",
-          "contact:phone": "+33 4 94 62 22 88",
-          "contact:postcode": "83000",
-          "contact:street": "Boulevard de Strasbourg",
-          "contact:website": "https://www.librairiecharlemagne.com/",
-          "contact:youtube": "https://www.youtube.com/channel/UCedm8Wv7XktaJNMFBIAGB3w",
-          "delivery": "yes",
           "name": "Charlemagne",
           "opening_hours": "Mo-Sa 09:00-19:00",
-          "payment:contactless": "yes",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "payment:mastercard": "yes",
-          "ref:FR:SIRET": "65950183700010",
           "shop": "books",
-          "wheelchair": "yes"
+          "website": "https://www.librairiecharlemagne.com/",
+          "wheelchair": "limited"
         }
       },
       {
@@ -327,15 +313,9 @@
         "lat": 43.1305517,
         "lon": 5.9264531,
         "tags": {
-          "addr:housenumber": "75",
-          "addr:street": "Avenue Émile Vincent",
           "name": "Mille et un Delices",
           "opening_hours": "Tu-Su 05:00-20:00",
-          "ref:FR:NAF": "10.71C",
-          "ref:FR:SIREN": "828866772",
-          "ref:FR:SIRET": "82886677200019",
-          "shop": "bakery",
-          "source": "INSEE - 2026-09"
+          "shop": "bakery"
         }
       },
       {
@@ -383,11 +363,8 @@
           "name": "La cerise sur le gateau",
           "opening_hours": "Mo-Sa 07:30-19:15",
           "outdoor_seating": "no",
-          "ref:FR:NAF": "10.71C",
-          "ref:FR:SIREN": "789156684",
           "ref:FR:SIRET": "78915668400027",
           "shop": "bakery",
-          "source": "INSEE - 2026-09",
           "takeaway": "only",
           "wheelchair": "yes"
         }
@@ -406,11 +383,7 @@
           "opening_hours": "Tu-Sa 10:00-18:00 ; Mo 11:00-16:00",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
-          "ref:FR:NAF": "47.61Z",
-          "ref:FR:SIREN": "933314338",
-          "ref:FR:SIRET": "93331433800023",
           "shop": "books",
-          "source": "INSEE - 2026-09",
           "wheelchair": "yes"
         }
       },
@@ -452,11 +425,21 @@
           "check_date": "2025-07-22",
           "mapillary": "840219253513525",
           "name": "La Mie Câline",
-          "opening_hours": "Mo-Su 06:30-19:30",
-          "phone": "+33 4 94 02 95 23",
           "ref:FR:SIRET": "83159914700020",
           "shop": "bakery",
           "website": "https://www.lamiecaline.com/boutiques/toulon/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2949212979,
+        "lat": 43.1225582,
+        "lon": 5.932507,
+        "tags": {
+          "check_date": "2023-04-07",
+          "name": "Péchés Gourmands",
+          "opening_hours": "Mo-Sa 10:00-13:30,14:00-18:00",
+          "shop": "bakery"
         }
       },
       {
@@ -465,13 +448,8 @@
         "lat": 43.1200879,
         "lon": 5.9342649,
         "tags": {
-          "addr:housenumber": "2",
-          "addr:street": "Place Louis Blanc",
           "name": "Les petites dorures",
-          "ref:FR:NAF": "10.71C",
-          "ref:FR:SIRET": "91396822800027",
-          "shop": "bakery",
-          "source": "INSEE - 2026-09"
+          "shop": "bakery"
         }
       },
       {
@@ -528,15 +506,9 @@
         "lat": 43.112642,
         "lon": 5.9391871,
         "tags": {
-          "addr:housenumber": "6",
-          "addr:street": "Rue Muiron",
           "name": "Maison Sarroche",
           "phone": "+33494912495",
-          "ref:FR:NAF": "10.71C",
-          "ref:FR:SIREN": "751584137",
-          "ref:FR:SIRET": "75158413700028",
-          "shop": "bakery",
-          "source": "INSEE - 2026-09"
+          "shop": "bakery"
         }
       },
       {
@@ -634,13 +606,13 @@
           "brand:wikidata": "Q7937525",
           "brand:wikipedia": "en:Vival (shop)",
           "name": "Vival",
-          "opening_hours": "Mo-Sa 08:00-19:30; Su 08:30-12:30",
+          "opening_hours": "Mo-Sa 08:00-19:30",
           "payment:cash": "yes",
           "payment:credit_cards": "yes",
           "phone": "+33 9 83 32 66 70",
           "post_office": "post_partner",
           "shop": "convenience",
-          "website": "https://vival.casino.fr/stores/e3335/toulon-4-avenue-louis-bozzo"
+          "website": "https://magasins.vival.fr/fr/vival-toulon-bozzo"
         }
       },
       {
@@ -687,8 +659,6 @@
           "brand:wikidata": "Q2529029",
           "name": "Utile",
           "opening_hours": "Mo-Sa 07:30-20:30; Su 09:00-13:00",
-          "ref:FR:NAF": "47.11C",
-          "ref:FR:SIREN": "573750619",
           "ref:FR:SIRET": "57375061900153",
           "shop": "convenience",
           "website": "https://www.capsud-utile.fr/magasin-utile-toulon-strasbourg-m121.php"
@@ -706,8 +676,6 @@
           "brand:wikidata": "Q2529029",
           "name": "Utile",
           "opening_hours": "Mo-Sa 08:00-19:30; Su 08:15-13:00",
-          "ref:FR:NAF": "47.11C",
-          "ref:FR:SIREN": "573750619",
           "ref:FR:SIRET": "57375061901276",
           "shop": "convenience",
           "website": "https://www.capsud-utile.fr/magasin-utile-toulon-lafayette-m109.php"
@@ -745,9 +713,6 @@
           "brand": "Utile",
           "brand:wikidata": "Q2529029",
           "name": "Utile",
-          "ref:FR:NAF": "47.11C",
-          "ref:FR:SIREN": "573750619",
-          "ref:FR:SIRET": "57375061902829",
           "shop": "convenience"
         }
       },
@@ -817,10 +782,7 @@
           "brand:wikidata": "Q2925606",
           "check_date": "2025-11-26",
           "name": "Brioche Dorée",
-          "opening_hours": "Mo-Sa 07:00-18:30",
-          "phone": "+33 4 94 62 94 42",
-          "shop": "bakery",
-          "website": "https://www.briochedoree.fr/"
+          "shop": "bakery"
         }
       },
       {
@@ -877,10 +839,8 @@
         "lat": 43.1219587,
         "lon": 5.9336185,
         "tags": {
-          "check_date": "2026-08-31",
-          "check_date:opening_hours": "2026-08-31",
+          "check_date": "2025-11-20",
           "name": "Bouquinerie",
-          "opening_hours": "Tu-Fr 11:00-18:30; Sa 10:00-18:30",
           "shop": "books"
         }
       },
@@ -904,7 +864,6 @@
         "lat": 43.1246174,
         "lon": 5.9302128,
         "tags": {
-          "check_date": "2026-08-25",
           "name": "Les Kiosques",
           "shop": "books"
         }
@@ -926,16 +885,11 @@
         "lat": 43.1244635,
         "lon": 5.9328793,
         "tags": {
-          "addr:housenumber": "6",
-          "addr:street": "Rue Molière",
           "name": "Les Vieux Ordinaires",
           "opening_hours": "Tu-Sa 14:30-17:30",
           "phone": "+33 4 94 89 59 24",
-          "ref:FR:NAF": "47.61Z",
-          "ref:FR:SIREN": "394077614",
           "ref:FR:SIRET": "39407761400037",
-          "shop": "books",
-          "source": "INSEE - 2026-09"
+          "shop": "books"
         }
       },
       {
@@ -970,10 +924,8 @@
           "addr:street": "Avenue Vauban",
           "name": "La Tarte Tropezienne",
           "opening_hours": "Mo-Su,PH 06:30-20:00",
-          "ref:FR:NAF": "10.71C",
           "ref:FR:SIRET": "39474770300269",
           "shop": "bakery",
-          "source": "INSEE - 2026-09",
           "website": "https://www.latartetropezienne.fr/magasins-details?magasin=29"
         }
       },
@@ -1044,15 +996,10 @@
         "lat": 43.1213713,
         "lon": 5.9312528,
         "tags": {
-          "addr:housenumber": "6",
-          "addr:street": "Place Gambetta",
           "name": "Inter Market",
           "opening_hours": "PH,Mo-Su 10:00-21:00",
-          "ref:FR:NAF": "47.11B",
-          "ref:FR:SIREN": "792963621",
           "ref:FR:SIRET": "79296362100018",
-          "shop": "convenience",
-          "source": "INSEE - 2026-09"
+          "shop": "convenience"
         }
       },
       {
@@ -1185,19 +1132,13 @@
           "lon": 5.9286493
         },
         "tags": {
-          "addr:housenumber": "6",
-          "addr:street": "Place d'Armes",
           "building": "yes",
-          "check_date": "2026-09-01",
           "indoor_seating": "yes",
           "name": "L'Atelier Original",
           "opening_hours": "Mo-Sa 05:30-19:30",
           "outdoor_seating": "yes",
-          "ref:FR:NAF": "10.71C",
-          "ref:FR:SIREN": "848749479",
-          "ref:FR:SIRET": "84874947900012",
           "shop": "bakery",
-          "source": "INSEE - 2026-09"
+          "source": "survey (2013-04)+cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2012"
         }
       },
       {
@@ -1227,6 +1168,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-27T13:29:16.707Z",
+  "fetchedAt": "2026-11-28T12:42:33.393Z",
   "staleDataWarning": true
 }

@@ -311,7 +311,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-27T13:28:35Z",
+      "timestamp_osm_base": "2026-11-28T12:42:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1055,12 +1055,16 @@
         "lat": 48.894693,
         "lon": 2.34111,
         "tags": {
-          "addr:housenumber": "44",
-          "addr:street": "Rue du Poteau",
-          "check_date": "2024-10-27",
-          "name": "L'humeur Vagabonde",
-          "opening_hours": "Tu-Sa 10:00-19:30; Su 10:30-13:00",
+          "check_date": "2026-11-28",
+          "check_date:opening_hours": "2026-11-28",
+          "contact:facebook": "https://www.facebook.com/LHumeurVagabonde",
+          "contact:housenumber": "44",
+          "contact:street": "Rue du Poteau",
+          "name": "L'Humeur Vagabonde",
+          "opening_hours": "Mo 14:00-19:30; Tu-Sa 10:00-19:30; Su 10:00-13:00",
           "phone": "+33 1 42 23 23 15",
+          "ref:FR:SIRET": "39992253300019",
+          "ref:vatin": "FR25399922533",
           "shop": "books"
         }
       },
@@ -1474,6 +1478,22 @@
           "shop": "convenience",
           "website": "https://www.magasins-u.com/magasin/uexpress-parislafayette",
           "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2082006449,
+        "lat": 48.8944619,
+        "lon": 2.3410246,
+        "tags": {
+          "contact:housenumber": "43",
+          "contact:street": "Rue du Poteau",
+          "name": "L'Humeur Vagabonde Jeunesse",
+          "opening_hours": "Mo 14:00-19:30; Tu-Sa 10:30-19:30; Su 10:00-13:00",
+          "phone": "+33 1 42 23 08 98",
+          "ref:FR:SIRET": "39992253300027",
+          "ref:vatin": "FR25399922533",
+          "shop": "books"
         }
       },
       {
@@ -8448,6 +8468,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-27T13:29:16.707Z",
+  "fetchedAt": "2026-11-28T12:42:33.393Z",
   "staleDataWarning": true
 }

@@ -323,7 +323,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-26T13:35:21Z",
+      "timestamp_osm_base": "2026-11-28T12:42:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -800,6 +800,7 @@
           "ref:FR:SIRET": "95314802000035",
           "shop": "convenience",
           "source": "survey 05/2018",
+          "website:orders": "https://www.monoprix.fr/",
           "wheelchair": "yes"
         }
       },
@@ -1308,6 +1309,7 @@
         "lat": 48.8710209,
         "lon": 2.3613291,
         "tags": {
+          "check_date": "2026-11-27",
           "contact:city": "Paris",
           "contact:housenumber": "4",
           "contact:postcode": "75010",
@@ -2102,23 +2104,6 @@
           "shop": "convenience",
           "source": "survey",
           "website": "http://www.naturetprix.fr/epicerie-du-104-biologique.php"
-        }
-      },
-      {
-        "type": "node",
-        "id": 2383720020,
-        "lat": 48.8663973,
-        "lon": 2.3511799,
-        "tags": {
-          "check_date": "2026-07-22",
-          "indoor_seating": "yes",
-          "name": "Midoré",
-          "opening_hours": "Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su off",
-          "outdoor_seating": "yes",
-          "shop": "bakery",
-          "smoking": "outside",
-          "toilets": "yes",
-          "wheelchair": "limited"
         }
       },
       {
@@ -3273,6 +3258,7 @@
           "payment:debit_cards": "yes",
           "shop": "convenience",
           "source": "local_knowledge",
+          "website:orders": "https://www.monoprix.fr/",
           "wheelchair": "yes"
         }
       },
@@ -6713,6 +6699,7 @@
         "lon": 2.3611317,
         "tags": {
           "air_conditioning": "no",
+          "check_date": "2026-11-27",
           "contact:city": "Paris",
           "contact:housenumber": "8",
           "contact:postcode": "75010",
@@ -6721,9 +6708,14 @@
           "name": "Aux Gourmands de la Place",
           "opening_hours": "Th-Tu 06:15-21:00",
           "outdoor_seating": "no",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "payment:visa": "yes",
           "ref:FR:SIRET": "88175083000013",
           "shop": "bakery",
-          "takeaway": "only"
+          "takeaway": "only",
+          "wheelchair": "limited"
         }
       },
       {
@@ -7036,11 +7028,12 @@
         "tags": {
           "brand": "NOUS anti-gaspi",
           "brand:wikidata": "Q130144283",
+          "check_date": "2026-11-27",
           "contact:city": "Paris",
           "contact:housenumber": "26",
           "contact:postcode": "75010",
           "contact:street": "Boulevard Saint-Denis",
-          "name": "NOUS anti-gaspi",
+          "name": "Nous anti-gaspi",
           "opening_hours": "Mo-Sa 10:00-20:45; Su 10:00-13:00",
           "ref:FR:SIRET": "10144216800023",
           "shop": "convenience"
@@ -8564,6 +8557,18 @@
       },
       {
         "type": "node",
+        "id": 11572430951,
+        "lat": 48.8682941,
+        "lon": 2.3518002,
+        "tags": {
+          "check_date": "2026-11-27",
+          "name": "Saint-Denis Jour et Nuit",
+          "shop": "convenience",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
         "id": 11610961897,
         "lat": 48.8795204,
         "lon": 2.3468913,
@@ -9852,6 +9857,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-27T13:29:16.707Z",
+  "fetchedAt": "2026-11-28T12:42:33.393Z",
   "staleDataWarning": true
 }
