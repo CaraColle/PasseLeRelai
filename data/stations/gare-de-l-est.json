@@ -323,7 +323,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-28T12:42:36Z",
+      "timestamp_osm_base": "2026-11-29T12:58:51Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -4786,9 +4786,14 @@
         "lat": 48.884294,
         "lon": 2.3723081,
         "tags": {
-          "check_date": "2026-08-27",
-          "name": "Store MK2",
+          "addr:city": "Paris",
+          "addr:postcode": "75019",
+          "check_date": "2026-11-28",
+          "level": "0",
+          "name": "Quai des songes",
           "opening_hours": "Mo-Fr 12:15-21:15, Sa 12:15-22:15, Su 12:15-19:45",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "second_hand": "no",
           "shop": "books",
           "source": "survey",
@@ -9857,6 +9862,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-28T12:42:33.393Z",
+  "fetchedAt": "2026-11-29T12:56:45.706Z",
   "staleDataWarning": true
 }

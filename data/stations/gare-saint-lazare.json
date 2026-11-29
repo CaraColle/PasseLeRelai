@@ -331,7 +331,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-28T12:44:43Z",
+      "timestamp_osm_base": "2026-11-29T12:58:51Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -2209,13 +2209,15 @@
         "lat": 48.8902917,
         "lon": 2.3195691,
         "tags": {
+          "check_date": "2026-11-29",
           "indoor_seating": "no",
           "name": "Chambelland",
           "opening_hours": "Mo,We-Sa 08:30-19:30; Su 09:00-14:00",
           "outdoor_seating": "no",
           "ref:FR:SIRET": "79751535000040",
           "shop": "bakery",
-          "takeaway": "only"
+          "takeaway": "only",
+          "website": "http://chambelland.com"
         }
       },
       {
@@ -4695,6 +4697,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-28T12:42:33.393Z",
+  "fetchedAt": "2026-11-29T12:56:45.706Z",
   "staleDataWarning": true
 }

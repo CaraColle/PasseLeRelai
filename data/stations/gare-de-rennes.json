@@ -303,7 +303,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-28T12:52:50Z",
+      "timestamp_osm_base": "2026-11-29T13:11:05Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -427,6 +427,25 @@
           "takeaway": "only",
           "website": "https://www.attrape-douceurs.fr/",
           "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1135946495,
+        "lat": 48.0938923,
+        "lon": -1.6628548,
+        "tags": {
+          "addr:city": "Rennes",
+          "addr:housenumber": "10",
+          "addr:postcode": "35200",
+          "addr:street": "Place du Souvenir",
+          "level": "0",
+          "name": "Maré market",
+          "opening_hours": "Mo-Su 10:00-20:00",
+          "shop": "convenience",
+          "source:addr": "Rennes Métropole",
+          "source:addr:housenumber:ref": "69173",
+          "source:addr:version": "2016-04-01"
         }
       },
       {
@@ -1776,8 +1795,8 @@
           "addr:place": "Rue d'Antrain",
           "addr:postcode": "35000",
           "bulk_purchase": "only",
-          "check_date": "2026-07-11",
-          "check_date:opening_hours": "2026-07-11",
+          "check_date": "2026-11-28",
+          "check_date:opening_hours": "2026-11-28",
           "contact:city": "Rennes",
           "contact:facebook": "https://www.facebook.com/Ma.Joyeuse.Epiciere/",
           "contact:housenumber": "40",
@@ -1789,7 +1808,7 @@
           "email": "berangere@majoyeuseepiciere.fr",
           "name": "Ma Joyeuse Épicière",
           "old_name": "Mamie Mesure",
-          "opening_hours": "Tu, Th-Fr 10:00-14:00, 15:00-18:00; Sa 10:00-14:00, 15:30-18:00; We 15:00-18:00",
+          "opening_hours": "Tu-Fr 10:00-14:00, 15:00-19:00; Sa 09:30-19:00",
           "operator": "BOCALONS",
           "organic": "yes",
           "payment:cash": "yes",
@@ -2322,6 +2341,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-28T12:42:33.393Z",
+  "fetchedAt": "2026-11-29T12:56:45.706Z",
   "staleDataWarning": true
 }

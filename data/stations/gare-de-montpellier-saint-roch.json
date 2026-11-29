@@ -311,7 +311,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-28T12:49:50Z",
+      "timestamp_osm_base": "2026-11-29T13:06:06Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -599,16 +599,6 @@
           "check_date:opening_hours": "2025-03-08",
           "name": "Le fournil Saint-François",
           "opening_hours": "Mo-Sa 07:00-19:45; Su 07:00-13:30",
-          "shop": "bakery",
-          "wheelchair": "yes"
-        }
-      },
-      {
-        "type": "node",
-        "id": 598984768,
-        "lat": 43.6053906,
-        "lon": 3.8825726,
-        "tags": {
           "shop": "bakery",
           "wheelchair": "yes"
         }
@@ -1474,6 +1464,16 @@
           "phone": "+33467560045",
           "shop": "convenience",
           "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1721112793,
+        "lat": 43.6059854,
+        "lon": 3.8819401,
+        "tags": {
+          "name": "Verdun Shop",
+          "shop": "convenience"
         }
       },
       {
@@ -2521,6 +2521,36 @@
         }
       },
       {
+        "type": "node",
+        "id": 14429259743,
+        "lat": 43.6051617,
+        "lon": 3.8827766,
+        "tags": {
+          "name": "Exotique Épicerie",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14429293626,
+        "lat": 43.600842,
+        "lon": 3.884571,
+        "tags": {
+          "name": "South Market",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14429309200,
+        "lat": 43.6021114,
+        "lon": 3.8845671,
+        "tags": {
+          "name": "Mini Market",
+          "shop": "convenience"
+        }
+      },
+      {
         "type": "way",
         "id": 479455445,
         "center": {
@@ -2606,6 +2636,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-28T12:42:33.393Z",
+  "fetchedAt": "2026-11-29T12:56:45.706Z",
   "staleDataWarning": true
 }
