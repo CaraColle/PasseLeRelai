@@ -263,7 +263,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-29T13:05:03Z",
+      "timestamp_osm_base": "2026-11-30T15:09:06Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -307,8 +307,8 @@
       {
         "type": "node",
         "id": 313186227,
-        "lat": 43.6976128,
-        "lon": 7.2704003,
+        "lat": 43.6976283,
+        "lon": 7.2704191,
         "tags": {
           "brand": "Monop'",
           "brand:wikidata": "Q89913683",
@@ -394,8 +394,6 @@
         "lon": 7.2706295,
         "tags": {
           "contact:facebook": "https://www.facebook.com/librairiemassena/",
-          "contact:housenumber": "55",
-          "contact:street": "Rue Gioffredo",
           "name": "Librairie Masséna",
           "opening_hours": "Mo-Sa 10:00-19:00",
           "phone": "+33 4 93 80 90 16",
@@ -404,7 +402,6 @@
           "ref:FR:SIRET": "45230263100018",
           "ref:vatin": "FR28452302631",
           "shop": "books",
-          "source": "INSEE - 2026-07",
           "website": "https://www.librairiemassena.com/"
         }
       },
@@ -2958,6 +2955,17 @@
         }
       },
       {
+        "type": "node",
+        "id": 14430446902,
+        "lat": 43.6986419,
+        "lon": 7.2710864,
+        "tags": {
+          "name": "Around the World",
+          "opening_hours": "Mo-Sa 10:00-19:00;Su off",
+          "shop": "books"
+        }
+      },
+      {
         "type": "way",
         "id": 140067357,
         "center": {
@@ -3073,6 +3081,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-29T12:56:45.706Z",
+  "fetchedAt": "2026-11-30T14:54:31.506Z",
   "staleDataWarning": true
 }

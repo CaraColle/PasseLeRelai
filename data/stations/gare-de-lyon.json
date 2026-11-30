@@ -303,7 +303,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-29T12:56:51Z",
+      "timestamp_osm_base": "2026-11-30T14:54:58Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1249,7 +1249,11 @@
         "lat": 48.8484017,
         "lon": 2.3775175,
         "tags": {
-          "check_date": "2025-09-05",
+          "addr:city": "Paris",
+          "addr:housenumber": "7",
+          "addr:postcode": "75012",
+          "addr:street": "Rue d'Aligre",
+          "check_date": "2026-11-29",
           "name": "La Petite Affaire",
           "shop": "convenience"
         }
@@ -3458,13 +3462,16 @@
         "lat": 48.8522766,
         "lon": 2.3741999,
         "tags": {
+          "addr:city": "Paris",
           "addr:housenumber": "8",
+          "addr:postcode": "75011",
           "addr:street": "Rue de Charonne",
           "check_date": "2026-11-22",
           "name": "Bopain",
-          "opening_hours": "Mo-Sa 07:15-20:00",
+          "opening_hours": "Mo-Sa 07:30-20:00",
           "organic": "yes",
-          "shop": "bakery"
+          "shop": "bakery",
+          "website": "https://www.instagram.com/bopain.paris/"
         }
       },
       {
@@ -4904,6 +4911,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-29T12:56:45.706Z",
+  "fetchedAt": "2026-11-30T14:54:31.506Z",
   "staleDataWarning": true
 }

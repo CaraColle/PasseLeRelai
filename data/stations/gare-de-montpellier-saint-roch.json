@@ -311,7 +311,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-29T13:06:06Z",
+      "timestamp_osm_base": "2026-11-30T15:12:07Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1493,13 +1493,11 @@
       {
         "type": "node",
         "id": 1733302615,
-        "lat": 43.6049129,
-        "lon": 3.882806,
+        "lat": 43.6049668,
+        "lon": 3.8827536,
         "tags": {
-          "name": "Tropic Hall",
-          "ref:FR:SIRET": "44130599200014",
-          "shop": "convenience",
-          "wheelchair": "no"
+          "name": "La Pangée Market",
+          "shop": "convenience"
         }
       },
       {
@@ -1566,6 +1564,16 @@
           "ref:FR:SIRET": "83325321400013",
           "shop": "books",
           "website": "https://librairiegeosphere.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2292333433,
+        "lat": 43.6064051,
+        "lon": 3.8802202,
+        "tags": {
+          "name": "Ivoir' market",
+          "shop": "convenience"
         }
       },
       {
@@ -2636,6 +2644,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-29T12:56:45.706Z",
+  "fetchedAt": "2026-11-30T14:54:31.506Z",
   "staleDataWarning": true
 }
