@@ -279,7 +279,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-29T13:15:09Z",
+      "timestamp_osm_base": "2026-12-01T22:33:06Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1185,14 +1185,20 @@
           "lon": 5.9286493
         },
         "tags": {
+          "addr:city": "Toulon",
           "addr:housenumber": "6",
+          "addr:postcode": "83000",
           "addr:street": "Place d'Armes",
           "building": "yes",
           "check_date": "2026-09-01",
+          "email": "latelieroriginaltoulon@gmail.com",
+          "facebook": "https://www.facebook.com/latelieroriginalplacedarmes/",
           "indoor_seating": "yes",
+          "instagram": "https://www.instagram.com/latelieroriginalplacedarmes/",
           "name": "L'Atelier Original",
           "opening_hours": "Mo-Sa 05:30-19:30",
           "outdoor_seating": "yes",
+          "phone": "+33987720698",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIREN": "848749479",
           "ref:FR:SIRET": "84874947900012",
@@ -1227,6 +1233,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-30T14:54:31.506Z",
+  "fetchedAt": "2026-12-01T22:14:33.146Z",
   "staleDataWarning": true
 }

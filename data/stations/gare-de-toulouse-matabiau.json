@@ -271,7 +271,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-30T15:09:06Z",
+      "timestamp_osm_base": "2026-12-01T22:24:55Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1044,6 +1044,7 @@
         "lat": 43.6100706,
         "lon": 1.4501937,
         "tags": {
+          "check_date:opening_hours": "2026-12-01",
           "contact:housenumber": "48",
           "contact:street": "Rue de Bayard",
           "name": "Shunfat",
@@ -1701,10 +1702,13 @@
           "contact:facebook": "www.facebook.com/pages/Maison-De-Oliveira/476963619324336",
           "contact:housenumber": "5",
           "contact:street": "Rue de la Pomme",
+          "cuisine": "sandwich",
           "description": "Pâtisserie - Boulangerie",
+          "drink:coffee": "yes",
           "indoor_seating": "no",
           "name": "Maison De Oliveira",
           "opening_hours": "Tu-Su 06:15-20:00; Mo off",
+          "organic": "no",
           "outdoor_seating": "no",
           "phone": "+33 9 67 58 00 74",
           "ref:FR:SIRET": "98159836000015",
@@ -1719,16 +1723,16 @@
         "lat": 43.611035,
         "lon": 1.4391981,
         "tags": {
-          "addr:city": "Toulouse",
-          "addr:housenumber": "12",
-          "addr:postcode": "31000",
-          "addr:street": "Place Arnaud Bernard",
+          "contact:city": "Toulouse",
           "contact:housenumber": "12",
+          "contact:postcode": "31000",
           "contact:street": "Place Arnaud Bernard",
+          "contact:tiktok": "https://www.tiktok.com/@ma.baguette",
           "email": "contact@ma-baguette.fr",
           "facebook": "https://www.facebook.com/mabaguette.fr/",
           "instagram": "https://www.instagram.com/ma_baguette.fr/",
           "name": "Ma Baguette",
+          "organic": "no",
           "phone": "+33 6 42 04 12 88",
           "shop": "bakery",
           "strapline": "L'art du goût à la française",
@@ -1816,18 +1820,18 @@
         "lat": 43.6180697,
         "lon": 1.4552496,
         "tags": {
-          "addr:city": "Toulouse",
-          "addr:postcode": "31500",
-          "addr:street": "Rue du Faubourg Bonnefoy",
+          "contact:city": "Toulouse",
           "contact:housenumber": "45",
+          "contact:postcode": "31500",
           "contact:street": "Rue du Faubourg Bonnefoy",
           "indoor_seating": "yes",
-          "name": "Cosette",
+          "name": "Un brin de Causette",
           "opening_hours": "Mo-Sa 06:30-19:30; Su 08:00-15:00; PH 08:00-15:00",
           "outdoor_seating": "yes",
           "ref:FR:SIRET": "89107768700020",
           "shop": "bakery",
-          "source": "survey"
+          "source": "survey",
+          "was:name": "Cosette"
         }
       },
       {
@@ -2109,8 +2113,13 @@
         "lon": 1.4451956,
         "tags": {
           "check_date:opening_hours": "2025-06-08",
+          "contact:housenumber": "16",
+          "contact:street": "Place Étienne Esquirol",
+          "cuisine": "sandwich",
+          "drink:coffee": "yes",
           "name": "Maison De Oliveira",
           "opening_hours:signed": "no",
+          "organic": "no",
           "shop": "bakery"
         }
       },
@@ -3438,6 +3447,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-30T14:54:31.506Z",
+  "fetchedAt": "2026-12-01T22:14:33.146Z",
   "staleDataWarning": true
 }

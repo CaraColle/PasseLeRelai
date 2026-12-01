@@ -259,7 +259,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-29T13:14:06Z",
+      "timestamp_osm_base": "2026-12-01T22:32:04Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -373,6 +373,7 @@
           "books": "comic",
           "name": "L’Entre-Monde",
           "opening_hours": "Tu-Fr 12:30-19:30; Sa 10:30-19:30",
+          "origin": "asian",
           "ref:FR:SIRET": "10592121700011",
           "second_hand": "yes",
           "shop": "books"
@@ -1351,6 +1352,18 @@
       },
       {
         "type": "node",
+        "id": 13753513226,
+        "lat": 45.4445036,
+        "lon": 4.3974333,
+        "tags": {
+          "name": "Le Grain d'Or",
+          "opening_hours": "05:00-22:00",
+          "ref:FR:SIRET": "10707193800016",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
         "id": 13818217793,
         "lat": 45.4455561,
         "lon": 4.3980947,
@@ -1372,6 +1385,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-30T14:54:31.506Z",
+  "fetchedAt": "2026-12-01T22:14:33.146Z",
   "staleDataWarning": true
 }

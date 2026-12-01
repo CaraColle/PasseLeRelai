@@ -239,7 +239,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-30T15:06:06Z",
+      "timestamp_osm_base": "2026-12-01T22:21:50Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1508,6 +1508,7 @@
           "payment:visa": "yes",
           "ref:FR:SIRET": "44465668000758",
           "shop": "convenience",
+          "website:orders": "https://www.monoprix.fr/",
           "wheelchair": "yes"
         }
       },
@@ -2900,6 +2901,7 @@
           "payment:visa": "yes",
           "ref:FR:SIRET": "44465668000709",
           "shop": "convenience",
+          "website:orders": "https://www.monoprix.fr/",
           "wheelchair": "yes"
         }
       },
@@ -3718,6 +3720,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-30T14:54:31.506Z",
+  "fetchedAt": "2026-12-01T22:14:33.146Z",
   "staleDataWarning": true
 }

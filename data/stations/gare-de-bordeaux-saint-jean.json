@@ -247,7 +247,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-11-30T15:14:09Z",
+      "timestamp_osm_base": "2026-12-01T22:29:00Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1436,6 +1436,22 @@
         }
       },
       {
+        "type": "node",
+        "id": 14434429201,
+        "lat": 44.8164242,
+        "lon": -0.5486528,
+        "tags": {
+          "addr:housenumber": "112",
+          "addr:postcode": "33130",
+          "addr:street": "Avenue Alexis Capelle",
+          "name": "La Collective Pains au levain",
+          "opening_hours": "Mo 16:00-19:00; Tu-Fr 11:00-19:00",
+          "phone": "07 49 53 45 25",
+          "shop": "bakery",
+          "website": "http://lacollectivepains.fr"
+        }
+      },
+      {
         "type": "way",
         "id": 159270607,
         "center": {
@@ -1563,6 +1579,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-30T14:54:31.506Z",
+  "fetchedAt": "2026-12-01T22:14:33.146Z",
   "staleDataWarning": true
 }
