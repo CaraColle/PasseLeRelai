@@ -311,7 +311,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-01T22:26:59Z",
+      "timestamp_osm_base": "2026-12-03T03:38:43Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -712,8 +712,11 @@
         "lat": 43.6037285,
         "lon": 3.8839928,
         "tags": {
+          "addr:housenumber": "38",
+          "addr:street": "Rue du Pont de Lattes",
           "check_date": "2025-06-18",
           "name": "Le Petit Epicier",
+          "opening_hours": "Mo-Su 09:00-22:30",
           "ref:FR:SIRET": "92866482000018",
           "shop": "convenience",
           "wheelchair": "yes"
@@ -2498,9 +2501,12 @@
           "addr:housenumber": "2",
           "addr:postcode": "34000",
           "addr:street": "Cours Gambetta",
+          "contact:facebook": "https://www.facebook.com/LibrairieLeGraindesMots",
           "name": "Le Grain des Mots",
           "opening_hours": "Mo 14:00-19:00; Tu-Sa 10:00-19:00",
-          "ref:FR:SIRET": "37935798100024",
+          "phone": "+33 4 67 60 82 38",
+          "ref:FR:SIRET": "37935798100032",
+          "ref:vatin": "FR18379357981",
           "shop": "books",
           "survey:date": "2026-10-14",
           "website": "https://legraindesmots.com/"
@@ -2644,6 +2650,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-01T22:14:33.146Z",
+  "fetchedAt": "2026-12-03T03:26:33.011Z",
   "staleDataWarning": true
 }
