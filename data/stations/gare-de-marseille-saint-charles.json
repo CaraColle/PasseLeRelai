@@ -239,7 +239,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-03T03:34:42Z",
+      "timestamp_osm_base": "2026-12-04T05:01:06Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1641,19 +1641,6 @@
           "shop": "bakery",
           "source": "INSEE - 2026-06",
           "website": "https://www.les-mains-libres.fr/"
-        }
-      },
-      {
-        "type": "node",
-        "id": 5202099501,
-        "lat": 43.298061,
-        "lon": 5.3724517,
-        "tags": {
-          "fixme": "tag",
-          "name": "Labo&Gato",
-          "note": "ateliers de patisserie",
-          "school": "yes",
-          "shop": "convenience"
         }
       },
       {
@@ -3720,6 +3707,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-03T03:26:33.011Z",
+  "fetchedAt": "2026-12-04T04:58:04.584Z",
   "staleDataWarning": true
 }
