@@ -239,7 +239,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-04T05:01:06Z",
+      "timestamp_osm_base": "2026-12-05T12:57:51Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -297,7 +297,11 @@
         "lat": 43.2943018,
         "lon": 5.3853146,
         "tags": {
-          "name": "Le Fournil de la Place",
+          "addr:city": "Marseille",
+          "addr:housenumber": "46",
+          "addr:postcode": "13006",
+          "addr:street": "rue trois mages",
+          "name": "Les frères brioches",
           "ref:FR:SIRET": "45138277400011",
           "shop": "bakery"
         }
@@ -1874,11 +1878,12 @@
       {
         "type": "node",
         "id": 6777713785,
-        "lat": 43.2965901,
-        "lon": 5.385395,
+        "lat": 43.2965587,
+        "lon": 5.385407,
         "tags": {
+          "addr:housenumber": "60",
           "addr:street": "Rue Adolphe Thiers",
-          "name": "Supérette Thiers",
+          "name": "La Plaine Shop",
           "shop": "convenience",
           "wheelchair": "no"
         }
@@ -2267,6 +2272,7 @@
           "addr:city": "Marseille",
           "addr:housenumber": "96",
           "addr:street": "Rue Saint-Savournin",
+          "books": "lgbt;feminist;economics",
           "contact:housenumber": "96",
           "contact:street": "Rue Saint-Savournin",
           "email": "librairie@lhydre.fr",
@@ -3456,6 +3462,31 @@
         }
       },
       {
+        "type": "node",
+        "id": 14455188142,
+        "lat": 43.2964973,
+        "lon": 5.38688,
+        "tags": {
+          "check_date": "2026-12-05",
+          "name": "Épicerie Gourmande",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14455197339,
+        "lat": 43.2965016,
+        "lon": 5.386882,
+        "tags": {
+          "addr:city": "Marseille",
+          "addr:housenumber": "92",
+          "check_date": "2026-12-05",
+          "name": "Épicerie Gourmande",
+          "shop": "convenience",
+          "wheelchair": "no"
+        }
+      },
+      {
         "type": "way",
         "id": 67697078,
         "center": {
@@ -3707,6 +3738,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-04T04:58:04.584Z",
+  "fetchedAt": "2026-12-05T12:56:04.854Z",
   "staleDataWarning": true
 }

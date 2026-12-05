@@ -275,7 +275,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-04T05:06:04Z",
+      "timestamp_osm_base": "2026-12-05T13:03:03Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1615,7 +1615,9 @@
           "addr:housenumber": "38",
           "addr:postcode": "67200",
           "addr:street": "Route de Mittelhausbergen",
+          "check_date:opening_hours": "2026-12-05",
           "name": "Kara Market",
+          "opening_hours": "Tu-Su 10:00-21:00",
           "ref:FR:SIRET": "93274724900013",
           "shop": "convenience"
         }
@@ -1772,6 +1774,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-04T04:58:04.584Z",
+  "fetchedAt": "2026-12-05T12:56:04.854Z",
   "staleDataWarning": true
 }

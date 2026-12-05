@@ -311,7 +311,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-04T04:57:55Z",
+      "timestamp_osm_base": "2026-12-05T12:55:51Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -918,8 +918,11 @@
         "lat": 48.8776775,
         "lon": 2.3492392,
         "tags": {
+          "addr:housenumber": "88",
+          "addr:street": "Rue du Faubourg Poissonnière",
           "check_date": "2025-10-18",
-          "name": "La parisienne",
+          "name": "La Parisienne",
+          "name:fr": "La Parisienne",
           "shop": "convenience"
         }
       },
@@ -8514,6 +8517,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-04T04:58:04.584Z",
+  "fetchedAt": "2026-12-05T12:56:04.854Z",
   "staleDataWarning": true
 }
