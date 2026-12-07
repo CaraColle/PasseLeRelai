@@ -351,7 +351,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-05T13:11:05Z",
+      "timestamp_osm_base": "2026-12-07T15:07:59Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -974,14 +974,19 @@
           "addr:housenumber": "97",
           "addr:street": "Rue des Halles",
           "books": "religion",
-          "check_date": "2026-01-22",
-          "check_date:opening_hours": "2026-01-22",
+          "check_date": "2026-12-04",
+          "check_date:opening_hours": "2026-12-05",
+          "contact:email": "librairie.savoir.etre@gmail.com",
+          "contact:phone": "+33 2 47 75 04 89",
+          "contact:website": "https://librairie-savoir-etre.com",
           "name": "Savoir-être",
+          "opening_hours": "Mo-Sa 10:00-19:00",
           "opening_hours:signed": "no",
           "panoramax": "e1f1fbc6-c5cc-451e-885a-14af30afe856",
           "ref:FR:SIRET": "48165808600030",
           "religion": "christian",
-          "shop": "books"
+          "shop": "books",
+          "source:opening_hours": "website"
         }
       },
       {
@@ -1904,6 +1909,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-06T12:53:08.269Z",
+  "fetchedAt": "2026-12-07T14:41:47.435Z",
   "staleDataWarning": true
 }

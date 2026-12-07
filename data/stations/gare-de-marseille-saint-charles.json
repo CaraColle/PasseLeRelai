@@ -239,7 +239,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-05T12:57:51Z",
+      "timestamp_osm_base": "2026-12-07T14:46:20Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -301,6 +301,7 @@
           "addr:housenumber": "46",
           "addr:postcode": "13006",
           "addr:street": "rue trois mages",
+          "fotoshi": "lfO9zWmyIgIQNKnSAW3Cbofr",
           "name": "Les frères brioches",
           "ref:FR:SIRET": "45138277400011",
           "shop": "bakery"
@@ -1402,14 +1403,15 @@
       {
         "type": "node",
         "id": 4405959284,
-        "lat": 43.2992381,
-        "lon": 5.3839051,
+        "lat": 43.299224,
+        "lon": 5.3839282,
         "tags": {
           "addr:city": "Marseille",
           "addr:postcode": "13001",
           "brand": "Utile",
           "brand:wikidata": "Q2529029",
           "brand:wikipedia": "en:Système U",
+          "fotoshi": "efzLlZBu0Yu7MHpThQH8gtIw",
           "name": "Utile",
           "opening_hours": "Mo-Sa 08:00-20:00; Su 09:00-13:00",
           "ref:FR:NAF": "47.11C",
@@ -2817,9 +2819,10 @@
       {
         "type": "node",
         "id": 11228719203,
-        "lat": 43.2964337,
-        "lon": 5.3868339,
+        "lat": 43.2964261,
+        "lon": 5.3868301,
         "tags": {
+          "fotoshi": "TBfrECKMjRXs67OlwrwDQ6ES",
           "name": "Merlin",
           "organic": "yes",
           "shop": "bakery"
@@ -3354,6 +3357,7 @@
           "addr:housenumber": "156",
           "addr:postcode": "13001",
           "addr:street": "La Canebière",
+          "fotoshi": "fXIc5iLhBPiOz5cOYrp2T4hq",
           "name": "International Store -7/7-Asian Food-Marseille",
           "opening_hours": "Mo-Su 09:00-21:00",
           "shop": "convenience"
@@ -3484,6 +3488,21 @@
           "name": "Épicerie Gourmande",
           "shop": "convenience",
           "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14455234173,
+        "lat": 43.2986409,
+        "lon": 5.3880849,
+        "tags": {
+          "addr:city": "13005 Marseille",
+          "addr:street": "33 RUE SAINT SAVOURNIN",
+          "name": "Viva",
+          "opening_hours": "Mo-Su 08:00-21:00",
+          "operator": "Viva",
+          "shop": "convenience",
+          "website": "https://vival.casino.fr/stores/e3121/marseille-33-rue-saint-savournin"
         }
       },
       {
@@ -3738,6 +3757,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-06T12:53:08.269Z",
+  "fetchedAt": "2026-12-07T14:41:47.435Z",
   "staleDataWarning": true
 }

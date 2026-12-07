@@ -283,7 +283,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-07-24T11:04:51Z",
+      "timestamp_osm_base": "2026-12-07T14:47:25Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -332,6 +332,19 @@
       },
       {
         "type": "node",
+        "id": 831557164,
+        "lat": 45.7470426,
+        "lon": 4.8248313,
+        "tags": {
+          "indoor_seating": "yes",
+          "name": "La Maison du Goût",
+          "outdoor_seating": "yes",
+          "ref:FR:SIRET": "87769180800019",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
         "id": 832463267,
         "lat": 45.7579644,
         "lon": 4.812109,
@@ -364,8 +377,9 @@
         "lat": 45.7434706,
         "lon": 4.8217805,
         "tags": {
-          "check_date:opening_hours": "2023-01-01",
+          "check_date:opening_hours": "2026-11-18",
           "name": "Le Saint-Honoré",
+          "opening_hours:signed": "no",
           "ref:FR:SIRET": "45139479500020",
           "shop": "bakery"
         }
@@ -459,6 +473,8 @@
           "name": "Marché U",
           "opening_hours": "Mo-Sa 08:00-20:15; Su 09:00-13:00",
           "operator": "Système U",
+          "ref:FR:NAF": "47.11D",
+          "ref:FR:SIREN": "314406166",
           "ref:FR:SIRET": "31440616600012",
           "shop": "convenience",
           "survey:date": "2023-08-19",
@@ -471,13 +487,17 @@
         "lat": 45.7483398,
         "lon": 4.8392996,
         "tags": {
+          "addr:street": "Rue Sébastien Gryphe",
           "alt_name": "3 petits pois",
           "bulk_purchase": "only",
+          "check_date": "2026-11-16",
           "contact:facebook": "3petitspois",
           "contact:housenumber": "124",
+          "contact:instagram": "3ptits_pois",
           "description": "independant organic grocery",
+          "email": "contact@3ptitspois.fr",
           "harassment_prevention": "ask_angela",
-          "name": "3 ptits pois",
+          "name": "3 P’tits Pois",
           "opening_hours": "Mo-We,Fr 10:00-19:30; Th 10:00-13:00,15:00-19:30; Sa 10:00-19:00",
           "organic": "only",
           "phone": "+33 9 54 18 54 64",
@@ -502,23 +522,6 @@
           "ref:FR:SIRET": "92952689500016",
           "shop": "books",
           "website": "https://www.terredeslivres.fr/"
-        }
-      },
-      {
-        "type": "node",
-        "id": 1777579784,
-        "lat": 45.7570165,
-        "lon": 4.8298327,
-        "tags": {
-          "check_date:opening_hours": "2025-03-19",
-          "contact:facebook": "https://www.facebook.com/Decitre",
-          "harassment_prevention": "ask_angela",
-          "name": "Decitre",
-          "opening_hours": "Mo-Sa 09:30-19:00",
-          "phone": "+33 4 26 68 00 10",
-          "ref:FR:SIRET": "95651314700051",
-          "shop": "books",
-          "website": "https://www.decitre.fr/"
         }
       },
       {
@@ -597,6 +600,7 @@
         "lat": 45.7465712,
         "lon": 4.8371967,
         "tags": {
+          "check_date": "2026-08-29",
           "name": "Millet",
           "ref:FR:SIRET": "98020746800011",
           "shop": "bakery"
@@ -693,6 +697,7 @@
           "check_date:opening_hours": "2023-07-23",
           "name": "Proxi",
           "opening_hours": "Mo-Su 08:00-22:00",
+          "ref:FR:SIRET": "40381226600019",
           "shop": "convenience"
         }
       },
@@ -722,10 +727,12 @@
           "brand:wikidata": "Q2529029",
           "brand:wikipedia": "en:Système U",
           "check_date": "2025-05-25",
-          "check_date:opening_hours": "2025-05-25",
+          "check_date:opening_hours": "2026-09-02",
           "contact:website": "https://www.magasins-u.com/magasin/uexpress-lyoncourmont",
           "name": "U Express",
-          "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-12:00",
+          "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-13:00",
+          "ref:FR:NAF": "47.11D",
+          "ref:FR:SIREN": "454027863",
           "ref:FR:SIRET": "45402786300025",
           "shop": "convenience"
         }
@@ -740,9 +747,10 @@
           "brand:wikidata": "Q7937525",
           "contact:phone": "+33953180867",
           "name": "Vival",
-          "opening_hours": "Mo-Su 07:00-22:50",
+          "opening_hours": "Mo-Su 07:00-23:00",
           "ref:FR:SIRET": "83005339300013",
-          "shop": "convenience"
+          "shop": "convenience",
+          "website": "https://vival.casino.fr/stores/e0943/lyon-4-place-jules-guesde"
         }
       },
       {
@@ -772,22 +780,6 @@
           "phone": "+33 4 78 42 28 45",
           "ref:FR:SIRET": "81038809000013",
           "shop": "bakery"
-        }
-      },
-      {
-        "type": "node",
-        "id": 3194037966,
-        "lat": 45.7465368,
-        "lon": 4.8237893,
-        "tags": {
-          "brand": "Vival",
-          "brand:wikidata": "Q7937525",
-          "brand:wikipedia": "en:Vival (shop)",
-          "name": "Vival",
-          "opening_hours": "Mo-Su 07:00-22:00",
-          "shop": "convenience",
-          "website": "https://magasins.vival.fr/fr/vival-lyon-suchet",
-          "wheelchair": "yes"
         }
       },
       {
@@ -942,10 +934,34 @@
         "tags": {
           "brand": "Monop'",
           "brand:wikidata": "Q89913683",
+          "contact:city": "Lyon 2e Arrondissement",
+          "contact:facebook": "https://www.facebook.com/Monoprix",
+          "contact:housenumber": "19",
+          "contact:instagram": "https://www.instagram.com/monoprix",
+          "contact:linkedin": "https://www.linkedin.com/company/monoprix/",
+          "contact:phone": "+33 4 72 31 31 20",
+          "contact:pinterest": "https://www.pinterest.fr/monoprix/",
+          "contact:postcode": "69002",
+          "contact:street": "Place Bellecour",
+          "contact:tiktok": "https://www.tiktok.com/@monoprix",
+          "contact:twitter": "https://twitter.com/monoprix",
+          "contact:website": "https://www.monoprix.fr/1985.html",
+          "contact:youtube": "https://www.youtube.com/@monoprix",
+          "cuisine": "sandwich",
+          "delivery": "yes",
+          "diet:gluten_free": "yes",
           "name": "Monop'",
-          "opening_hours": "Mo-Sa 08:00-22:50; Su 09:00-21:00",
+          "opening_date": "2026-12-31",
+          "opening_hours": "Mo-Sa 08:30-21:00; Su 09:00-20:50",
+          "payment:american_express": "yes",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "payment:visa": "yes",
           "ref:FR:SIRET": "44465668000865",
-          "shop": "convenience"
+          "shop": "convenience",
+          "website:orders": "https://www.monoprix.fr/",
+          "wheelchair": "yes"
         }
       },
       {
@@ -972,6 +988,7 @@
         "lat": 45.7626783,
         "lon": 4.8277901,
         "tags": {
+          "check_date": "2026-11-14",
           "description": "Livres anciens et d'occasion",
           "name": "Librairie Diogène",
           "opening_hours": "Mo-Sa 10:00-19:00; Su 11:00-19:00",
@@ -981,19 +998,6 @@
           "shop": "books",
           "website": "https://librairiediogene.fr/",
           "wheelchair": "yes"
-        }
-      },
-      {
-        "type": "node",
-        "id": 4652571784,
-        "lat": 45.7351458,
-        "lon": 4.8397351,
-        "tags": {
-          "check_date:opening_hours": "2024-09-13",
-          "mapillary": "5627139447327456",
-          "noname": "yes",
-          "opening_hours:signed": "no",
-          "shop": "bakery"
         }
       },
       {
@@ -1056,13 +1060,13 @@
           "brand:wikipedia": "fr:Brioche Dorée",
           "indoor_seating": "yes",
           "name": "Brioche Dorée",
-          "opening_hours": "Mo-Sa 07:30-19:30",
+          "opening_hours": "Mo-Sa 07:30-20:00",
           "outdoor_seating": "yes",
           "phone": "+33 4 78 37 74 51",
           "ref:FR:SIRET": "31890659100900",
           "shop": "bakery",
           "survey:date": "2025-04-04",
-          "website": "https://www.briochedoree.fr/restaurants/95-lyon-republique",
+          "website": "https://www.briochedoree.fr/",
           "wheelchair": "yes"
         }
       },
@@ -1221,11 +1225,33 @@
       },
       {
         "type": "node",
+        "id": 6208181996,
+        "lat": 45.7499387,
+        "lon": 4.8388102,
+        "tags": {
+          "brand": "U Express",
+          "brand:wikidata": "Q2529029",
+          "check_date": "2026-03-15",
+          "check_date:opening_hours": "2026-09-02",
+          "contact:website": "https://www.magasins-u.com/magasin/uexpress-lyonuniversite",
+          "name": "U Express Lyon Université",
+          "opening_hours": "Mo-Sa 08:30-20:30; Su 09:00-13:00",
+          "phone": "+33 4 72 72 13 01",
+          "ref:FR:NAF": "47.11D",
+          "ref:FR:SIREN": "434007423",
+          "ref:FR:SIRET": "43400742300024",
+          "shop": "convenience",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
         "id": 6423443514,
         "lat": 45.7488512,
         "lon": 4.8389425,
         "tags": {
-          "check_date": "2025-07-30",
+          "check_date": "2026-09-09",
+          "check_date:opening_hours": "2026-09-09",
           "contact:instagram": "https://www.instagram.com/boulangerie.lesartistes/",
           "contact:website": "https://www.boulangerie-les-artistes.fr/fr-fr/",
           "description:en": "leaven, organic flours, etc",
@@ -1241,12 +1267,14 @@
         "lat": 45.7541542,
         "lon": 4.8323559,
         "tags": {
-          "brand": "U Express",
+          "brand": "Utile",
           "brand:wikidata": "Q2529029",
-          "check_date": "2025-03-13",
-          "check_date:opening_hours": "2025-03-13",
-          "name": "U Express",
-          "opening_hours": "Mo-Fr 07:30-20:00; Sa 08:00-20:00; Su 09:00-12:30",
+          "check_date": "2026-12-05",
+          "check_date:opening_hours": "2026-12-05",
+          "name": "Utile",
+          "opening_hours": "Mo-Sa 07:30-20:30; Su 08:30-13:00",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "400717310",
           "ref:FR:SIRET": "40071731000017",
           "shop": "convenience",
           "source": "survey",
@@ -1274,14 +1302,15 @@
         "lat": 45.7565056,
         "lon": 4.8349565,
         "tags": {
-          "check_date:opening_hours": "2023-04-16",
+          "check_date:opening_hours": "2026-08-02",
           "description": "Specialized in graphic novels; comics, manga…",
           "name": "Expérience",
-          "opening_hours": "Tu-Sa 10:00-19:00; Mo 14:00-19:00",
+          "opening_hours": "Mo-Sa 10:00-19:00",
           "phone": "+33 4 72 41 84 14",
           "ref:FR:SIRET": "43363179300026",
           "shop": "books",
-          "website": "https://www.librairie-experience.com/"
+          "website": "https://www.librairie-experience.com/",
+          "wheelchair": "no"
         }
       },
       {
@@ -1308,9 +1337,11 @@
         "tags": {
           "addr:floor": "0",
           "changing_table": "no",
-          "check_date": "2026-05-10",
+          "check_date": "2026-11-18",
+          "check_date:opening_hours": "2026-11-18",
           "level": "0",
           "name": "Patisserie Pépin",
+          "opening_hours": "Tu-Fr 08:00-13:30,14:30-19:00; Sa 08:00-19:00; Su 08:00-13:00",
           "payment:cash": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -1345,25 +1376,8 @@
           "check_date:opening_hours": "2025-03-06",
           "name": "Momie Mangas",
           "opening_hours": "Mo-Sa 10:00-19:00",
+          "ref:FR:SIRET": "48486260200048",
           "shop": "books"
-        }
-      },
-      {
-        "type": "node",
-        "id": 6977929711,
-        "lat": 45.7546684,
-        "lon": 4.8303181,
-        "tags": {
-          "brand": "Monop'",
-          "brand:wikidata": "Q89913683",
-          "check_date": "2025-05-10",
-          "check_date:opening_hours": "2025-05-10",
-          "contact:phone": "+33451262354",
-          "name": "Monop'",
-          "opening_hours": "Mo-Sa 07:30-21:50; Su 08:00-19:50",
-          "ref:FR:SIRET": "44465668001210",
-          "shop": "convenience",
-          "website": "https://www.monoprix.fr/2791.html"
         }
       },
       {
@@ -1382,7 +1396,7 @@
           "phone": "+33 4 78 42 36 40",
           "ref:FR:SIRET": "31890659100991",
           "shop": "bakery",
-          "website": "https://www.briochedoree.fr/restaurants/97-lyon-victor-hugo"
+          "website": "https://www.briochedoree.fr/"
         }
       },
       {
@@ -1435,10 +1449,32 @@
       },
       {
         "type": "node",
+        "id": 6988046244,
+        "lat": 45.7512222,
+        "lon": 4.8308357,
+        "tags": {
+          "brand": "U Express",
+          "brand:wikidata": "Q2529029",
+          "check_date:opening_hours": "2023-10-28",
+          "name": "U Express",
+          "opening_hours": "Mo-Sa 08:00-20:15; Su 09:00-13:00",
+          "phone": "+33 4 78 37 39 62",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "314406166",
+          "ref:FR:SIRET": "31440616600046",
+          "shop": "convenience",
+          "survey:date": "2023-08-19",
+          "website": "https://www.magasins-u.com/magasin/uexpress-lyon2eme",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
         "id": 6990600293,
         "lat": 45.7505629,
         "lon": 4.830251,
         "tags": {
+          "check_date": "2026-08-10",
           "contact:facebook": "https://www.facebook.com/Librairieadrienne/",
           "contact:housenumber": "70",
           "contact:street": "Rue de la Charité",
@@ -1448,8 +1484,7 @@
           "phone": "+33 4 81 65 50 49",
           "ref:FR:SIRET": "90056647200024",
           "ref:vatin": "FR41900566472",
-          "shop": "books",
-          "survey:date": "2023-08-19"
+          "shop": "books"
         }
       },
       {
@@ -1628,7 +1663,7 @@
         "lat": 45.7426111,
         "lon": 4.8172763,
         "tags": {
-          "check_date:opening_hours": "2025-09-01",
+          "check_date:opening_hours": "2026-11-18",
           "name": "Estelle et Christophe Basset",
           "opening_hours": "Mo-Fr 06:30-19:00",
           "ref:FR:SIRET": "48938231700035",
@@ -1668,8 +1703,9 @@
           "name": "Vival",
           "opening_hours": "Mo-Th 00:00-01:00,07:00-24:00; Fr-Sa 00:00-03:00,07:00-24:00; Su 00:00-01:00,07:00-24:00",
           "opening_hours:signed": "no",
+          "ref:FR:SIRET": "84394361400019",
           "shop": "convenience",
-          "website": "https://magasins.vival.fr/fr/vival-lyon-barre"
+          "website": "https://vival.casino.fr/stores/e1333/lyon-16-rue-de-la-barre"
         }
       },
       {
@@ -1758,11 +1794,12 @@
           "brand:wikidata": "Q7937525",
           "brand:wikipedia": "en:Vival (shop)",
           "check_date": "2025-01-26",
-          "check_date:opening_hours": "2025-01-26",
+          "check_date:opening_hours": "2026-09-03",
           "contact:phone": "+33771855661",
           "name": "Vival",
-          "opening_hours": "Mo-Su 09:00-01:00",
-          "shop": "convenience"
+          "opening_hours": "Mo-Su 08:30-23:00",
+          "shop": "convenience",
+          "website": "https://vival.casino.fr/stores/e0930/lyon-32-avenue-berthelot"
         }
       },
       {
@@ -1801,6 +1838,7 @@
           "brand:wikipedia": "en:Vival (shop)",
           "check_date": "2026-04-26",
           "name": "Vival",
+          "opening_hours": "Mo-Su 07:00-21:00",
           "shop": "convenience",
           "wheelchair": "yes"
         }
@@ -1854,6 +1892,26 @@
       },
       {
         "type": "node",
+        "id": 8938686592,
+        "lat": 45.753097,
+        "lon": 4.8294895,
+        "tags": {
+          "brand": "U Express",
+          "brand:wikidata": "Q2529029",
+          "name": "U Express",
+          "opening_hours": "Mo-Sa 07:00-22:00; Su 09:00-13:00",
+          "payment:cards": "yes",
+          "payment:cash": "yes",
+          "phone": "+33 4 37 23 57 58",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "493191290",
+          "ref:FR:SIRET": "49319129000011",
+          "shop": "convenience",
+          "website": "https://www.magasins-u.com/magasin/uexpress-lyonrempartsdainay"
+        }
+      },
+      {
+        "type": "node",
         "id": 9064288289,
         "lat": 45.7421095,
         "lon": 4.8402707,
@@ -1864,7 +1922,8 @@
           "name": "Vival",
           "opening_hours": "Mo-Su,PH 07:00-24:00",
           "ref:FR:SIRET": "84384439000016",
-          "shop": "convenience"
+          "shop": "convenience",
+          "website": "https://vival.casino.fr/stores/e1127/lyon-121-avenue-jean-jaures"
         }
       },
       {
@@ -1897,7 +1956,7 @@
           "addr:postcode": "69007",
           "addr:street": "Avenue Jean Jaurès",
           "brand": "Chez Jules",
-          "check_date:opening_hours": "2025-07-29",
+          "check_date:opening_hours": "2026-10-05",
           "name": "Chez Jules",
           "opening_hours": "Mo-Sa 06:30-20:00; Su,PH 07:00-19:00",
           "phone": "+33 4 78 96 01 38",
@@ -1941,6 +2000,7 @@
           "addr:postcode": "69002",
           "addr:street": "Cours Charlemagne",
           "bakehouse": "yes",
+          "check_date:opening_hours": "2026-08-22",
           "chocolate": "no",
           "craft": "bakery",
           "name": "Panéterra",
@@ -2021,7 +2081,7 @@
           "contact:street": "Rue des Girondins",
           "email": "contact@ruedesproducteurs.fr",
           "name": "Rue des Producteurs",
-          "opening_hours": "Mo 14:30-19:30; Tu-Fr 10:30-14:00,15:30-19:30; Sa 09:30-19:30; Su 10:00-13:00",
+          "opening_hours": "Mo 14:30-19:30; Sa 09:30-19:30; Su 10:00-13:00; Tu-Fr 10:30-19:30",
           "organic": "only",
           "phone": "+33 4 72 94 45 77",
           "ref:FR:SIRET": "82184978300062",
@@ -2088,6 +2148,7 @@
         "tags": {
           "brand": "Chez Jules",
           "brand:website": "https://www.boulangeriechezjules.fr/",
+          "check_date:opening_hours": "2026-09-29",
           "name": "Chez Jules",
           "opening_hours": "Mo-Sa 06:30-19:45; Su,PH 07:00-19:00",
           "phone": "+33 4 72 76 29 41",
@@ -2115,10 +2176,14 @@
         "lat": 45.7420416,
         "lon": 4.8402036,
         "tags": {
+          "check_date": "2026-10-18",
           "cuisine": "syrian",
           "food": "yes",
           "name": "Azadi Epicerie",
           "opening_hours": "Mo-Sa 08:30-20:00",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:SIRET": "84784251500011",
           "shop": "convenience",
           "takeaway": "yes"
@@ -2178,6 +2243,21 @@
           "brand": "U Express",
           "brand:wikidata": "Q2529029",
           "name": "U Express",
+          "opening_hours": "Mo-Sa 07:00-20:00; Su 08:30-13:00",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "939875035",
+          "ref:FR:SIRET": "93987503500015",
+          "shop": "convenience",
+          "website": "https://www.magasins-u.com/magasin/uexpress-lyonsaintjust"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14393458592,
+        "lat": 45.7447134,
+        "lon": 4.8222914,
+        "tags": {
+          "noname": "yes",
           "shop": "convenience"
         }
       },
@@ -2207,8 +2287,9 @@
         "tags": {
           "building": "retail",
           "building:levels": "4",
+          "check_date": "2026-10-15",
           "contact:facebook": "https://www.facebook.com/pages/category/Bakery/Max-Poil%C3%A2ne-553412004865061/",
-          "name": "Poilane",
+          "name": "Ô le pain - Poilane",
           "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:30-19:00; PH,Su 07:30-13:30",
           "organic": "yes",
           "ref:FR:SIRET": "48800060500029",
@@ -2257,11 +2338,12 @@
         },
         "tags": {
           "building": "kiosk",
+          "name:signed": "no",
           "shop": "kiosk"
         }
       }
     ]
   },
-  "fetchedAt": "2026-12-06T12:53:08.269Z",
+  "fetchedAt": "2026-12-07T14:41:47.435Z",
   "staleDataWarning": true
 }

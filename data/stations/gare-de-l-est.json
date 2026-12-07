@@ -323,7 +323,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-05T12:56:50Z",
+      "timestamp_osm_base": "2026-12-07T14:43:21Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1855,7 +1855,7 @@
           "contact:website": "https://primaprix.eu/tienda/primaprix-la-chapelle/",
           "name": "Primaprix La Chapelle",
           "not:name": "Dentego",
-          "opening_hours": "Mo-Sa 08:30-20:30; Su,PH 09:00-12:30",
+          "opening_hours": "Mo-Sa 08:30-21:00; Su 09:00-12:30; PH 09:00-12:30",
           "payment:apple_pay": "yes",
           "payment:cash": "yes",
           "payment:coins": "yes",
@@ -4217,9 +4217,6 @@
         "lat": 48.8788093,
         "lon": 2.3454762,
         "tags": {
-          "check_date": "2023-01-26",
-          "name": "Mille et une Saveur",
-          "ref:FR:SIRET": "80442095800014",
           "shop": "bakery"
         }
       },
@@ -8175,6 +8172,7 @@
         "tags": {
           "addr:housenumber": "62",
           "addr:street": "Rue Marguerite de Rochechouart",
+          "check_date:opening_hours": "2026-12-06",
           "name": "Tranché",
           "opening_hours": "Mo-Fr 08:00-20:30; Sa,Su 08:30-19:30",
           "ref:FR:SIRET": "98500175900010",
@@ -9916,6 +9914,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-06T12:53:08.269Z",
+  "fetchedAt": "2026-12-07T14:41:47.435Z",
   "staleDataWarning": true
 }
