@@ -267,7 +267,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-07-24T11:04:51Z",
+      "timestamp_osm_base": "2026-12-09T17:46:27Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -295,7 +295,6 @@
         "tags": {
           "check_date": "2026-02-16",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:housenumber": "12",
           "contact:phone": "+33 2 40 35 58 78",
           "contact:postcode": "44000",
@@ -307,6 +306,25 @@
           "shop": "convenience",
           "wheelchair": "limited",
           "wheelchair:description:fr": "Porte étroite à battant ouvrant vers l'intérieur"
+        }
+      },
+      {
+        "type": "node",
+        "id": 476296092,
+        "lat": 47.2152035,
+        "lon": -1.5558867,
+        "tags": {
+          "brand": "Ppo Ppo Mart",
+          "check_date": "2026-11-25",
+          "contact:housenumber": "14",
+          "contact:street": "Rue de la Barillerie",
+          "name": "Ppo Ppo Mart",
+          "opening_hours": "off \"En travaux\"",
+          "ref:FR:SIRET": "99463228900017",
+          "shop": "convenience",
+          "was:amenity": "bank",
+          "was:name": "CIC",
+          "wheelchair": "limited"
         }
       },
       {
@@ -403,9 +421,8 @@
         "tags": {
           "check_date": "2026-07-07",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:housenumber": "150",
-          "contact:instagram": "https://www.instagram.com/painsetmerveilles/",
+          "contact:instagram": "painsetmerveilles",
           "contact:postcode": "44000",
           "contact:street": "Rue du Général Buat",
           "name": "Pains & Merveilles",
@@ -472,7 +489,6 @@
         "lon": -1.5503235,
         "tags": {
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:housenumber": "43",
           "contact:postcode": "44000",
           "contact:street": "Chaussée de la Madeleine",
@@ -494,9 +510,11 @@
         "lat": 47.2208831,
         "lon": -1.5556217,
         "tags": {
-          "check_date": "2025-05-17",
+          "check_date": "2026-08-11",
+          "contact:city": "Nantes",
           "contact:housenumber": "5",
           "contact:phone": "+33 2 40 20 37 00",
+          "contact:postcode": "44000",
           "contact:street": "Rue Paul Bellamy",
           "contact:website": "https://www.franceboulangerie.fr/boulangeries/le-fournil-bossard-nantes",
           "cuisine": "sandwich",
@@ -508,29 +526,8 @@
           "payment:debit_cards": "yes",
           "ref:FR:SIRET": "85046663200013",
           "shop": "bakery",
-          "was:name": "Fournil Bossard"
-        }
-      },
-      {
-        "type": "node",
-        "id": 2258874077,
-        "lat": 47.2161595,
-        "lon": -1.5551042,
-        "tags": {
-          "amenity": "cafe",
-          "check_date": "2026-07-12",
-          "contact:housenumber": "14",
-          "contact:instagram": "kook_nantes",
-          "contact:street": "Rue des Carmes",
-          "contact:website": "https://kookbakery.com",
-          "cuisine": "coffee_shop",
-          "name": "Køok",
-          "note": "Ouverture annoncée en novembre 2026 sur le site web",
-          "opening_hours": "off \"En travaux\"",
-          "shop": "bakery",
-          "was:name": "Jean-Claude Biguine",
-          "was:shop": "hairdresser",
-          "wheelchair": "yes"
+          "was:name": "Fournil Bossard",
+          "wheelchair": "no"
         }
       },
       {
@@ -591,7 +588,6 @@
           "brand:wikidata": "Q130232721",
           "check_date": "2025-11-06",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:housenumber": "5",
           "contact:postcode": "44000",
           "contact:street": "Rue des Carmes",
@@ -638,16 +634,17 @@
         "lon": -1.5524479,
         "tags": {
           "check_date": "2026-01-26",
-          "contact:city": "Nantes",
-          "contact:country": "FR",
-          "contact:facebook": "https://www.facebook.com/arnoboulangerie",
+          "contact:email": "arnoboulangeriecreative@gmail.com",
+          "contact:facebook": "arnoboulangerie",
           "contact:housenumber": "16",
+          "contact:instagram": "arno_boulangerie_nantes",
           "contact:phone": "+33 2 40 74 83 65",
-          "contact:postcode": "44000",
           "contact:street": "Rue de Verdun",
           "name": "ArnO",
           "opening_hours": "Mo-Fr 07:30-19:30; Sa 08:00-19:00",
           "organic": "yes",
+          "pastry": "yes",
+          "produced_on_site": "yes",
           "ref:FR:SIRET": "82859925800013",
           "shop": "bakery",
           "wheelchair": "yes"
@@ -679,7 +676,6 @@
         "tags": {
           "check_date": "2025-11-06",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:housenumber": "14",
           "contact:postcode": "44000",
           "contact:street": "Rue de Verdun",
@@ -720,27 +716,30 @@
         "tags": {
           "alt_name": "Les Bien-Aimés",
           "amenity": "cafe",
-          "check_date": "2025-12-08",
-          "check_date:opening_hours": "2025-12-08",
+          "check_date": "2026-08-30",
+          "check_date:opening_hours": "2026-08-30",
           "contact:email": "librairielesbienaimes@gmail.com",
+          "contact:facebook": "Librairie-café-Les-bien-aimées/100064554915304",
           "contact:housenumber": "2",
+          "contact:instagram": "librairielesbienaime.e.s",
+          "contact:mastodon": "@lesbienaimees@mastodon.social",
           "contact:phone": "+33 2 85 37 36 01",
           "contact:street": "Rue de la Paix",
-          "contact:website": "https://www.les-bien-aimes.fr",
+          "contact:website": "https://www.les-bien-aimes.fr/les-bien-aimes",
           "diet:gluten_free": "yes",
           "diet:vegan": "yes",
           "food:cake": "yes",
           "indoor_seating": "yes",
           "lgbtq": "welcome",
           "name": "Les Bien-Aimé·e·s",
-          "opening_hours": "Mo-Sa 11:00-19:00; Fr 11:00-21:30",
+          "opening_hours": "Mo-Sa 10:00-19:00; Fr 10:00-20:30",
           "outdoor_seating": "pedestrian_zone",
           "pastry": "yes",
           "ref:FR:NAF": "47.61Z",
           "ref:FR:SIREN": "793987108",
           "ref:FR:SIRET": "79398710800016",
           "shop": "books",
-          "source:ref": "INSEE - 2025-08",
+          "source:ref:FR": "INSEE - 2025-08",
           "toilets:wheelchair": "no",
           "wheelchair": "yes"
         }
@@ -833,7 +832,6 @@
           "check_date": "2025-12-08",
           "check_date:opening_hours": "2025-12-08",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:housenumber": "2",
           "contact:postcode": "44000",
           "contact:street": "Rue Belle-Image",
@@ -887,34 +885,12 @@
       },
       {
         "type": "node",
-        "id": 2403551999,
-        "lat": 47.2151037,
-        "lon": -1.5547707,
-        "tags": {
-          "check_date": "2025-12-08",
-          "contact:facebook": "Librairie-Lautre-Rive-100054393526353",
-          "contact:housenumber": "21",
-          "contact:phone": "+33 2 40 89 30 76",
-          "contact:street": "Rue de la Paix",
-          "contact:website": "https://www.autrerive-librairie-nantes.fr",
-          "description": "Ouvrages bien-être et spiritualité",
-          "name": "L'Autre Rive",
-          "opening_hours": "Tu-Sa 10:00-19:00",
-          "ref:FR:NAF": "47.61Z",
-          "ref:FR:SIREN": "327402483",
-          "ref:FR:SIRET": "32740248300025",
-          "second_hand": "yes",
-          "shop": "books",
-          "source:ref": "INSEE - 2025-08",
-          "wheelchair": "no"
-        }
-      },
-      {
-        "type": "node",
         "id": 2405828652,
         "lat": 47.219792,
         "lon": -1.5550068,
         "tags": {
+          "brand": "Maison Bécam",
+          "brand:wikidata": "Q130232721",
           "contact:city": "Nantes",
           "contact:housenumber": "4",
           "contact:postcode": "44000",
@@ -981,7 +957,7 @@
         "lat": 47.2168105,
         "lon": -1.5555215,
         "tags": {
-          "check_date": "2026-02-08",
+          "check_date": "2026-08-14",
           "check_date:opening_hours": "2026-02-08",
           "contact:facebook": "Comptoir-de-Québec-1564974773818218",
           "contact:housenumber": "7",
@@ -997,6 +973,17 @@
           "was:name": "Rose poudrée",
           "website": "https://comptoir-de-quebec.com/",
           "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2484986863,
+        "lat": 47.2195107,
+        "lon": -1.5544071,
+        "tags": {
+          "name": "Épicerie de l'Erdre",
+          "opening_hours": "Mo-Su 11:00-02:00",
+          "shop": "convenience"
         }
       },
       {
@@ -1034,7 +1021,6 @@
           "check_date": "2026-02-16",
           "chocolate": "yes",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:facebook": "https://www.facebook.com/maisonbecam.nantes.verdun",
           "contact:housenumber": "19",
           "contact:phone": "+33 2 40 47 18 38",
@@ -1066,7 +1052,6 @@
           "books": "religion",
           "check_date": "2026-01-26",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:facebook": "https://www.facebook.com/siloe.librairie.nantes",
           "contact:housenumber": "3",
           "contact:phone": "+33 2 40 89 11 18",
@@ -1074,6 +1059,7 @@
           "contact:street": "Rue Général Leclerc de Hauteclocque",
           "contact:website": "https://www.siloe-nantes.fr",
           "description": "Librairie généraliste spécialisée dans la littérature religieuse, le christianisme et les grandes traditions.",
+          "email": "librairie@siloe-angers.fr",
           "name": "Librairie Siloë",
           "opening_hours": "Mo 14:00-19:00; Tu-Sa 09:30-19:00",
           "ref:FR:SIRET": "85780061900044",
@@ -1091,7 +1077,6 @@
           "books": "children",
           "check_date": "2026-02-16",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:facebook": "https://www.facebook.com/les-enfants-terribles-120664378033418/",
           "contact:housenumber": "17",
           "contact:phone": "+33 2 51 82 02 15",
@@ -1158,7 +1143,6 @@
           "check_date": "2025-08-21",
           "check_date:opening_hours": "2025-08-21",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:housenumber": "10",
           "contact:postcode": "44000",
           "contact:street": "Quai Turenne",
@@ -1248,7 +1232,7 @@
         "tags": {
           "branch": "Saint Donatien",
           "brand": "Barnabé",
-          "contact:facebook": "https://www.facebook.com/barnabeboulangerie",
+          "contact:facebook": "barnabeboulangerie",
           "contact:instagram": "barnabeboulangerie",
           "contact:website": "https://www.barnabe-stdonatien.fr",
           "name": "Barnabé",
@@ -1261,7 +1245,8 @@
           "ref:FR:SIREN": "880178090",
           "ref:FR:SIRET": "88017809000036",
           "shop": "bakery",
-          "source": "INSEE - 2025-07"
+          "source:ref:FR": "INSEE - 2025-07",
+          "wheelchair": "yes"
         }
       },
       {
@@ -1270,7 +1255,7 @@
         "lat": 47.2029683,
         "lon": -1.5496633,
         "tags": {
-          "check_date": "2026-04-12",
+          "check_date": "2026-10-11",
           "contact:housenumber": "39",
           "contact:street": "Boulevard Victor Hugo",
           "cuisine": "russian",
@@ -1293,7 +1278,6 @@
         "tags": {
           "check_date": "2024-02-28",
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:housenumber": "20",
           "contact:postcode": "44200",
           "contact:street": "Rue Petite Biesse",
@@ -1312,11 +1296,10 @@
         "lat": 47.2049039,
         "lon": -1.5540977,
         "tags": {
-          "check_date": "2025-08-04",
+          "check_date": "2026-10-11",
           "check_date:opening_hours": "2025-08-04",
           "contact:city": "Nantes",
-          "contact:country": "FR",
-          "contact:facebook": "https://www.facebook.com/people/Garcha-indian-store/100063588452013",
+          "contact:facebook": "Garcha-indian-store-100063588452013",
           "contact:housenumber": "2",
           "contact:phone": "+33 7 58 20 80 05",
           "contact:postcode": "44200",
@@ -1334,7 +1317,7 @@
         "lat": 47.2046185,
         "lon": -1.5529703,
         "tags": {
-          "check_date": "2025-08-04",
+          "check_date": "2026-10-11",
           "check_date:opening_hours": "2025-08-04",
           "contact:housenumber": "15",
           "contact:street": "Boulevard Victor Hugo",
@@ -1384,13 +1367,30 @@
         "tags": {
           "brand": "Monop'",
           "brand:wikidata": "Q89913683",
-          "check_date": "2026-04-18",
-          "check_date:opening_hours": "2025-08-04",
+          "check_date": "2026-09-06",
+          "check_date:opening_hours": "2026-08-29",
+          "contact:city": "Nantes",
+          "contact:facebook": "https://www.facebook.com/Monoprix",
           "contact:housenumber": "1",
+          "contact:instagram": "https://www.instagram.com/monoprix/",
+          "contact:phone": "+33 2 44 51 24 35",
+          "contact:postcode": "44200",
           "contact:street": "Boulevard de la Prairie au Duc",
+          "contact:tiktok": "https://www.tiktok.com/@monoprix",
+          "contact:twitter": "https://twitter.com/Monoprix",
           "contact:website": "https://www.monoprix.fr/2818.html",
+          "contact:youtube": "https://www.youtube.com/channel/UCUFmvsGtcpYpEBoW04rm5Gw",
+          "delivery": "yes",
+          "internet_access": "wlan",
+          "internet_access:fee": "no",
           "name": "Monop'",
-          "opening_hours": "Mo-Sa 08:30-21:00; Su 09:00-21:00",
+          "opening_hours": "Mo-Th 08:30-21:00; Fr 08:30-20:00; Sa 08:30-21:00; Su 09:30-20:00",
+          "payment:american_express": "yes",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
           "ref:FR:SIRET": "44465668001236",
           "shop": "convenience",
           "wheelchair": "yes"
@@ -1403,16 +1403,19 @@
         "lon": -1.5537828,
         "tags": {
           "books": "religion",
-          "check_date": "2025-10-12",
+          "check_date": "2026-08-05",
+          "check_date:opening_hours": "2026-08-05",
+          "contact:email": "lelivrechretien@free.fr",
+          "contact:housenumber": "8",
           "contact:phone": "+33 2 40 89 44 79",
           "contact:street": "Quai de Versailles",
           "contact:website": "https://librairie-le-livre.fr",
           "description": "Librairie chrétienne",
-          "email": "lelivrechretien@free.fr",
           "name": "Le Livre",
           "opening_hours": "Tu-Sa 10:00-19:00",
           "ref:FR:SIRET": "44755019500021",
-          "shop": "books"
+          "shop": "books",
+          "wheelchair": "yes"
         }
       },
       {
@@ -1421,26 +1424,25 @@
         "lat": 47.2085251,
         "lon": -1.5299644,
         "tags": {
-          "check_date": "2025-12-28",
-          "check_date:opening_hours": "2025-11-13",
+          "check_date": "2026-08-17",
+          "check_date:opening_hours": "2026-08-17",
+          "contact:facebook": "Boulangerie-Pains-et-Malice-61592536081940",
           "contact:housenumber": "2",
-          "contact:phone": "+33 2 40 89 60 06",
+          "contact:instagram": "painsetmalice",
           "contact:street": "Place de la Galarne",
           "craft": "bakery",
-          "indoor_seating": "no",
-          "internet_access": "no",
-          "name": "Le Fournil de la Galarne",
+          "indoor_seating": "yes",
+          "name": "Pains & Malice",
           "opening_hours": "Mo-Fr 07:00-19:30; Su 07:30-13:00",
-          "outdoor_seating": "veranda",
+          "organic": "yes",
+          "outdoor_seating": "pedestrian_zone",
           "pastry": "yes",
           "payment:cards": "yes",
           "payment:cash": "yes",
           "produced_on_site": "yes",
-          "ref:FR:NAF": "10.71C",
-          "ref:FR:SIREN": "978911139",
           "ref:FR:SIRET": "97891113900019",
           "shop": "bakery",
-          "source:ref": "INSEE - 2025-08",
+          "was:name": "Le Fournil de la Galarne",
           "wheelchair": "yes"
         }
       },
@@ -1481,11 +1483,13 @@
         "lat": 47.2135556,
         "lon": -1.5389825,
         "tags": {
-          "check_date": "2025-11-09",
+          "check_date": "2026-11-24",
+          "check_date:diet:gluten_free": "2026-11-24",
           "contact:facebook": "Le-Fournil-dErwan-100084880502649",
           "contact:housenumber": "2",
           "contact:phone": "+33 2 40 48 03 76",
           "contact:street": "Rue de Cornulier",
+          "diet:gluten_free": "no",
           "indoor_seating": "no",
           "name": "Le Fournil d'Erwan",
           "opening_hours": "Mo-Fr 07:00-19:00; PH off",
@@ -1524,7 +1528,6 @@
         "lon": -1.5515092,
         "tags": {
           "check_date": "2025-05-16",
-          "fixme": "Revoir format des horaires",
           "name": "Épicerie 7/7",
           "opening_hours": "Mo-Sa 18:00-02:00, Su 13:30-02:00",
           "payment:credit_cards": "no",
@@ -1540,7 +1543,7 @@
         "lat": 47.2166452,
         "lon": -1.5468813,
         "tags": {
-          "check_date": "2025-12-31",
+          "check_date": "2026-09-29",
           "contact:housenumber": "1",
           "contact:street": "Place de la Duchesse Anne",
           "level": "0",
@@ -1548,7 +1551,8 @@
           "opening_hours": "Mo-Fr 07:00-20:00; Sa 09:00-20:00",
           "phone": "+33 2 40 29 48 98",
           "shop": "kiosk",
-          "tobacco": "yes"
+          "tobacco": "yes",
+          "wheelchair": "yes"
         }
       },
       {
@@ -1587,6 +1591,22 @@
           "ref:FR:SIRET": "81986658300019",
           "shop": "convenience",
           "source": "INSEE - 2025-08",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4837023996,
+        "lat": 47.2171539,
+        "lon": -1.5456128,
+        "tags": {
+          "check_date": "2026-09-29",
+          "check_date:opening_hours": "2026-09-29",
+          "contact:housenumber": "15 bis",
+          "contact:street": "Allée Commandant Charcot",
+          "name": "Bangla bazar",
+          "opening_hours:signed": "no",
+          "shop": "convenience",
           "wheelchair": "yes"
         }
       },
@@ -1707,48 +1727,18 @@
       },
       {
         "type": "node",
-        "id": 6010488590,
-        "lat": 47.2171256,
-        "lon": -1.5456763,
+        "id": 6010488589,
+        "lat": 47.2174081,
+        "lon": -1.5449821,
         "tags": {
-          "check_date:opening_hours": "2025-03-09",
-          "name": "Jouma market",
-          "opening_hours": "08:00-02:00",
-          "ref:FR:SIRET": "82924097700035",
+          "check_date": "2026-09-29",
+          "contact:facebook": "Les-saveurs-indiennes-100064270080101",
+          "name": "Les saveurs Indiennes",
+          "opening_hours:signed": "no",
+          "ref:FR:SIRET": "82915073900029",
           "shop": "convenience",
-          "wheelchair": "no"
-        }
-      },
-      {
-        "type": "node",
-        "id": 6015554486,
-        "lat": 47.2283798,
-        "lon": -1.5325506,
-        "tags": {
-          "bulk_purchase": "yes",
-          "check_date": "2026-03-22",
-          "check_date:opening_hours": "2026-03-22",
-          "contact:housenumber": "3",
-          "contact:street": "Place Victor Richard",
-          "indoor_seating": "no",
-          "name": "Aux Délices d'Ambre",
-          "opening_hours": "Mo-Fr 07:00-13:30,15:30-19:00",
-          "outdoor_seating": "no",
-          "pastry": "yes",
-          "phone": "+33 2 40 74 62 64",
-          "post_office": "post_partner",
-          "post_office:brand": "Mondial Relay",
-          "post_office:parcel_from": "yes",
-          "post_office:parcel_pickup": "yes",
-          "post_office:parcel_to": "yes",
-          "ref:FR:NAF": "10.71C",
-          "ref:FR:SIREN": "841963192",
-          "ref:FR:SIRET": "84196319200015",
-          "shop": "bakery",
-          "source": "INSEE - 2025-08",
-          "source:bulk_purchase": "Collectif J'aime tes bocaux",
-          "takeaway": "only",
-          "wheelchair": "no"
+          "was:craft": "electronics_repair",
+          "was:name": "Multi presse"
         }
       },
       {
@@ -1757,7 +1747,8 @@
         "lat": 47.2150256,
         "lon": -1.5513983,
         "tags": {
-          "check_date:opening_hours": "2026-05-01",
+          "check_date": "2026-11-11",
+          "check_date:opening_hours": "2026-11-11",
           "collection_times": "Tu-Sa 10:00-18:00 \"Sur rendez-vous\"",
           "contact:facebook": "labouquinerienantaise/",
           "contact:housenumber": "7",
@@ -1767,6 +1758,7 @@
           "contact:street": "Allée du Port Maillard",
           "contact:website": "https://labouquinerienantaise.fr/",
           "description": "Achat/vente de livres d'occasion",
+          "email": "contact@labouquinerienantaise.fr",
           "mapillary": "oWlKlh15SSIsCQnCcIoNCQ",
           "name": "La Bouquinerie Nantaise",
           "note": "Sur la partie recycling voir https://wiki.openstreetmap.org/wiki/WikiProject_CircularEconomy pour plus de détails sur les tags à utiliser",
@@ -1846,6 +1838,7 @@
           "brand:website": "https://www.lamiecaline.com",
           "brand:wikidata": "Q3210704",
           "brand:wikipedia": "fr:La Mie câline",
+          "check_date": "2026-10-10",
           "fax": "+33 2 51 84 01 23",
           "indoor_seating": "no",
           "name": "La Mie Câline",
@@ -1853,7 +1846,6 @@
           "outdoor_seating": "pedestrian_zone",
           "phone": "+33 2 40 89 43 10",
           "shop": "bakery",
-          "survey:date": "2024-08-29",
           "takeaway": "only",
           "website": "https://magasin.lamiecaline.com/magasin/nantes-cassard/281",
           "wheelchair": "yes"
@@ -1946,34 +1938,19 @@
       },
       {
         "type": "node",
-        "id": 6287480272,
-        "lat": 47.2133958,
-        "lon": -1.5540363,
-        "tags": {
-          "check_date": "2026-06-03",
-          "contact:housenumber": "3",
-          "contact:street": "Rue Kervégan",
-          "opening_hours:signed": "no",
-          "shop": "convenience",
-          "was:name": "Aperouest",
-          "wheelchair": "limited",
-          "wheelchair:description": "Seuil de 1 cm à l'entrée et porte battante ouvrant vers l'intérieur"
-        }
-      },
-      {
-        "type": "node",
         "id": 6488818790,
         "lat": 47.2123973,
         "lon": -1.5467796,
         "tags": {
+          "check_date": "2026-10-04",
+          "check_date:opening_hours": "2026-10-04",
           "contact:housenumber": "28",
           "contact:street": "Rue Fouré",
           "name": "maison régionale de l'architecture",
           "office": "association",
-          "opening_hours": "Jun 26-Sep 06: Tu-Su 13:00-19:00; Sep 06-Nov 28: Tu-Sa 14:00-18:00",
+          "opening_hours": "Tu-Fr 14:00-18:00",
           "ref:FR:SIRET": "48139397300047",
           "shop": "books",
-          "survey:date": "2024-06-25",
           "was:name": "Bionant’ Fouré",
           "was:shop": "greengrocer",
           "website": "https://www.ma-paysdelaloire.com/",
@@ -2053,9 +2030,9 @@
           "charity": "yes",
           "contact:city": "Nantes",
           "contact:email": "nantes.ecologie@free.fr",
-          "contact:facebook": "https://www.facebook.com/nantesecologie",
+          "contact:facebook": "nantesecologie",
           "contact:housenumber": "2",
-          "contact:instagram": "https://www.instagram.com/nanteseco",
+          "contact:instagram": "nanteseco",
           "contact:phone": "+33 2 51 82 78 30",
           "contact:postcode": "44000",
           "contact:street": "Allée Baco",
@@ -2130,14 +2107,17 @@
         "lat": 47.2178272,
         "lon": -1.5560693,
         "tags": {
-          "check_date": "2023-11-23",
+          "check_date": "2026-08-23",
+          "contact:housenumber": "6",
           "contact:phone": "+33 9 53 98 36 93",
+          "contact:street": "Rue de l'Hôtel de Ville",
           "contact:website": "https://www.librairie-richard.com/",
           "name": "Librairie Ancienne Richard",
           "opening_hours": "Mo-Fr 09:00-12:00,14:00-18:30; Sa 09:00-12:00,14:00-18:00",
           "ref:FR:SIRET": "40424036800096",
           "second_hand": "yes",
-          "shop": "books"
+          "shop": "books",
+          "wheelchair": "no"
         }
       },
       {
@@ -2159,38 +2139,6 @@
           "shop": "books",
           "source": "INSEE - 2025-08",
           "wheelchair": "limited"
-        }
-      },
-      {
-        "type": "node",
-        "id": 9228281279,
-        "lat": 47.2030775,
-        "lon": -1.5523048,
-        "tags": {
-          "check_date": "2025-09-12",
-          "check_date:opening_hours": "2025-06-08",
-          "contact:housenumber": "39",
-          "contact:street": "Boulevard Gustave Roch",
-          "description": "Épicerie produits exotiques",
-          "level": "0",
-          "name": "Casa Latina",
-          "opening_hours": "Tu-Sa 10:00-19:45",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "post_office": "post_partner",
-          "post_office:brand": "Mondial Relay;Pickup",
-          "post_office:parcel_from": "yes",
-          "post_office:parcel_pickup": "yes",
-          "post_office:parcel_to": "yes",
-          "ref:FR:NAF": "47.29Z",
-          "ref:FR:SIREN": "951677665",
-          "ref:FR:SIRET": "95167766500055",
-          "shop": "convenience",
-          "source:ref": "INSEE - 2025-09",
-          "was:name": "Peps’art",
-          "was:shop": "art",
-          "wheelchair": "limited",
-          "wheelchair:description": "Bouton d'appel à droite de l'entrée pour la mise e' place d'une rampe"
         }
       },
       {
@@ -2225,10 +2173,12 @@
           "brand:wikidata": "Q2904039",
           "brand:wikipedia": "fr:Biocoop",
           "bulk_purchase": "yes",
-          "check_date": "2024-10-26",
+          "check_date": "2026-10-04",
+          "check_date:opening_hours": "2026-10-04",
           "contact:city": "Nantes",
-          "contact:facebook": "https://www.facebook.com/Biocoop.nantescitedescongres",
+          "contact:facebook": "Biocoop.nantescitedescongres",
           "contact:housenumber": "20",
+          "contact:instagram": "biocoop.nantescitedescongres",
           "contact:phone": "+33 2 28 29 10 38",
           "contact:postcode": "44000",
           "contact:street": "Rue De Mayence",
@@ -2236,7 +2186,7 @@
           "fair_trade": "yes",
           "name": "Biocoop",
           "official_name": "Biocoop Nantes Cité des Congrès",
-          "opening_hours": "Mo-Fr 10:00-19:30; Sa 10:00-19:00",
+          "opening_hours": "Mo-Fr 09:30-19:30; Sa 09:30-19:00",
           "organic": "only",
           "ref:FR:SIRET": "85275820000020",
           "shop": "convenience",
@@ -2275,7 +2225,6 @@
         "lon": -1.5485359,
         "tags": {
           "contact:city": "Nantes",
-          "contact:country": "FR",
           "contact:housenumber": "43",
           "contact:phone": "+33 7 82 38 78 66",
           "contact:postcode": "44200",
@@ -2293,7 +2242,8 @@
         "lat": 47.2110681,
         "lon": -1.5453815,
         "tags": {
-          "check_date:opening_hours": "2025-09-20",
+          "check_date": "2026-10-04",
+          "check_date:opening_hours": "2026-10-04",
           "contact:city": "Nantes",
           "contact:email": "contact@boulangeriemata.fr",
           "contact:housenumber": "6",
@@ -2310,7 +2260,6 @@
           "produced_on_site": "yes",
           "ref:FR:SIRET": "91535306400016",
           "shop": "bakery",
-          "survey:date": "2025-09-20",
           "takeaway": "only",
           "wheelchair": "yes"
         }
@@ -2351,7 +2300,7 @@
         "lon": -1.5459831,
         "tags": {
           "books": "comic;manga",
-          "check_date:opening_hours": "2026-06-07",
+          "check_date:opening_hours": "2026-09-29",
           "contact:email": "lacabaneabulles.nantes@gmail.com",
           "contact:housenumber": "17",
           "contact:instagram": "lacabaneabulles.nantes",
@@ -2363,7 +2312,8 @@
           "opening_hours:signed": "no",
           "ref:FR:SIRET": "35247508100019",
           "second_hand": "only",
-          "shop": "books"
+          "shop": "books",
+          "wheelchair": "no"
         }
       },
       {
@@ -2405,7 +2355,7 @@
         "lon": -1.5558808,
         "tags": {
           "brand": "Chez Fred",
-          "check_date": "2026-04-18",
+          "check_date": "2026-07-31",
           "check_date:opening_hours": "2025-12-21",
           "contact:facebook": "chezfred.net",
           "contact:housenumber": "6 Bis",
@@ -2430,6 +2380,7 @@
         "lon": -1.5359696,
         "tags": {
           "bakehouse": "yes",
+          "check_date": "2026-10-13",
           "contact:housenumber": "30",
           "contact:instagram": "panifacture_coulmiers",
           "contact:street": "Rue de Coulmiers",
@@ -2445,7 +2396,6 @@
           "shop": "bakery",
           "source": "INSEE - 2025-12",
           "start_date": "2025-12-09",
-          "survey:date": "2025-12-12",
           "takeaway": "only",
           "wheelchair": "yes"
         }
@@ -2474,21 +2424,23 @@
           "brand:website": "https://www.briochedoree.fr",
           "brand:wikidata": "Q2925606",
           "brand:wikipedia": "fr:Brioche Dorée",
-          "check_date": "2026-06-21",
+          "check_date": "2026-11-26",
+          "check_date:diet:gluten_free": "2026-11-26",
           "contact:city": "Nantes",
           "contact:phone": "+33 2 40 20 60 95",
           "contact:street": "Boulevard du Général de Gaulle",
           "cuisine": "sandwich;pastry",
+          "diet:gluten_free": "no",
           "indoor": "room",
           "indoor_seating": "yes",
           "level": "1",
           "name": "Brioche Dorée",
-          "opening_hours": "Mo-Sa 09:00-20:30",
+          "opening_hours": "Mo-Sa 09:00-19:30",
           "outdoor_seating": "no",
           "ref:FR:SIRET": "31890659101825",
           "room": "shop",
           "shop": "bakery",
-          "website": "https://www.briochedoree.fr/restaurants/29-nantes-c.cial-beaulieu",
+          "website": "https://www.briochedoree.fr/",
           "wheelchair": "yes"
         }
       },
@@ -2508,9 +2460,10 @@
           "indoor_seating": "no",
           "level": "0",
           "name": "Brioche Dorée",
-          "opening_hours": "Mo-Sa 05:00-20:00; Su 06:00-20:00",
+          "opening_hours": "Mo-Th 06:30-19:00; Fr 06:30-20:00; Sa 06:30-18:00; Su 06:30-19:00",
           "outdoor_seating": "no",
           "shop": "bakery",
+          "website": "https://www.briochedoree.fr/",
           "wheelchair": "yes"
         }
       },
@@ -2522,7 +2475,7 @@
           "lon": -1.5558957
         },
         "tags": {
-          "check_date": "2026-03-29",
+          "check_date": "2026-07-31",
           "check_date:opening_hours": "2025-08-01",
           "contact:facebook": "Fermedelaforetvieillevigne44",
           "contact:instagram": "fermedelaforet.fr",
@@ -2539,6 +2492,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-08T15:10:54.611Z",
+  "fetchedAt": "2026-12-09T17:38:07.281Z",
   "staleDataWarning": true
 }

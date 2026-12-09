@@ -247,7 +247,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-07T14:55:36Z",
+      "timestamp_osm_base": "2026-12-09T17:49:30Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -396,6 +396,7 @@
         "lon": -0.5647298,
         "tags": {
           "name": "Presse 2000",
+          "ref:FR:SIRET": "81764114500013",
           "shop": "books"
         }
       },
@@ -553,6 +554,7 @@
           "books": "comic",
           "name": "Disparate",
           "note": "vente et consultation de fanzines",
+          "ref:FR:SIRET": "79317717100030",
           "shop": "books",
           "website": "http://www.disparate.fr/"
         }
@@ -888,6 +890,7 @@
           "currency:XLT": "GEMM",
           "email": "accueil@epicerie-solidaire.fr",
           "name": "L'épicerie Solidaire",
+          "ref:FR:SIRET": "48846352200026",
           "shop": "convenience",
           "website": "https://www.epicerie-solidaire.fr/"
         }
@@ -1219,8 +1222,10 @@
         "lat": 44.8350343,
         "lon": -0.566823,
         "tags": {
-          "name": "épicerie boucherie MAGHNOUJI",
+          "diet:halal": "yes",
+          "name": "Épicerie Boucherie Maghnouji",
           "opening_hours": "Mo-Su,PH 09:00-19:30",
+          "ref:FR:SIRET": "35379641000010",
           "shop": "convenience"
         }
       },
@@ -1284,6 +1289,7 @@
         "lon": -0.5699018,
         "tags": {
           "name": "Sun Exotic",
+          "ref:FR:SIRET": "80821787100025",
           "shop": "convenience"
         }
       },
@@ -1315,6 +1321,7 @@
           "addr:housenumber": "19",
           "addr:street": "Quai des Salinières",
           "name": "Dimi Stocks",
+          "ref:FR:SIRET": "46811243800154",
           "shop": "convenience",
           "survey:date": "2026-06-02"
         }
@@ -1413,6 +1420,7 @@
           "email": "editionsdelacerise@gmail.com",
           "name": "Les Éditions de la Cerise",
           "phone": "+33 5 56 44 11 01",
+          "ref:FR:SIRET": "49305659200022",
           "shop": "books",
           "survey:date": "2026-09-16",
           "website": "https://editionsdelacerise.com/"
@@ -1425,6 +1433,7 @@
         "lon": -0.5665712,
         "tags": {
           "name": "Épicerie générale",
+          "ref:FR:SIRET": "84250337700025",
           "shop": "convenience"
         }
       },
@@ -1572,6 +1581,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-08T15:10:54.611Z",
+  "fetchedAt": "2026-12-09T17:38:07.281Z",
   "staleDataWarning": true
 }

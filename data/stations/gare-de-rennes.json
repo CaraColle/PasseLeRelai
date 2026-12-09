@@ -303,7 +303,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-07T14:57:39Z",
+      "timestamp_osm_base": "2026-12-09T17:51:32Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1612,16 +1612,15 @@
         "lat": 48.1064437,
         "lon": -1.6783492,
         "tags": {
-          "addr:housenumber": "15",
-          "addr:street": "Rue de Plélo",
           "check_date:opening_hours": "2026-01-18",
+          "contact:housenumber": "15",
+          "contact:street": "Rue de Plélo",
           "name": "Assia Market",
           "opening_hours:signed": "no",
           "ref:FR:NAF": "47.11B",
-          "ref:FR:SIREN": "951643022",
-          "ref:FR:SIRET": "95164302200027",
+          "ref:FR:SIRET": "93528395200031",
           "shop": "convenience",
-          "source": "INSEE - 2025-08",
+          "source": "INSEE - 2026-12",
           "wheelchair": "no"
         }
       },
@@ -2342,6 +2341,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-08T15:10:54.611Z",
+  "fetchedAt": "2026-12-09T17:38:07.281Z",
   "staleDataWarning": true
 }

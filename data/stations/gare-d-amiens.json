@@ -231,7 +231,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-07T15:09:59Z",
+      "timestamp_osm_base": "2026-12-09T18:04:43Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -741,24 +741,6 @@
           "name": "Pages d'Encre",
           "opening_hours": "Tu-Sa 10:00-19:00",
           "ref:FR:SIRET": "81113445100020",
-          "shop": "books",
-          "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2015"
-        }
-      },
-      {
-        "type": "node",
-        "id": 3901285778,
-        "lat": 49.8946121,
-        "lon": 2.2977813,
-        "tags": {
-          "contact:city": "Amiens",
-          "contact:housenumber": "11",
-          "contact:phone": "+33 3 60 24 37 86",
-          "contact:postcode": "80000",
-          "contact:street": "Rue des Lombards",
-          "contact:website": "https://www.facebook.com/Chapeau-melon-et-piles-de-livres-179874868773902/",
-          "name": "Chapeau Melon et Piles de Livres",
-          "ref:FR:SIRET": "53489484500013",
           "shop": "books",
           "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2015"
         }
@@ -1275,6 +1257,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-08T15:10:54.611Z",
+  "fetchedAt": "2026-12-09T17:38:07.281Z",
   "staleDataWarning": true
 }

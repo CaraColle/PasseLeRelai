@@ -303,7 +303,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-08T15:11:51Z",
+      "timestamp_osm_base": "2026-07-24T11:04:51Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -313,9 +313,7 @@
         "lat": 48.8513353,
         "lon": 2.3265742,
         "tags": {
-          "check_date:opening_hours": "2026-07-31",
           "name:signed": "no",
-          "opening_hours:signed": "no",
           "shop": "kiosk"
         }
       },
@@ -335,10 +333,8 @@
         "lat": 48.8513169,
         "lon": 2.3332154,
         "tags": {
-          "check_date": "2026-07-31",
-          "check_date:opening_hours": "2026-07-31",
+          "check_date": "2024-10-13",
           "name": "Le kiosque de Paris",
-          "opening_hours:signed": "no",
           "shop": "kiosk",
           "wheelchair": "yes"
         }
@@ -349,7 +345,6 @@
         "lat": 48.8297688,
         "lon": 2.32318,
         "tags": {
-          "check_date": "2026-08-23",
           "indoor_seating": "no",
           "name": "Lorette",
           "old_name": "Le Moulin Vert",
@@ -361,25 +356,6 @@
           "shop": "bakery",
           "takeaway": "only",
           "website": "https://boulangerie-lorette.fr/",
-          "wheelchair": "yes"
-        }
-      },
-      {
-        "type": "node",
-        "id": 418510261,
-        "lat": 48.8316689,
-        "lon": 2.3220071,
-        "tags": {
-          "check_date": "2026-08-23",
-          "indoor_seating": "yes",
-          "name": "L'Atelier des Merveilles",
-          "opening_hours": "Mo-Fr 07:00-20:00; Sa 07:00-19:00",
-          "outdoor_seating": "no",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "ref:FR:SIRET": "93322161600016",
-          "shop": "bakery",
-          "smoking": "no",
           "wheelchair": "yes"
         }
       },
@@ -541,16 +517,36 @@
       },
       {
         "type": "node",
+        "id": 968924214,
+        "lat": 48.8408422,
+        "lon": 2.3172666,
+        "tags": {
+          "amenity": "fuel",
+          "brand": "8 à Huit",
+          "brand:wikidata": "Q2818601",
+          "brand:wikipedia": "fr:BP (entreprise)",
+          "compressed_air": "yes",
+          "fuel:e10": "yes",
+          "fuel:octane_98": "yes",
+          "name": "8 à Huit",
+          "opening_hours": "24/7",
+          "ref:FR:prix-carburants": "75015031",
+          "shop": "convenience",
+          "source": "Ministère de l'Economie, de l'Industrie et du Numérique - 03/2020",
+          "toilets": "yes",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
         "id": 986921145,
         "lat": 48.838628,
         "lon": 2.3117258,
         "tags": {
           "brand": "Coccinelle",
           "brand:wikidata": "Q17561658",
-          "check_date": "2026-08-24",
-          "check_date:opening_hours": "2026-08-24",
+          "check_date": "2024-04-10",
           "name": "Coccinelle Service",
-          "opening_hours": "Mo-Su 08:00-23:00",
           "shop": "convenience",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
         }
@@ -620,8 +616,7 @@
           "name": "Fournil Didot",
           "old_name": "Retrodor",
           "phone": "+33 1 56 08 22 76",
-          "shop": "bakery",
-          "wikidata": "Q139695902"
+          "shop": "bakery"
         }
       },
       {
@@ -718,14 +713,24 @@
       },
       {
         "type": "node",
+        "id": 1264875568,
+        "lat": 48.8515752,
+        "lon": 2.3106959,
+        "tags": {
+          "name": "Maison Lallement",
+          "shop": "bakery",
+          "source": "survey"
+        }
+      },
+      {
+        "type": "node",
         "id": 1264875570,
-        "lat": 48.851796,
-        "lon": 2.313223,
+        "lat": 48.8517588,
+        "lon": 2.3132282,
         "tags": {
           "brand": "Proxi",
           "brand:wikidata": "Q3408522",
           "brand:wikipedia": "fr:Proxi",
-          "check_date": "2026-09-05",
           "name": "Proxi",
           "operator": "Proxi",
           "shop": "convenience",
@@ -766,22 +771,13 @@
       },
       {
         "type": "node",
-        "id": 1406238645,
-        "lat": 48.8279465,
-        "lon": 2.3273604,
+        "id": 1307645906,
+        "lat": 48.8478752,
+        "lon": 2.3121922,
         "tags": {
-          "check_date": "2026-08-23",
-          "check_date:opening_hours": "2025-03-06",
-          "contact:instagram": "boulangerie_alesia",
-          "indoor_seating": "yes",
-          "name": "La Grande Alésia",
-          "opening_hours": "07:00-20:00",
-          "outdoor_seating": "yes",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "shop": "bakery",
-          "smoking": "outside",
-          "wheelchair": "yes"
+          "name": "Alimentation de Breteuil",
+          "shop": "convenience",
+          "source": "survey"
         }
       },
       {
@@ -796,8 +792,7 @@
           "check_date": "2025-06-19",
           "name": "La Fournée d'Augustine",
           "opening_hours": "Mo-Sa 07:30-20:00",
-          "shop": "bakery",
-          "wikidata": "Q139695877"
+          "shop": "bakery"
         }
       },
       {
@@ -806,17 +801,15 @@
         "lat": 48.8343383,
         "lon": 2.3291606,
         "tags": {
-          "contact:facebook": "https://www.facebook.com/profile.php?id=100040953266079",
-          "contact:housenumber": "14",
-          "contact:street": "Rue Boulard",
+          "addr:city": "Paris",
+          "addr:housenumber": "14",
+          "addr:postcode": "75014",
+          "addr:street": "Rue Boulard",
           "description": "Librairie indépendante",
           "name": "La Petite Lumière",
           "opening_hours": "Tu-Sa 10:00-19:30; Mo 12:00-19:30",
           "phone": "+33 1 43 22 32 42",
-          "ref:FR:SIRET": "81205406200011",
-          "ref:vatin": "FR20812054062",
           "shop": "books",
-          "website": "https://www.lapetitelumiere.fr/",
           "wheelchair": "yes"
         }
       },
@@ -848,8 +841,7 @@
           "addr:housenumber": "31",
           "addr:postcode": "75014",
           "addr:street": "Rue du Moulin Vert",
-          "check_date": "2026-08-23",
-          "name": "Librairie Le Livre écarlate",
+          "name": "Librairie Le Livre Écarlate",
           "opening_hours": "Tu-Sa 10:00-19:00; Su 10:00-13:00",
           "phone": "+33 1 45 42 75 30",
           "ref:FR:SIRET": "48887719200010",
@@ -864,15 +856,10 @@
         "lat": 48.8378234,
         "lon": 2.307814,
         "tags": {
-          "heritage": "3",
-          "heritage:operator": "mhs",
-          "mhs:inscription_date": "1984-05-23",
           "name": "Maison Breteau",
           "opening_hours": "Mo-Sa 07:00-20:00",
-          "ref:mhs": "PA00086648",
           "shop": "bakery",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011",
-          "source:heritage": "Ministère de la Culture - 2026-09",
           "wikidata": "Q22922165"
         }
       },
@@ -886,6 +873,17 @@
           "opening_hours": "Mo-Fr 06:30-20:00",
           "shop": "bakery",
           "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1670553016,
+        "lat": 48.8551739,
+        "lon": 2.3065041,
+        "tags": {
+          "name": "Le Notre",
+          "shop": "bakery",
+          "source": "survey"
         }
       },
       {
@@ -917,9 +915,8 @@
           "brand": "U Express",
           "brand:wikidata": "Q2529029",
           "brand:wikipedia": "en:Système U",
-          "check_date": "2026-08-23",
           "name": "U Express",
-          "opening_hours": "Mo-Sa 08:00-22:30; Su 09:00-21:00",
+          "opening_hours": "Mo-Sa 08:00-22:30; Su 09:00-22:30",
           "phone": "+33 9 67 14 08 89",
           "shop": "convenience",
           "website": "https://www.magasins-u.com/magasin/uexpress-parisalesia",
@@ -928,21 +925,11 @@
       },
       {
         "type": "node",
-        "id": 1744501664,
-        "lat": 48.8276552,
-        "lon": 2.3328565,
+        "id": 1744501667,
+        "lat": 48.8270494,
+        "lon": 2.3323405,
         "tags": {
-          "check_date": "2026-11-07",
-          "check_date:opening_hours": "2022-11-13",
-          "indoor_seating": "yes",
-          "opening_hours:signed": "no",
-          "organic": "yes",
-          "outdoor_seating": "no",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "shop": "bakery",
-          "smoking": "no",
-          "wheelchair": "no"
+          "shop": "books"
         }
       },
       {
@@ -983,26 +970,17 @@
         "lon": 2.3068009,
         "tags": {
           "books": "comic",
-          "check_date": "2026-08-10",
+          "check_date": "2025-09-28",
           "check_date:opening_hours": "2025-09-28",
           "contact:city": "Paris 15eme Arrondissement",
-          "contact:email": "vaugirard@bullesentete.com",
-          "contact:facebook": "bullesentete15",
           "contact:housenumber": "235",
-          "contact:instagram": "https://www.instagram.com/bullesentete15/",
           "contact:phone": "+33 1 44 93 70 93",
           "contact:postcode": "75015",
           "contact:street": "Rue de Vaugirard",
-          "contact:website": "https://www.canalbd.net/bulles-en-tete-vaugirard/",
           "name": "Bulles en tête Vaugirard",
           "opening_hours": "Mo-Sa 10:00-20:00",
-          "payment:cash": "yes",
-          "payment:contactless": "yes",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
           "ref:FR:SIRET": "89318668400021",
-          "shop": "books",
-          "wheelchair": "limited"
+          "shop": "books"
         }
       },
       {
@@ -1036,16 +1014,14 @@
           "brand": "Biocoop",
           "brand:wikidata": "Q2904039",
           "bulk_purchase": "yes",
-          "check_date": "2026-11-15",
-          "check_date:opening_hours": "2026-11-15",
-          "email": "equipe.alesia@ruchebiocoop.com",
+          "check_date:opening_hours": "2022-11-13",
           "name": "Biocoop",
-          "opening_hours": "Mo 14:00-20:00; Tu-Sa 10:00-20:00; Su 10:00-13:00",
+          "opening_hours": "Mo 14:30-20:00; Tu-Sa 10:00-20:00; Su 10:00-13:00",
           "operator": "Biocoop",
           "organic": "only",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
-          "phone": "+33 1 77 06 54 88",
+          "phone": "+33 9 50 90 45 33",
           "shop": "convenience",
           "website": "https://ruchebiocoop.com/",
           "wheelchair": "yes"
@@ -1121,11 +1097,10 @@
         "lat": 48.82771,
         "lon": 2.3286319,
         "tags": {
-          "check_date": "2026-08-23",
           "contact:facebook": "https://www.facebook.com/profile.php?id=61573835739156",
           "contact:housenumber": "73",
           "contact:street": "Rue d'Alésia",
-          "name": "Lumière d'août",
+          "name": "Lumière d'Août",
           "opening_hours": "Tu-Sa 10:00-20:00",
           "phone": "+33 1 43 22 85 51",
           "ref:FR:SIRET": "49018678000022",
@@ -1323,8 +1298,7 @@
           "name": "La Parisienne",
           "opening_hours": "Th-Tu 07:00-20:00",
           "shop": "bakery",
-          "wheelchair": "no",
-          "wikidata": "Q139695892"
+          "wheelchair": "no"
         }
       },
       {
@@ -1341,8 +1315,7 @@
           "payment:debit_cards": "yes",
           "shop": "bakery",
           "smoking": "no",
-          "wheelchair": "yes",
-          "wikidata": "Q139695889"
+          "wheelchair": "yes"
         }
       },
       {
@@ -1357,6 +1330,17 @@
           "payment:debit_cards": "yes",
           "shop": "convenience",
           "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2782897032,
+        "lat": 48.8557735,
+        "lon": 2.3333935,
+        "tags": {
+          "name": "Joséphine Bakery",
+          "opening_hours": "Mo-Fr 07:30-19:00",
+          "shop": "bakery"
         }
       },
       {
@@ -1398,8 +1382,7 @@
           "opening_hours": "Mo-Tu,Th-Su 07:00-20:15",
           "outdoor_seating": "terrace",
           "pastry": "yes",
-          "shop": "bakery",
-          "wheelchair": "yes"
+          "shop": "bakery"
         }
       },
       {
@@ -1480,7 +1463,7 @@
         "lat": 48.8477911,
         "lon": 2.3189782,
         "tags": {
-          "check_date": "2026-10-17",
+          "check_date": "2025-10-10",
           "contact:city": "Paris",
           "contact:housenumber": "70",
           "contact:postcode": "75007",
@@ -1496,7 +1479,7 @@
         "lat": 48.8481452,
         "lon": 2.3197595,
         "tags": {
-          "check_date": "2026-10-17",
+          "check_date": "2025-10-10",
           "contact:city": "Paris",
           "contact:housenumber": "60",
           "contact:postcode": "75007",
@@ -1529,7 +1512,13 @@
         "lat": 48.8429707,
         "lon": 2.306787,
         "tags": {
-          "name": "Les delices de May",
+          "contact:city": "Paris",
+          "contact:housenumber": "10",
+          "contact:postcode": "75015",
+          "contact:street": "Rue des Volontaires",
+          "name": "AM Martinho",
+          "opening_hours": "Mo-Fr 07:00-20:00",
+          "pastry": "yes",
           "shop": "bakery",
           "source": "survey"
         }
@@ -1639,6 +1628,19 @@
       },
       {
         "type": "node",
+        "id": 3308069733,
+        "lat": 48.8393432,
+        "lon": 2.3095378,
+        "tags": {
+          "check_date": "2025-06-28",
+          "check_date:opening_hours": "2025-06-28",
+          "name": "Angélique et Nicolas",
+          "opening_hours": "Mo-Sa 07:00-20:00; Su off",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
         "id": 3308069783,
         "lat": 48.8393762,
         "lon": 2.3093305,
@@ -1716,11 +1718,10 @@
         "lat": 48.8303164,
         "lon": 2.3194557,
         "tags": {
-          "check_date": "2026-08-02",
-          "check_date:opening_hours": "2026-08-02",
+          "check_date:opening_hours": "2022-10-20",
           "indoor_seating": "yes",
-          "name": "Talmaître",
-          "opening_hours": "Mo-Sa 07:00-20:30; Su 08:00-14:00",
+          "name": "Talmaitre",
+          "opening_hours": "Mo-Fr 07:00-20:30; Sa 07:00-20:00",
           "outdoor_seating": "yes",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
@@ -1798,7 +1799,6 @@
           "addr:housenumber": "63",
           "addr:postcode": "75014",
           "addr:street": "Rue Raymond Losserand",
-          "check_date": "2026-09-08",
           "check_date:opening_hours": "2026-03-09",
           "name": "Librairie Tropiques",
           "opening_hours": "Mo 13:00-19:30; Tu-Fr 11:00-19:30; Sa 10:00-19:30",
@@ -1824,14 +1824,8 @@
         "lat": 48.8539921,
         "lon": 2.3236131,
         "tags": {
-          "addr:housenumber": "31",
-          "addr:street": "Rue de Varenne",
-          "check_date": "2026-08-28",
-          "check_date:opening_hours": "2026-08-28",
           "name": "Seco",
-          "opening_hours": "Mo-Sa 07:00-20:00",
           "shop": "bakery",
-          "website": "https://www.seccoparis.com/boutiques/",
           "wheelchair": "no"
         }
       },
@@ -1913,7 +1907,7 @@
         "lon": 2.3243586,
         "tags": {
           "books": "comic",
-          "check_date:opening_hours": "2026-10-11",
+          "check_date:opening_hours": "2024-02-15",
           "name": "Sanzot",
           "opening_hours:signed": "no",
           "phone": "+33 1 43 20 47 89",
@@ -1928,16 +1922,12 @@
         "lat": 48.8382661,
         "lon": 2.3112187,
         "tags": {
-          "indoor_seating": "no",
           "name": "Aux Saveurs Du XVème",
           "opening_hours": "Tu-Su 07:00-21:00",
-          "outdoor_seating": "no",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
           "phone": "+33 1 42 73 29 67",
-          "shop": "bakery",
-          "takeaway": "only",
-          "wheelchair": "yes"
+          "shop": "bakery"
         }
       },
       {
@@ -1946,7 +1936,6 @@
         "lat": 48.8320177,
         "lon": 2.3277707,
         "tags": {
-          "changing_table": "no",
           "check_date": "2026-01-12",
           "indoor_seating": "yes",
           "name": "Yana",
@@ -1976,7 +1965,7 @@
         "lat": 48.8482673,
         "lon": 2.3200267,
         "tags": {
-          "check_date": "2026-10-17",
+          "check_date": "2025-10-10",
           "name": "Secco",
           "name:fr": "Secco",
           "opening_hours": "Mo-Sa 07:00-20:00; Jan 01 closed; May 01 closed",
@@ -1991,7 +1980,7 @@
         "tags": {
           "brand": "Les Fournils de France",
           "brand:wikidata": "Q104649900",
-          "check_date": "2026-08-23",
+          "check_date": "2025-06-19",
           "indoor_seating": "no",
           "level": "0",
           "name": "Les Fournils de France",
@@ -2011,7 +2000,6 @@
         "lat": 48.8471306,
         "lon": 2.3322848,
         "tags": {
-          "check_date": "2026-10-17",
           "check_date:opening_hours": "2025-11-28",
           "name": "Librairie Giraud-Badin",
           "opening_hours:signed": "no",
@@ -2106,18 +2094,20 @@
       },
       {
         "type": "node",
-        "id": 5079608826,
-        "lat": 48.8406828,
-        "lon": 2.3342439,
+        "id": 5273855835,
+        "lat": 48.850004,
+        "lon": 2.3232825,
         "tags": {
-          "addr:housenumber": "151b",
-          "addr:street": "Boulevard du Montparnasse",
-          "level": "0",
-          "name": "L'Échappée",
-          "old_name": "Méli-Mélo",
-          "ref:FR:SIRET": "99237098100019",
-          "shop": "bakery",
-          "wheelchair": "no"
+          "check_date:opening_hours": "2024-05-08",
+          "contact:phone": "+33 1 44398100",
+          "contact:website": "http://www.lagrandeepicerie.com/",
+          "name": "La Grande Épicerie de Paris",
+          "opening_hours": "Mo-Sa 08:30-21:00; Su 10:00-20:00",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "shop": "convenience",
+          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+          "wheelchair": "limited"
         }
       },
       {
@@ -2191,14 +2181,9 @@
         "lat": 48.8410783,
         "lon": 2.3083533,
         "tags": {
-          "addr:housenumber": "33",
-          "addr:street": "Rue des Volontaires",
-          "email": "la-cedille@orange.fr",
           "name": "La Cédille",
-          "opening_hours": "Tu-Sa 10:30-14:30, 15:00-19:00",
-          "phone": "+33 1 45 67 67 40",
-          "shop": "books",
-          "website": "https://www.librairielacedilleparis.com/"
+          "opening_hours": "Tu-Sa 10:30-19:00",
+          "shop": "books"
         }
       },
       {
@@ -2224,6 +2209,17 @@
           "name": "NOUS anti-gaspi",
           "shop": "convenience",
           "website": "https://www.nousantigaspi.com/magasins/paris_lecourbe/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5430785259,
+        "lat": 48.8542701,
+        "lon": 2.3069316,
+        "tags": {
+          "check_date": "2025-12-07",
+          "name": "Épicerie de la Tour",
+          "shop": "convenience"
         }
       },
       {
@@ -2311,6 +2307,27 @@
       },
       {
         "type": "node",
+        "id": 6004722633,
+        "lat": 48.8342132,
+        "lon": 2.3216127,
+        "tags": {
+          "addr:city": "Paris",
+          "addr:housenumber": "2",
+          "addr:postcode": "75014",
+          "addr:street": "Place de Moro-Giafferi",
+          "bulk_purchase": "only",
+          "check_date": "2026-07-18",
+          "contact:facebook": "https://www.facebook.com/despotsetduvrac/",
+          "name": "Entre Pots",
+          "opening_hours": "Tu-Th 10:00-13:30,15:30-20:00; Fr 10:00-13:30,15:30-19:00; Sa 10:00-19:00",
+          "organic": "yes",
+          "shop": "convenience",
+          "website": "http://entrepots.strikingly.com",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
         "id": 6283000713,
         "lat": 48.8345334,
         "lon": 2.3189417,
@@ -2319,7 +2336,6 @@
           "addr:housenumber": "56",
           "addr:postcode": "75014",
           "addr:street": "Rue Raymond Losserand",
-          "check_date": "2026-09-08",
           "name": "Librairie Tropiques",
           "nobrand": "yes",
           "opening_hours": "Mo 13:00-19:30; Tu-Fr 11:00-19:30; Sa 10:00-19:30",
@@ -2359,9 +2375,19 @@
         "lon": 2.3342054,
         "tags": {
           "name": "Delpire & Co.",
-          "opening_hours": "Tu-Sa 11:00-19:00",
+          "opening_hours": "We-Sa 11:00-19:00",
           "shop": "books",
           "website": "https://delpireandco.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6929788185,
+        "lat": 48.8551197,
+        "lon": 2.3349064,
+        "tags": {
+          "name": "JC Lattès",
+          "shop": "books"
         }
       },
       {
@@ -2370,12 +2396,11 @@
         "lat": 48.8308323,
         "lon": 2.334695,
         "tags": {
-          "check_date": "2026-08-23",
           "contact:city": "Paris",
           "contact:housenumber": "45",
           "contact:postcode": "75014",
           "contact:street": "Rue de la Tombe Issoire",
-          "name": "Éditions du Dauphin",
+          "name": "Editions du Dauphin",
           "shop": "books"
         }
       },
@@ -2413,9 +2438,8 @@
         "lon": 2.3283,
         "tags": {
           "air_conditioning": "yes",
-          "check_date:opening_hours": "2026-11-11",
+          "check_date": "2024-10-29",
           "contact:city": "Paris",
-          "contact:facebook": "https://www.facebook.com/chantelivreparis",
           "contact:housenumber": "13",
           "contact:instagram": "chantelivreparis",
           "contact:postcode": "75007",
@@ -2423,8 +2447,6 @@
           "name": "Chantelivre",
           "opening_hours": "Mo 13:00-19:30; Tu-Sa 10:00-19:30",
           "phone": "+33 1 45 48 87 90",
-          "ref:FR:SIRET": "30057023100013",
-          "ref:vatin": "FR63300570231",
           "shop": "books",
           "website": "https://www.chantelivre-paris.com/"
         }
@@ -2444,31 +2466,12 @@
       },
       {
         "type": "node",
-        "id": 7113232363,
-        "lat": 48.8287248,
-        "lon": 2.3262092,
-        "tags": {
-          "check_date": "2026-08-23",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "shop": "convenience"
-        }
-      },
-      {
-        "type": "node",
         "id": 7118018820,
         "lat": 48.847469,
         "lon": 2.3300374,
         "tags": {
-          "addr:city": "Paris",
-          "addr:housenumber": "31",
-          "addr:postcode": "75006",
-          "addr:street": "Rue d'Assas",
-          "check_date": "2026-10-17",
           "name": "Bopain",
-          "opening_hours": "Mo-Sa 07:30-20:00",
-          "shop": "bakery",
-          "website": "https://www.instagram.com/bopain.paris/?hl=fr"
+          "shop": "bakery"
         }
       },
       {
@@ -2477,7 +2480,7 @@
         "lat": 48.8280413,
         "lon": 2.3324953,
         "tags": {
-          "check_date": "2026-08-23",
+          "check_date": "2026-01-29",
           "name": "Ganam Mini Market",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
@@ -2627,6 +2630,7 @@
         "lon": 2.3257171,
         "tags": {
           "addr:city": "Paris",
+          "addr:country": "FR",
           "addr:housenumber": "208",
           "addr:postcode": "75014",
           "addr:street": "Avenue du Maine",
@@ -2672,11 +2676,11 @@
           "contact:phone": "+33 1 45 44 71 73",
           "contact:postcode": "75006",
           "contact:street": "Rue de Rennes",
-          "contact:website": "https://www.briochedoree.fr/",
+          "contact:website": "https://www.briochedoree.fr/restaurants/58-paris-150-rue-de-rennes",
           "indoor_seating": "no",
           "name": "Brioche Dorée",
           "official_name": "Brioche Dorée Paris - 150 Rue De Rennes",
-          "opening_hours": "Mo-Fr 07:30-19:30; Sa 07:30-19:00; Su 08:30-18:30",
+          "opening_hours": "Mo-Sa 07:30-20:00",
           "outdoor_seating": "no",
           "ref:FR:SIRET": "31890659101551",
           "shop": "bakery",
@@ -2711,7 +2715,7 @@
         "lat": 48.8405993,
         "lon": 2.3304115,
         "tags": {
-          "check_date": "2026-11-05",
+          "check_date": "2023-05-27",
           "contact:city": "Paris",
           "contact:housenumber": "215",
           "contact:postcode": "75014",
@@ -2721,8 +2725,7 @@
           "payment:cash": "yes",
           "payment:maestro": "yes",
           "phone": "+33 9 80 89 48 61",
-          "shop": "bakery",
-          "wikidata": "Q139695894"
+          "shop": "bakery"
         }
       },
       {
@@ -2738,7 +2741,6 @@
           "branch": "Paris Assas",
           "brand": "U Express",
           "brand:wikidata": "Q2529029",
-          "check_date": "2026-10-17",
           "level": "0",
           "name": "U Express",
           "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-12:30",
@@ -2797,11 +2799,10 @@
           "addr:postcode": "75014",
           "brand": "le marché d'à côté",
           "brand:wikidata": "Q130165186",
-          "check_date": "2026-08-23",
           "diet:halal": "yes",
           "fixme": "Les horaires et le numéro de téléphone diffèrent fortement de ceux notés sur la page web. À vérifier sur place ?",
           "name": "le marché d'à côté",
-          "opening_hours": "Mo-Su 09:00-02:00",
+          "opening_hours": "Mo-Sa 11:00-24:00",
           "payment:app": "yes",
           "payment:apple_pay": "yes",
           "payment:cards": "yes",
@@ -2812,7 +2813,7 @@
           "payment:prepaid_ticket": "yes",
           "phone": "+33 1 45 40 65 14",
           "shop": "convenience",
-          "website": "https://www.franprix.fr/magasins/2196/paris-13-rue-des-plantes",
+          "website": "https://www.franprix.fr/supermarket/2196",
           "wheelchair": "yes"
         }
       },
@@ -2863,7 +2864,6 @@
           "addr:housenumber": "85",
           "addr:postcode": "75014",
           "addr:street": "Rue Raymond Losserand",
-          "check_date": "2026-09-04",
           "diet:vegan": "only",
           "indoor_seating": "yes",
           "kids_area": "no",
@@ -2908,7 +2908,7 @@
           "phone": "+33 6 58 38 53 27",
           "shop": "convenience",
           "toilets": "no",
-          "website": "https://www.coccinelle.fr/magasin/paris-14eme"
+          "website": "https://www.coccinelle.fr/Trouver_Un_Magasin/Details/coccimarket-city---easy/paris/5-rue-auguste-mie"
         }
       },
       {
@@ -2989,7 +2989,7 @@
           "opening_hours": "Mo-Su 08:00-24:00",
           "phone": "+33 1 43 56 67 38",
           "shop": "convenience",
-          "website": "https://www.coccinelle.fr/magasin/paris-15eme-3",
+          "website": "https://www.coccinelle.fr/Trouver_Un_Magasin/Details/coccinelle-express/paris/22-rue-st-amand",
           "wheelchair": "yes"
         }
       },
@@ -3027,8 +3027,7 @@
           "brand:wikidata": "Q90020480",
           "name": "CocciMarket",
           "opening_hours": "Mo-Sa 07:30-01:00, Su 09:00-23:00",
-          "shop": "convenience",
-          "website": "https://www.coccinelle.fr/magasin/paris-15eme"
+          "shop": "convenience"
         }
       },
       {
@@ -3038,7 +3037,7 @@
         "lon": 2.3244986,
         "tags": {
           "name": "Paris Baguette",
-          "opening_hours": "Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 08:00-20:00",
+          "opening_hours": "Mo-Fr 07:00-22:00, Sa 08:00-22:00, Su 08:00-20:00",
           "shop": "bakery"
         }
       },
@@ -3090,18 +3089,17 @@
         "lat": 48.8417279,
         "lon": 2.3311153,
         "tags": {
-          "check_date": "2026-11-04",
-          "contact:housenumber": "125",
-          "contact:street": "Boulevard du Montparnasse",
+          "addr:city": "Paris",
+          "addr:housenumber": "125",
+          "addr:postcode": "75006",
+          "addr:street": "Boulevard du Montparnasse",
+          "check_date": "2025-11-27",
           "level": "0",
           "name": "Librairie Tschann",
-          "opening_hours": "Mo-We 10:00-20:00; Th-Sa 10:00-22:00; Su 10:00-19:00",
+          "opening_hours": "Mo-We 10:00-20:00, Th-Sa 10:00-22:00, Su 10:00-19:00",
           "phone": "+33 1 43 35 42 05",
-          "ref:FR:SIRET": "55206077400015",
-          "ref:vatin": "FR66552060774",
           "shop": "books",
           "wheelchair": "no",
-          "wikidata": "Q53379297",
           "wikipedia": "fr:Tschann (librairie)"
         }
       },
@@ -3136,7 +3134,6 @@
           "addr:housenumber": "18",
           "addr:postcode": "75006",
           "addr:street": "Rue Le Verrier",
-          "check_date": "2026-08-02",
           "name": "Les Libres Champs",
           "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-14:00,15:00-18:00",
           "shop": "books"
@@ -3208,7 +3205,6 @@
           "books": "textbook",
           "contact:email": "leneuviemepays@gmail.com",
           "name": "Le neuvième pays",
-          "opening_hours": "Tu-Sa 11:30-19:30",
           "operator": "Sophie Semin-Handke",
           "owner": "Sophie Semin-Handke",
           "phone": "+33 975385780",
@@ -3283,7 +3279,6 @@
         "lat": 48.850571,
         "lon": 2.3194445,
         "tags": {
-          "check_date": "2026-11-07",
           "name": "Niwa",
           "shop": "bakery"
         }
@@ -3305,10 +3300,8 @@
         "lat": 48.8425013,
         "lon": 2.3246375,
         "tags": {
-          "name": "Exo Plus",
-          "opening_hours": "Mo-Su 00:00-02:00, 12:00-24:00",
-          "shop": "convenience",
-          "wheelchair": "yes"
+          "name": "Mini Super",
+          "shop": "convenience"
         }
       },
       {
@@ -3383,10 +3376,7 @@
         "lat": 48.8341448,
         "lon": 2.3180273,
         "tags": {
-          "brand": "Proxi",
-          "brand:wikidata": "Q3408522",
-          "check_date": "2026-08-23",
-          "name": "Proxi",
+          "name": "Eureka Market",
           "nobrand": "yes",
           "payment:cards": "yes",
           "payment:cash": "yes",
@@ -3398,30 +3388,13 @@
       },
       {
         "type": "node",
-        "id": 9877588006,
-        "lat": 48.8451501,
-        "lon": 2.325344,
-        "tags": {
-          "contact:instagram": "bopain.paris",
-          "name": "Bopain",
-          "ref:FR:SIRET": "95221982200022",
-          "shop": "bakery"
-        }
-      },
-      {
-        "type": "node",
         "id": 9877619397,
         "lat": 48.8448599,
         "lon": 2.3241432,
         "tags": {
-          "addr:housenumber": "18",
-          "addr:street": "Rue Littré",
           "alt_name": "Mie Amor",
-          "check_date": "2026-09-23",
-          "check_date:opening_hours": "2026-09-23",
           "name": "Léa & Gilles",
-          "opening_hours": "Mo-Fr 07:00-20:30; Sa 07:00-20:00",
-          "phone": "+33 9 81 96 89 44",
+          "opening_hours": "Mo-Fr 07:00-20:30, Sa 07:00-20:00",
           "shop": "bakery",
           "website": "https://leaetgilles.fr"
         }
@@ -3458,9 +3431,6 @@
         "lat": 48.8469809,
         "lon": 2.331399,
         "tags": {
-          "addr:housenumber": "7",
-          "addr:street": "Rue de Fleurus",
-          "check_date": "2026-10-17",
           "name": "Bread & Roses",
           "opening_hours": "Tu-Su 10:00-19:00",
           "organic": "yes",
@@ -3535,16 +3505,6 @@
       },
       {
         "type": "node",
-        "id": 9987912663,
-        "lat": 48.8557484,
-        "lon": 2.3252193,
-        "tags": {
-          "name": "THE FRENCH BASTARDS",
-          "shop": "bakery"
-        }
-      },
-      {
-        "type": "node",
         "id": 9988047841,
         "lat": 48.8556334,
         "lon": 2.3256454,
@@ -3608,13 +3568,12 @@
       {
         "type": "node",
         "id": 10130786576,
-        "lat": 48.8388971,
-        "lon": 2.3220366,
+        "lat": 48.8387799,
+        "lon": 2.3220853,
         "tags": {
           "name": "Le kiosque de Paris",
           "opening_hours": "Mo-Sa 08:00-20:00",
-          "shop": "kiosk",
-          "wheelchair": "yes"
+          "shop": "kiosk"
         }
       },
       {
@@ -3720,7 +3679,6 @@
         "lat": 48.8498837,
         "lon": 2.3282352,
         "tags": {
-          "check_date": "2026-10-17",
           "name": "Au Verger d'Assas",
           "opening_hours": "Tu-Su 09:00-01:00, Fr-Sa 09:00-02:00",
           "shop": "convenience"
@@ -3827,7 +3785,6 @@
         "lat": 48.8490614,
         "lon": 2.3290227,
         "tags": {
-          "check_date": "2026-10-04",
           "name": "Secco",
           "opening_hours": "Mo-Sa 07:00-20:00; Jan 1,May 1 closed",
           "shop": "bakery",
@@ -3845,7 +3802,6 @@
           "books": "art",
           "check_date": "2025-05-01",
           "contact:instagram": "https://www.instagram.com/skira_arte",
-          "email": "paris.boutique@skira-arte.com",
           "name": "Skira",
           "phone": "+33 1 43 35 07 72",
           "shop": "books",
@@ -3858,9 +3814,7 @@
         "lat": 48.8404592,
         "lon": 2.3277177,
         "tags": {
-          "check_date:opening_hours": "2026-11-05",
           "name": "Albin Michel",
-          "opening_hours:signed": "no",
           "shop": "books"
         }
       },
@@ -3902,23 +3856,12 @@
         "lat": 48.8375264,
         "lon": 2.3195399,
         "tags": {
-          "check_date": "2026-08-23",
           "name": "Gereso",
           "opening_hours": "Mo-Fr 08:30-18:00",
           "shop": "books",
           "survey:date": "2023-10-07",
           "website": "https://librairie.gereso.com/",
           "wheelchair": "yes"
-        }
-      },
-      {
-        "type": "node",
-        "id": 11300571529,
-        "lat": 48.8363553,
-        "lon": 2.3201078,
-        "tags": {
-          "name": "Marché de l'Ouest",
-          "shop": "convenience"
         }
       },
       {
@@ -4036,11 +3979,10 @@
       {
         "type": "node",
         "id": 11808164267,
-        "lat": 48.8316154,
-        "lon": 2.3219563,
+        "lat": 48.8316023,
+        "lon": 2.3219384,
         "tags": {
-          "name": "Istiak",
-          "ref:FR:SIRET": "99126661000013",
+          "name:signed": "no",
           "shop": "convenience"
         }
       },
@@ -4070,6 +4012,19 @@
         "tags": {
           "name": "Pyramide",
           "ref:FR:SIRET": "81052019700015",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11950573764,
+        "lat": 48.8483826,
+        "lon": 2.320706,
+        "tags": {
+          "brand": "Monop'",
+          "brand:wikidata": "Q89913683",
+          "name": "Monop'",
+          "opening_hours": "Mo-Sa 07:00-21:00, Su 08:00-21:00",
           "shop": "convenience"
         }
       },
@@ -4137,7 +4092,6 @@
         "lat": 48.8319332,
         "lon": 2.3280917,
         "tags": {
-          "check_date:opening_hours": "2026-07-31",
           "name": "Flora Lit",
           "opening_hours": "Tu-Sa 10:30-19:30",
           "ref:FR:SIREN": "913787438",
@@ -4245,7 +4199,6 @@
         "lat": 48.8468175,
         "lon": 2.3303531,
         "tags": {
-          "check_date": "2026-10-17",
           "name": "La Belle Épicerie",
           "opening_hours": "Mo-Sa 10:00-14:30,16:30-20:00",
           "shop": "convenience"
@@ -4266,13 +4219,13 @@
       {
         "type": "node",
         "id": 13686351702,
-        "lat": 48.8556637,
-        "lon": 2.333241,
+        "lat": 48.8557104,
+        "lon": 2.3332001,
         "tags": {
           "addr:housenumber": "35",
           "addr:postcode": "75006",
           "addr:street": "Rue Jacob",
-          "check_date": "2026-11-29",
+          "check_date": "2026-03-28",
           "check_date:opening_hours": "2026-03-28",
           "contact:facebook": "librairiedesfemmes",
           "contact:instagram": "librairie_des_femmes",
@@ -4285,56 +4238,6 @@
           "phone": "+33 1 42 60 93 76",
           "shop": "books",
           "website": "https://www.librairie-des-femmes.fr/"
-        }
-      },
-      {
-        "type": "node",
-        "id": 14064571599,
-        "lat": 48.8331741,
-        "lon": 2.3249585,
-        "tags": {
-          "name": "Access Multiservices",
-          "shop": "convenience"
-        }
-      },
-      {
-        "type": "node",
-        "id": 14115379167,
-        "lat": 48.8263718,
-        "lon": 2.3320376,
-        "tags": {
-          "check_date": "2026-08-23",
-          "shop": "books"
-        }
-      },
-      {
-        "type": "node",
-        "id": 14152946562,
-        "lat": 48.8524227,
-        "lon": 2.309408,
-        "tags": {
-          "shop": "books"
-        }
-      },
-      {
-        "type": "node",
-        "id": 14356678061,
-        "lat": 48.8502318,
-        "lon": 2.3182626,
-        "tags": {
-          "name": "Librairie jeunesse",
-          "shop": "books"
-        }
-      },
-      {
-        "type": "node",
-        "id": 14454205736,
-        "lat": 48.8551187,
-        "lon": 2.3348931,
-        "tags": {
-          "name": "Métamorphoses",
-          "shop": "books",
-          "website": "https://librairiemetamorphoses.com"
         }
       },
       {
@@ -4387,22 +4290,6 @@
       },
       {
         "type": "way",
-        "id": 399966254,
-        "center": {
-          "lat": 48.8410393,
-          "lon": 2.3209334
-        },
-        "tags": {
-          "brand": "Brioche Dorée",
-          "brand:wikidata": "Q2925606",
-          "indoor": "room",
-          "level": "0",
-          "name": "Brioche Dorée",
-          "shop": "bakery"
-        }
-      },
-      {
-        "type": "way",
         "id": 409279724,
         "center": {
           "lat": 48.8403507,
@@ -4435,10 +4322,28 @@
           "indoor": "room",
           "level": "2",
           "name": "Brioche Dorée",
-          "opening_hours": "Mo-Su 06:00-21:00",
           "operator": "Groupe Le Duff",
           "shop": "bakery",
-          "website": "https://www.briochedoree.fr/",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "way",
+        "id": 654569075,
+        "center": {
+          "lat": 48.8404118,
+          "lon": 2.3209795
+        },
+        "tags": {
+          "brand": "Millie's Cookies",
+          "brand:wikidata": "Q1935533",
+          "indoor": "room",
+          "level": "2",
+          "name": "Millie's Cookies",
+          "opening_hours": "Mo-Th,Sa 06:30-20:00; Fr 06:00-20:30; Su 07:00-20:30",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "shop": "bakery",
           "wheelchair": "yes"
         }
       },
@@ -4452,7 +4357,7 @@
         "tags": {
           "brand": "Eric Kayser",
           "brand:wikidata": "Q99231745",
-          "check_date": "2026-10-17",
+          "check_date": "2025-10-10",
           "contact:housenumber": "1",
           "contact:street": "Boulevard du Montparnasse",
           "indoor": "room",
@@ -4536,6 +4441,22 @@
       },
       {
         "type": "way",
+        "id": 1023663131,
+        "center": {
+          "lat": 48.8332568,
+          "lon": 2.3327394
+        },
+        "tags": {
+          "building": "yes",
+          "check_date": "2024-09-15",
+          "name": "Le kiosque de Paris",
+          "shop": "kiosk",
+          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2022",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "way",
         "id": 1075532479,
         "center": {
           "lat": 48.8441999,
@@ -4543,9 +4464,7 @@
         },
         "tags": {
           "building": "kiosk",
-          "check_date:opening_hours": "2026-09-09",
           "name:signed": "no",
-          "opening_hours:signed": "no",
           "shop": "kiosk"
         }
       },
@@ -4558,8 +4477,6 @@
         },
         "tags": {
           "building": "yes",
-          "check_date": "2026-08-29",
-          "name:signed": "no",
           "shop": "kiosk",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
         }
@@ -4573,7 +4490,7 @@
         },
         "tags": {
           "building": "yes",
-          "check_date": "2026-08-29",
+          "check_date": "2025-12-07",
           "name": "Le Kiosque de Paris",
           "shop": "kiosk",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
@@ -4618,7 +4535,6 @@
           "building": "hut",
           "building:colour": "green",
           "building:levels": "1",
-          "building:material": "metal",
           "check_date:opening_hours": "2025-06-19",
           "name:signed": "no",
           "opening_hours": "Mo-Fr 07:00-19:30; Sa 07:30-19:30; Su 07:30-14:30",
@@ -4630,6 +4546,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-08T15:10:54.611Z",
+  "fetchedAt": "2026-12-09T17:38:07.281Z",
   "staleDataWarning": true
 }

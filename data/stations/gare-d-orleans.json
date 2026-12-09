@@ -259,7 +259,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-05T13:15:09Z",
+      "timestamp_osm_base": "2026-12-09T18:07:44Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -306,10 +306,6 @@
         "lat": 47.9022529,
         "lon": 1.9048114,
         "tags": {
-          "addr:city": "Orléans",
-          "addr:housenumber": "15",
-          "addr:postcode": "45000",
-          "addr:street": "Place du Martroi",
           "check_date:opening_hours": "2025-01-15",
           "contact:city": "Orléans",
           "contact:facebook": "https://www.facebook.com/profile.php?id=100042074305163",
@@ -715,11 +711,11 @@
         "lat": 47.9061255,
         "lon": 1.9140549,
         "tags": {
-          "addr:street": "Rue du Faubourg Saint-Vincent",
           "contact:city": "Orléans",
           "contact:housenumber": "23",
           "contact:phone": "+33238533574",
           "contact:postcode": "45000",
+          "contact:street": "Rue du Faubourg Saint-Vincent",
           "name": "Beulque Alain",
           "opening_hours": "Mo-Tu,Th-Sa 07:50-13:30,15:30-19:30; Su 07:30-13:30",
           "payment:credit_cards": "yes",
@@ -1065,9 +1061,10 @@
         "lat": 47.9121406,
         "lon": 1.9087083,
         "tags": {
-          "addr:city": "Orléans",
-          "addr:housenumber": "9",
-          "addr:postcode": "45000",
+          "contact:city": "Orléans",
+          "contact:housenumber": "9",
+          "contact:postcode": "45000",
+          "contact:street": "Rue Émile Zola",
           "email": "contact@librairielaique.fr",
           "name": "Librairie Laïque Coop du Livre",
           "phone": "+33 238619900",
@@ -1210,6 +1207,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-08T15:10:54.611Z",
+  "fetchedAt": "2026-12-09T17:38:07.281Z",
   "staleDataWarning": true
 }
