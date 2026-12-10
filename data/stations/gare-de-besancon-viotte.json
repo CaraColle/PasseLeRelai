@@ -291,7 +291,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-05T13:14:07Z",
+      "timestamp_osm_base": "2026-12-10T19:38:20Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1025,6 +1025,7 @@
           "check_date:opening_hours": "2024-05-25",
           "name": "Epicerie Orientale",
           "opening_hours:signed": "no",
+          "ref:FR:SIRET": "84044034100039",
           "shop": "convenience",
           "wheelchair": "yes"
         }
@@ -1274,6 +1275,7 @@
         "lon": 6.0304912,
         "tags": {
           "name": "Mini Marcket",
+          "ref:FR:SIRET": "90502187900010",
           "shop": "convenience"
         }
       },
@@ -1372,6 +1374,7 @@
           "operator:wikidata": "Q2981692",
           "ref:FR:NAF": "4711B",
           "ref:FR:SIREN": "887603215",
+          "ref:FR:SIRET": "88760321500039",
           "ref:vatin": "FR92887603215",
           "shop": "convenience",
           "start_date": "2025-07-21",
@@ -1386,6 +1389,7 @@
         "tags": {
           "name": "Le Fournil des Chaprais",
           "opening_hours": "Tu-Sa 07:15-13:00; Su 07:15-12:30",
+          "ref:FR:SIRET": "48972508500026",
           "shop": "bakery",
           "wheelchair": "no"
         }
@@ -1452,6 +1456,7 @@
           "level": "0",
           "name": "Amman alimentation",
           "ref:FR:SIREN": "895183630",
+          "ref:FR:SIRET": "88760321500021",
           "shop": "convenience",
           "wheelchair": "yes"
         }
@@ -1561,6 +1566,7 @@
           "payment:ticket_restaurant": "yes",
           "payment:visa": "yes",
           "phone": "+33 9 51 09 17 40",
+          "ref:FR:SIRET": "50854582900048",
           "shop": "bakery",
           "website": "https://la-ptite-boulange.eatbu.com/",
           "wheelchair": "yes"
@@ -1595,6 +1601,7 @@
         "lon": 6.0185062,
         "tags": {
           "name": "Ariana",
+          "ref:FR:SIRET": "90220689500010",
           "shop": "convenience",
           "wheelchair": "yes"
         }
@@ -1631,6 +1638,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-09T17:38:07.281Z",
+  "fetchedAt": "2026-12-10T19:14:17.470Z",
   "staleDataWarning": true
 }

@@ -263,7 +263,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-09T17:41:25Z",
+      "timestamp_osm_base": "2026-12-10T19:19:08Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -287,6 +287,7 @@
         "lon": 2.3761667,
         "tags": {
           "contact:city": "Paris",
+          "contact:facebook": "https://www.facebook.com/TerrassedeGutenberg",
           "contact:housenumber": "9",
           "contact:phone": "+33 1 43 07 42 15",
           "contact:postcode": "75012",
@@ -295,8 +296,9 @@
           "description": "Librairie indépendante",
           "level": "0",
           "name": "La Terrasse de Gutenberg",
-          "opening_hours": "Tu-Su 10:00-20:00",
+          "opening_hours": "Tu-Su 10:00-19:30",
           "ref:FR:SIRET": "44295436800019",
+          "ref:vatin": "FR73442954368",
           "shop": "books",
           "wheelchair": "limited"
         }
@@ -4982,6 +4984,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-09T17:38:07.281Z",
+  "fetchedAt": "2026-12-10T19:14:17.470Z",
   "staleDataWarning": true
 }

@@ -271,7 +271,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-09T17:44:26Z",
+      "timestamp_osm_base": "2026-12-10T19:22:09Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -955,7 +955,7 @@
           "cuisine": "sandwich",
           "description": "Pains Rustiques; Patisseries; Sandwicherie; Boissons",
           "name": "La Panetière",
-          "opening_hours": "Mo-Su 07:00-20:00",
+          "opening_hours": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
           "pastry": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -1260,7 +1260,7 @@
           "cuisine": "coffee_shop;sandwich",
           "indoor_seating": "yes",
           "name": "La Panetière",
-          "opening_hours": "Mo-Su 07:00-20:00",
+          "opening_hours": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
           "outdoor_seating": "no",
           "pastry": "yes",
           "payment:contactless": "yes",
@@ -1589,7 +1589,7 @@
           "cuisine": "sandwich",
           "indoor_seating": "yes",
           "name": "La Panetière",
-          "opening_hours": "Mo-Su 07:00-20:00",
+          "opening_hours": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
           "opening_hours:signed": "no",
           "outdoor_seating": "yes",
           "pastry": "yes",
@@ -3452,6 +3452,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-09T17:38:07.281Z",
+  "fetchedAt": "2026-12-10T19:14:17.470Z",
   "staleDataWarning": true
 }

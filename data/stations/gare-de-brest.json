@@ -267,7 +267,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-05-31T22:37:44Z",
+      "timestamp_osm_base": "2026-12-10T19:34:20Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -279,7 +279,7 @@
         "tags": {
           "cuisine": "sandwich",
           "name": "Le Fournil du Port",
-          "opening_hours": "Mo-Fr 11:30-13:45",
+          "opening_hours": "Mo-Fr 11:45-13:45",
           "ref:FR:SIRET": "51802743800036",
           "shop": "bakery"
         }
@@ -290,24 +290,30 @@
         "lat": 48.3926788,
         "lon": -4.4819779,
         "tags": {
-          "addr:housenumber": "45",
-          "addr:postcode": "29200",
-          "addr:street": "Rue Jean Jaurès",
           "brand": "La Mie Câline",
           "brand:wikidata": "Q3210704",
           "brand:wikipedia": "fr:La Mie câline",
+          "check_date": "2026-10-02",
           "check_date:opening_hours": "2025-09-18",
+          "contact:city": "Brest",
+          "contact:housenumber": "45",
+          "contact:phone": "+33 2 98 80 13 61",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Jean Jaurès",
+          "contact:website": "https://www.lamiecaline.com/boutiques/brest-jean-jaures/",
           "indoor_seating": "yes",
           "name": "La Mie Câline",
-          "opening_hours": "Mo-Su 07:00-20:00",
+          "opening_hours": "Mo-Fr,Su 07:00-20:00; Sa off",
           "outdoor_seating": "no",
-          "phone": "+33298801361",
-          "ref:FR:NAF": "10.71B",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "ref:FR:NAF": "47.24Y",
           "ref:FR:SIREN": "489660381",
           "ref:FR:SIRET": "48966038100018",
           "shop": "bakery",
           "source": "INSEE - 2025-06",
-          "website": "https://magasin.lamiecaline.com/magasin/brest-jean-jaures/146"
+          "wheelchair": "yes"
         }
       },
       {
@@ -323,26 +329,17 @@
       },
       {
         "type": "node",
-        "id": 738042139,
-        "lat": 48.3856352,
-        "lon": -4.4887878,
-        "tags": {
-          "check_date": "2026-03-27",
-          "check_date:opening_hours": "2026-03-27",
-          "contact:website": "https://www.enracines-brest.fr",
-          "name": "Enracinés!",
-          "note": "cantine, marché, café",
-          "opening_hours": "We 10:00-22:00, Th,Fr 10:00-01:00, Sa 11:00-15:00, Mo,Tu 11:00-15:00",
-          "shop": "convenience",
-          "start_date": "2021-06-03"
-        }
-      },
-      {
-        "type": "node",
         "id": 738042146,
         "lat": 48.387246,
         "lon": -4.4858116,
         "tags": {
+          "contact:city": "Brest",
+          "contact:facebook": "https://www.facebook.com/p/Nektar-La-P%C3%A2tisserie-Par-Les-Jardins-Du-Prieur%C3%A9-100063565743411/",
+          "contact:housenumber": "13",
+          "contact:instagram": "https://www.instagram.com/nektarpatisserieboulangerie/",
+          "contact:postcode": "29200",
+          "contact:street": "Rue de Lyon",
+          "contact:website": "https://patisserie-nektar.fr/boutiques/",
           "name": "Nektar",
           "opening_hours": "Mo-Sa 07:00-19:00; Su 07:00-13:30",
           "ref:FR:SIRET": "83999632900018",
@@ -357,13 +354,19 @@
         "tags": {
           "addr:housenumber": "11",
           "addr:street": "Rue Danton",
+          "check_date": "2026-10-05",
+          "check_date:opening_hours": "2026-10-05",
           "name": "Au Bon Pain Chaud",
           "opening_hours": "Mo-Sa 07:00-20:00; Su 08:00-13:00,15:30-19:00",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:NAF": "10.71B",
           "ref:FR:SIREN": "390664399",
           "ref:FR:SIRET": "39066439900156",
           "shop": "bakery",
-          "source": "INSEE - 2025-07"
+          "source": "INSEE - 2025-07",
+          "wheelchair": "no"
         }
       },
       {
@@ -372,24 +375,42 @@
         "lat": 48.3922027,
         "lon": -4.4799605,
         "tags": {
+          "automatic_door": "motion",
+          "check_date": "2026-10-23",
+          "contact:city": "Brest",
+          "contact:facebook": "https://www.facebook.com/BaguetteTradition-100075978377522/",
+          "contact:housenumber": "38",
+          "contact:instagram": "baguette.et.tradition",
+          "contact:phone": "+33 2 98 44 56 38",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Yves Collet",
+          "dog": "no",
+          "door": "sliding",
+          "door:wings": "2",
+          "indoor_seating": "no",
           "name": "Baguette et tradition",
           "opening_hours": "Mo-Fr 07:00-14:00,15:30-19:00; Sa 07:00-15:00; Su off",
           "operator": "Henri Garoche",
+          "outdoor_seating": "no",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:SIRET": "89316394900017",
-          "shop": "bakery"
+          "shop": "bakery",
+          "wheelchair": "yes"
         }
       },
       {
         "type": "node",
         "id": 738042292,
-        "lat": 48.3859348,
-        "lon": -4.4907876,
+        "lat": 48.3859399,
+        "lon": -4.4907817,
         "tags": {
-          "check_date": "2025-05-04",
+          "check_date": "2026-03-15",
           "level": "0",
           "name": "Le Fournil de Siam",
           "opening_hours": "Tu-Sa 07:00-19:00",
-          "ref:FR:SIRET": "51032692900039",
+          "ref:FR:SIRET": "10839736500017",
           "shop": "bakery",
           "wheelchair": "no"
         }
@@ -401,14 +422,22 @@
         "lon": -4.4814041,
         "tags": {
           "addr:city": "Brest",
+          "air_conditioning": "no",
+          "check_date": "2026-10-26",
+          "check_date:diet:gluten_free": "2026-08-19",
           "check_date:opening_hours": "2026-05-14",
+          "contact:phone": "+33 2 98 44 96 07",
+          "diet:gluten_free": "no",
           "indoor_seating": "no",
           "name": "La Fournée à Brest",
           "opening_hours": "Mo-Sa 07:30-19:30",
+          "organic": "yes",
           "outdoor_seating": "no",
+          "pastry_shop": "yes",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
           "ref:FR:SIRET": "79517679100015",
+          "reusable_packaging:offer": "no",
           "shop": "bakery",
           "takeaway": "only",
           "wheelchair": "yes"
@@ -420,30 +449,70 @@
         "lat": 48.3965905,
         "lon": -4.4764566,
         "tags": {
-          "addr:city": "Brest",
-          "addr:housenumber": "144",
-          "addr:postcode": "29200",
-          "addr:street": "Rue Jean Jaurès",
+          "check_date": "2026-10-05",
+          "contact:city": "Brest",
+          "contact:housenumber": "144",
+          "contact:phone": "+33 9 84 67 89 23",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Jean Jaurès",
           "name": "Istanbul Market",
           "opening_hours": "Mo 14:00-20:00; Tu-Su 10:00-20:00",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "ref:FR:SIRET": "42363342900018",
           "shop": "convenience"
         }
       },
       {
         "type": "node",
         "id": 738932379,
-        "lat": 48.3900891,
-        "lon": -4.4900539,
+        "lat": 48.3900987,
+        "lon": -4.4900713,
         "tags": {
-          "addr:housenumber": "4",
-          "addr:street": "Rue Duquesne",
-          "cuisine": "vietnamese",
+          "air_conditioning": "yes",
+          "automatic_door": "motion",
+          "check_date": "2026-10-14",
+          "check_date:diet:gluten_free": "2026-10-03",
+          "contact:city": "Brest",
+          "contact:facebook": "113748237159",
+          "contact:housenumber": "4",
+          "contact:instagram": "boulangerie.le.signor",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Duquesne",
+          "contact:twitter": "boulangeriebio",
+          "diet:gluten_free": "yes",
+          "door": "sliding",
+          "email": "contact@boulangerie.bio",
+          "level": "0",
           "name": "Le Signor",
           "opening_hours": "Tu-Sa 07:30-19:00; Su 08:00-13:00",
+          "organic": "only",
+          "pastry_shop": "yes",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "phone": "+33 2 19 00 52 05",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIRET": "81300766300038",
+          "reusable_packaging:accept": "yes",
+          "reusable_packaging:offer": "no",
           "shop": "bakery",
-          "source": "INSEE - 2026-01"
+          "source": "INSEE - 2026-01",
+          "website": "https://boulangerie.bio/",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 746688923,
+        "lat": 48.3960472,
+        "lon": -4.4769003,
+        "tags": {
+          "check_date:opening_hours": "2026-10-04",
+          "name": "Un Tour au Sénégal",
+          "ref:FR:SIRET": "82246093700086",
+          "shop": "convenience"
         }
       },
       {
@@ -466,15 +535,25 @@
       {
         "type": "node",
         "id": 1353814451,
-        "lat": 48.3894499,
-        "lon": -4.4903053,
+        "lat": 48.3894501,
+        "lon": -4.4903312,
         "tags": {
           "brand": "La Mie Câline",
           "brand:wikidata": "Q3210704",
-          "check_date": "2025-02-24",
-          "check_date:opening_hours": "2025-02-24",
+          "check_date": "2026-10-02",
+          "check_date:opening_hours": "2026-10-02",
+          "contact:city": "Brest",
+          "contact:facebook": "https://www.facebook.com/lamiecalinebrest/",
+          "contact:housenumber": "5",
+          "contact:postcode": "29000",
+          "contact:street": "Place Saint-Louis",
+          "contact:website": "https://www.lamiecaline.com/boutiques/brest-saint-louis/",
+          "delivery": "yes",
+          "delivery:partner": "Uber Eats",
+          "delivery:partner:wikidata": "Q21462723",
           "name": "La Mie Câline",
-          "opening_hours": "Mo-Fr 07:00-19:00; Sa,Su,PH 08:00-19:30",
+          "opening_hours": "Mo-Fr 07:00-19:30; Su 08:00-14:30; Sa off",
+          "phone": "+33 2 98 43 36 32",
           "ref:FR:SIRET": "48965703100014",
           "shop": "bakery",
           "source": "survey",
@@ -487,34 +566,38 @@
         "lat": 48.395946,
         "lon": -4.4808937,
         "tags": {
-          "addr:city": "Brest",
-          "addr:housenumber": "4 bis",
-          "addr:postcode": "29200",
-          "addr:street": "Rue Danton",
-          "check_date": "2025-05-02",
+          "automatic_door": "no",
+          "check_date": "2026-08-27",
+          "contact:city": "Brest",
+          "contact:housenumber": "4 bis",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Danton",
+          "door": "hinged",
           "email": "contact@lapetitelibrairie.net",
           "name": "La Petite Librairie",
           "opening_hours": "Tu-Sa 10:00-12:30,14:00-19:00",
           "payment:cards": "yes",
           "payment:cash": "yes",
           "payment:contactless": "yes",
-          "phone": "+33298837598",
+          "phone": "+33 2 98 83 75 98",
           "ref:FR:SIRET": "45119608300021",
           "shop": "books",
-          "website": "http://lapetitelibrairie.net/",
+          "website": "https://lapetitelibrairie.net/",
           "wheelchair": "limited"
         }
       },
       {
         "type": "node",
         "id": 1685815171,
-        "lat": 48.3865547,
-        "lon": -4.4900038,
+        "lat": 48.3865675,
+        "lon": -4.4899783,
         "tags": {
-          "addr:city": "Brest",
-          "addr:housenumber": "33",
-          "addr:postcode": "29200",
-          "addr:street": "Rue d'Aiguillon",
+          "contact:city": "Brest",
+          "contact:facebook": "https://www.facebook.com/mademoisellechoubrest/",
+          "contact:housenumber": "33",
+          "contact:phone": "+33 2 98 43 55 28",
+          "contact:postcode": "29200",
+          "contact:street": "Rue d'Aiguillon",
           "name": "Mademoiselle Chou",
           "opening_hours": "Mo-Sa 07:00-19:00; Su 08:00-13:00",
           "ref:FR:SIRET": "84169975400013",
@@ -529,9 +612,11 @@
         "tags": {
           "check_date:opening_hours": "2026-03-20",
           "contact:city": "Brest",
+          "contact:email": "contact@lalecturepourtous-brest.fr",
           "contact:housenumber": "21",
           "contact:postcode": "29200",
           "contact:street": "Rue Navarin",
+          "contact:website": "https://www.lalecturepourtous-brest.fr",
           "name": "La Lecture Pour Tous",
           "opening_hours": "Tu-Sa 10:00-13:00,15:00-19:00",
           "payment:cash": "yes",
@@ -544,18 +629,21 @@
         "lat": 48.3914591,
         "lon": -4.4832159,
         "tags": {
-          "addr:housenumber": "11",
-          "addr:street": "Rue Saint-Saëns",
           "books": "comic",
+          "check_date": "2026-10-04",
+          "contact:facebook": "excalibullelibrairie",
+          "contact:housenumber": "11",
+          "contact:instagram": "excalibulle",
+          "contact:phone": "+33 2 98 46 50 80",
+          "contact:street": "Rue Saint-Saëns",
+          "contact:website": "https://www.excalibulle.com/",
           "name": "Excalibulle",
           "opening_hours": "Tu-Sa 10:00-19:00",
-          "phone": "+33 2 98 46 50 80",
           "ref:FR:NAF": "47.61Z",
           "ref:FR:SIREN": "409202280",
           "ref:FR:SIRET": "40920228000031",
           "shop": "books",
           "source": "INSEE - 2025-07",
-          "website": "https://www.excalibulle.com/",
           "wheelchair": "no"
         }
       },
@@ -608,16 +696,25 @@
           "brand:website": "https://www.briochedoree.fr",
           "brand:wikidata": "Q2925606",
           "brand:wikipedia": "fr:Brioche Dorée",
-          "check_date": "2025-04-02",
-          "check_date:opening_hours": "2025-04-02",
+          "check_date": "2026-10-26",
+          "check_date:diet:gluten_free": "2026-08-20",
+          "check_date:opening_hours": "2026-06-03",
+          "contact:city": "Brest",
+          "contact:housenumber": "2",
           "contact:phone": "+33 2 98 44 44 01",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Jean Jaurès",
+          "diet:gluten_free": "no",
           "name": "Brioche Dorée",
           "opening_hours": "Mo-Sa 08:00-19:00",
           "operator": "Groupe Le Duff",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:SIRET": "31890659100181",
           "shop": "bakery",
           "toilets:wheelchair": "yes",
-          "website": "https://www.briochedoree.fr/restaurants/28-brest-2-rue-jean-jaures",
+          "website": "https://www.briochedoree.fr/",
           "wheelchair": "yes"
         }
       },
@@ -627,17 +724,21 @@
         "lat": 48.3899008,
         "lon": -4.4851583,
         "tags": {
-          "addr:city": "Brest",
-          "addr:housenumber": "1",
-          "addr:postcode": "29200",
-          "addr:street": "Place de la Liberté",
-          "check_date": "2025-02-20",
-          "check_date:opening_hours": "2025-02-20",
+          "air_conditioning": "yes",
+          "automatic_door": "motion",
+          "check_date": "2026-08-29",
+          "check_date:opening_hours": "2026-08-29",
+          "contact:city": "Brest",
+          "contact:housenumber": "1",
+          "contact:postcode": "29200",
+          "contact:street": "Place de la Liberté",
+          "door": "sliding",
           "name": "Les enfants de Dialogues",
           "opening_hours": "Tu-Sa 10:00-19:00; Mo 13:30-19:00",
           "operator": "librairie Dialogues",
           "ref:FR:SIRET": "43001319300023",
-          "shop": "books"
+          "shop": "books",
+          "website": "https://www.lesenfants.fr/"
         }
       },
       {
@@ -647,26 +748,28 @@
         "lon": -4.4838658,
         "tags": {
           "name": "Le Fournil des provinces",
-          "opening_hours": "Mo-Su 06:30-21:00",
+          "opening_hours": "Mo-Su 06:30-19:30",
           "shop": "bakery"
         }
       },
       {
         "type": "node",
         "id": 4240023052,
-        "lat": 48.3870575,
-        "lon": -4.4901664,
+        "lat": 48.3870508,
+        "lon": -4.4901539,
         "tags": {
+          "addr:street": "Rue de Siam",
+          "air_conditioning": "yes",
           "amenity": "fast_food",
           "brand": "Brioche Dorée",
           "brand:wikidata": "Q2925606",
-          "check_date": "2024-08-23",
+          "check_date": "2026-06-07",
           "name": "Brioche Dorée",
           "opening_hours": "Mo-Sa 08:00-19:00",
           "phone": "+33 2 98 44 25 78",
           "ref:FR:SIRET": "31890659100173",
           "shop": "bakery",
-          "website": "https://www.briochedoree.fr/restaurants/27-brest-53-rue-de-siam"
+          "website": "https://www.briochedoree.fr/"
         }
       },
       {
@@ -701,10 +804,22 @@
       },
       {
         "type": "node",
+        "id": 7190927140,
+        "lat": 48.3925542,
+        "lon": -4.4796585,
+        "tags": {
+          "addr:street": "Rue Yves Collet",
+          "name": "La grande épicerie",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
         "id": 7201717771,
         "lat": 48.3915677,
         "lon": -4.482446,
         "tags": {
+          "check_date:opening_hours": "2026-12-09",
           "contact:facebook": "https://www.facebook.com/CommelesGrandsBrest/",
           "contact:housenumber": "6",
           "contact:street": "Rue de la Deuxième Division Blindée",
@@ -721,20 +836,37 @@
         "lat": 48.386514,
         "lon": -4.4921412,
         "tags": {
-          "addr:housenumber": "13",
-          "addr:street": "Rue Louis Pasteur",
+          "automatic_door": "no",
           "bulk_purchase": "only",
+          "check_date": "2026-10-23",
           "check_date:opening_hours": "2026-04-13",
+          "contact:city": "Brest",
+          "contact:housenumber": "13",
+          "contact:phone": "+33 6 28 12 55 83",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Louis Pasteur",
+          "door": "hinged",
+          "door:wings": "1",
+          "email": "lesbocauxdana@gmail.com",
           "facebook": "epiceriesansemballage",
+          "level": "0",
           "name": "Les bocaux d'Ana",
           "opening_hours": "Tu-Sa 09:30-19:30; Su 09:30-13:30",
           "organic": "yes",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:NAF": "47.11B",
           "ref:FR:SIREN": "878025287",
           "ref:FR:SIRET": "87802528700011",
+          "reusable_packaging:accept": "only",
+          "reusable_packaging:offer": "no",
+          "second_hand": "no",
           "shop": "convenience",
           "source": "INSEE - 2025-07",
-          "website": "https://www.lesbocauxdana.bzh"
+          "stroller": "yes",
+          "website": "https://bocauxdana.wixsite.com/-bzh",
+          "wheelchair": "limited"
         }
       },
       {
@@ -743,6 +875,10 @@
         "lat": 48.3875628,
         "lon": -4.4878568,
         "tags": {
+          "addr:city": "Brest",
+          "addr:housenumber": "4",
+          "addr:postcode": "29200",
+          "addr:street": "Rue Colonel Picot",
           "check_date:opening_hours": "2026-04-30",
           "name": "Ravito (épicerie, boutique, bar)",
           "note": "https://actu.fr/bretagne/brest_29019/boutique-epicerie-et-bar-ravito-un-lieu-pour-les-bons-vivants-dans-le-centre-ville-de-brest_62702922.html",
@@ -750,6 +886,17 @@
           "ref:FR:SIRET": "94151595900026",
           "shop": "convenience",
           "start_date": "2025-07"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8384322972,
+        "lat": 48.38633,
+        "lon": -4.4751681,
+        "tags": {
+          "name": "Oh my pain",
+          "ref:FR:SIRET": "10488633800011",
+          "shop": "bakery"
         }
       },
       {
@@ -766,14 +913,15 @@
           "opening_hours:signed": "yes",
           "phone": "+33 2 98 43 35 58",
           "ref:FR:SIRET": "33408120500026",
-          "shop": "books"
+          "shop": "books",
+          "website": "https://www.nouvelleculture-esoterisme-brest.fr/"
         }
       },
       {
         "type": "node",
         "id": 8558106176,
-        "lat": 48.3875499,
-        "lon": -4.4899971,
+        "lat": 48.3875588,
+        "lon": -4.4900115,
         "tags": {
           "books": "manga",
           "check_date:opening_hours": "2026-04-07",
@@ -787,11 +935,11 @@
       {
         "type": "node",
         "id": 9935876865,
-        "lat": 48.3860724,
-        "lon": -4.4910247,
+        "lat": 48.3860811,
+        "lon": -4.4910185,
         "tags": {
           "addr:housenumber": "39",
-          "addr:street": "Rue",
+          "addr:street": "Rue Traverse",
           "name": "Pâtisserie Lallemand",
           "opening_hours": "Mo-Sa 08:30-19:00; Su 08:30-12:30",
           "phone": "+33 2 98 44 27 12",
@@ -809,7 +957,7 @@
         "lat": 48.3978098,
         "lon": -4.4741996,
         "tags": {
-          "check_date:opening_hours": "2024-08-09",
+          "check_date:opening_hours": "2026-09-15",
           "name": "Ararat",
           "opening_hours:signed": "no",
           "ref:FR:SIRET": "87847871800017",
@@ -819,8 +967,8 @@
       {
         "type": "node",
         "id": 10003014846,
-        "lat": 48.3877762,
-        "lon": -4.4900801,
+        "lat": 48.3877831,
+        "lon": -4.4900605,
         "tags": {
           "name": "Librairie Dialogues - Retrait des commandes internet",
           "opening_hours": "Tu-Sa 10:00-13:00,14:00-19:00",
@@ -836,18 +984,19 @@
           "check_date": "2024-02-25",
           "name": "Sapristi",
           "shop": "books",
-          "website": "https://www.leprojetsapristi.org"
+          "website": "https://www.leprojetsapristi.org",
+          "wheelchair": "yes"
         }
       },
       {
         "type": "node",
         "id": 10624184093,
-        "lat": 48.3868798,
-        "lon": -4.492361,
+        "lat": 48.3868807,
+        "lon": -4.4923549,
         "tags": {
-          "addr:housenumber": "51",
-          "addr:street": "Rue Traverse",
           "check_date": "2024-02-25",
+          "contact:housenumber": "51",
+          "contact:street": "Rue Traverse",
           "name": "Le Four de Babel",
           "opening_hours": "Mo-Fr 11:30-19:00;Sa 10:30-18:00",
           "organic": "only",
@@ -856,7 +1005,8 @@
           "ref:FR:SIRET": "83229391400020",
           "shop": "bakery",
           "source": "INSEE - 2025-07",
-          "website": "https://www.lefourdebabel.fr"
+          "website": "https://www.lefourdebabel.fr",
+          "wheelchair": "yes"
         }
       },
       {
@@ -865,12 +1015,17 @@
         "lat": 48.3905053,
         "lon": -4.4822745,
         "tags": {
-          "addr:city": "Brest",
-          "addr:housenumber": "4b",
-          "addr:postcode": "29200",
-          "addr:street": "Rue Yves Collet",
-          "check_date": "2024-09-03",
+          "automatic_door": "no",
+          "check_date": "2026-10-21",
+          "contact:city": "Brest",
+          "contact:facebook": "misterpepin",
+          "contact:housenumber": "4 bis",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Yves Collet",
+          "door": "hinged",
+          "door:wings": "1",
           "email": "contactmisterpepin@gmail.com",
+          "level": "0",
           "name": "Mister Pépin",
           "opening_hours": "Tu-Sa 09:30-19:00",
           "payment:cash": "yes",
@@ -878,14 +1033,15 @@
           "phone": "+33 7 61 30 38 63",
           "ref:FR:SIRET": "88366533300026",
           "shop": "convenience",
-          "source": "local knowledge"
+          "source": "local knowledge",
+          "wheelchair": "no"
         }
       },
       {
         "type": "node",
         "id": 11171587083,
-        "lat": 48.3858753,
-        "lon": -4.4896102,
+        "lat": 48.3858868,
+        "lon": -4.4896235,
         "tags": {
           "contact:facebook": "https://www.facebook.com/Galerie.Antinoe",
           "contact:housenumber": "30",
@@ -912,20 +1068,6 @@
       },
       {
         "type": "node",
-        "id": 11205683306,
-        "lat": 48.3959886,
-        "lon": -4.4769896,
-        "tags": {
-          "check_date:opening_hours": "2024-11-16",
-          "name": "Un tour au Sénégal",
-          "opening_hours:signed": "no",
-          "ref:FR:SIRET": "82246093700052",
-          "shop": "convenience",
-          "was:name": "The Old Shel (Thrift Store)"
-        }
-      },
-      {
-        "type": "node",
         "id": 11205759028,
         "lat": 48.395246,
         "lon": -4.4781194,
@@ -939,14 +1081,14 @@
       {
         "type": "node",
         "id": 11205759031,
-        "lat": 48.3952222,
-        "lon": -4.4785524,
+        "lat": 48.3952278,
+        "lon": -4.4785604,
         "tags": {
           "check_date:opening_hours": "2026-05-30",
-          "name": "Kito exotique",
+          "name": "Kito Exotique",
           "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
           "opening_hours:signed": "yes",
-          "ref:FR:SIRET": "81976138800050",
+          "ref:FR:SIRET": "94063065000023",
           "shop": "convenience"
         }
       },
@@ -971,13 +1113,13 @@
       {
         "type": "node",
         "id": 11210950966,
-        "lat": 48.4000126,
-        "lon": -4.4712593,
+        "lat": 48.3999617,
+        "lon": -4.4713463,
         "tags": {
           "check_date:opening_hours": "2025-02-19",
           "name": "Damas Market",
           "opening_hours:signed": "no",
-          "ref:FR:SIRET": "92295379900017",
+          "ref:FR:SIRET": "84375312000016",
           "shop": "convenience"
         }
       },
@@ -987,12 +1129,25 @@
         "lat": 48.4012489,
         "lon": -4.4693906,
         "tags": {
-          "addr:city": "Brest",
-          "addr:housenumber": "250",
-          "addr:postcode": "29200",
-          "addr:street": "Rue Jean Jaurès",
+          "check_date": "2026-10-27",
+          "contact:city": "Brest",
+          "contact:housenumber": "250",
+          "contact:phone": "+33 7 58 22 92 18",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Jean Jaurès",
           "name": "La Roberto - Épicerie Roumaine",
           "ref:FR:SIRET": "84858329000012",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12623529566,
+        "lat": 48.3958647,
+        "lon": -4.4771813,
+        "tags": {
+          "name": "BM Market",
+          "ref:FR:SIRET": "10653388800017",
           "shop": "convenience"
         }
       },
@@ -1027,14 +1182,15 @@
         "lat": 48.4011358,
         "lon": -4.4695624,
         "tags": {
-          "addr:city": "Brest",
-          "addr:housenumber": "246",
-          "addr:postcode": "29200",
-          "addr:street": "Rue Jean Jaurès",
-          "name": "Épicerie Carthage",
-          "opening_hours": "09:00-23:30; Sa 09:00-00:00",
-          "phone": "+33768487548",
-          "ref:FR:SIRET": "84244303800034",
+          "check_date": "2026-10-27",
+          "contact:city": "Brest",
+          "contact:housenumber": "246",
+          "contact:postcode": "29200",
+          "contact:street": "Rue Jean Jaurès",
+          "name": "Au goût du monde",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIREN": "988469029",
+          "ref:FR:SIRET": "98846902900017",
           "shop": "convenience"
         }
       },
@@ -1047,8 +1203,12 @@
         },
         "tags": {
           "addr:street": "Parvis Marie-Paul Kermarec",
+          "automatic_door": "motion",
           "building": "retail",
+          "check_date": "2026-08-28",
           "contact:facebook": "https://www.facebook.com/librairie.dialogues/",
+          "door": "sliding",
+          "door:wings": "2",
           "harassment_prevention": "ask_angela",
           "internet_access": "wlan",
           "location": "surface",
@@ -1075,11 +1235,13 @@
           "brewery": "Grimbergen;1664",
           "check_date": "2025-09-17",
           "indoor": "room",
+          "indoor_seating": "yes",
           "level": "0",
           "name": "Trib's",
           "newsagent": "yes",
           "opening_hours": "Mo 05:15-20:15; Tu-Th 05:30-20:15; Fr 05:30-20:30; Sa 06:45-19:15; Su 07:30-20:30",
           "operator": "Relay",
+          "outdoor_seating": "no",
           "room": "shop",
           "shop": "convenience",
           "tobacco": "yes",
@@ -1089,6 +1251,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-09T17:38:07.281Z",
+  "fetchedAt": "2026-12-10T19:14:17.470Z",
   "staleDataWarning": true
 }

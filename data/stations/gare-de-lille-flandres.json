@@ -263,7 +263,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-09T17:50:30Z",
+      "timestamp_osm_base": "2026-12-10T19:26:10Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1718,9 +1718,15 @@
           "lon": 3.0565034
         },
         "tags": {
+          "addr:housenumber": "102",
+          "addr:postcode": "59800",
+          "addr:street": "Rue Saint-André",
           "building": "yes",
+          "check_date": "2026-12-10",
+          "email": "vianneydegruson@hotmail.com",
           "name": "Vianney Degruson",
           "opening_hours": "Tu-Sa 07:00-19:30; Su 07:30-13:30",
+          "phone": "0320559910",
           "ref:FR:SIRET": "52232252800012",
           "shop": "bakery",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
@@ -1769,6 +1775,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-09T17:38:07.281Z",
+  "fetchedAt": "2026-12-10T19:14:17.470Z",
   "staleDataWarning": true
 }

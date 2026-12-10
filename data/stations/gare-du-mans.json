@@ -235,7 +235,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-05-31T22:37:44Z",
+      "timestamp_osm_base": "2026-12-10T19:32:19Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -254,27 +254,18 @@
       },
       {
         "type": "node",
-        "id": 835350886,
-        "lat": 47.9920319,
-        "lon": 0.1945851,
+        "id": 1116600162,
+        "lat": 48.0007585,
+        "lon": 0.1983352,
         "tags": {
           "addr:city": "Le Mans",
-          "addr:housenumber": "39 bis",
+          "addr:housenumber": "7 bis",
           "addr:postcode": "72000",
-          "addr:street": "Avenue Henri Lefeuvre",
-          "ref:FR:SIRET": "94428003100021",
-          "shop": "bakery"
-        }
-      },
-      {
-        "type": "node",
-        "id": 1116600162,
-        "lat": 48.0008044,
-        "lon": 0.1982666,
-        "tags": {
-          "check_date:opening_hours": "2025-07-16",
+          "addr:street": "Rue Nationale",
+          "check_date:opening_hours": "2026-10-16",
           "contact:phone": "+33 2 43 24 78 06",
           "name": "L'Art du Pain",
+          "official_name": "Société Gauthier",
           "opening_hours": "Mo-Sa 07:00-19:30",
           "pastry": "yes",
           "payment:credit_cards": "yes",
@@ -290,11 +281,12 @@
         "lat": 48.0006116,
         "lon": 0.1984841,
         "tags": {
-          "check_date": "2024-10-13",
+          "check_date": "2026-10-16",
+          "check_date:opening_hours": "2026-10-16",
           "contact:instagram": "https://www.instagram.com/lebibliovorelemans",
           "internet_access": "no",
           "name": "Le Bibliovore",
-          "opening_hours": "Mo-Sa 11:00-13:00,15:00-19:00; Su off",
+          "opening_hours": "Tu-Th 14:00-19:00; Fr,Sa 11:00-19:00; Su off",
           "payment:cash": "yes",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
@@ -307,19 +299,55 @@
       },
       {
         "type": "node",
+        "id": 1116651706,
+        "lat": 48.0005796,
+        "lon": 0.1985196,
+        "tags": {
+          "addr:floor": "0",
+          "addr:housenumber": "11",
+          "addr:street": "Rue Nationale",
+          "check_date": "2026-07-23",
+          "level": "0",
+          "name": "Mi Tierrita Latina",
+          "opening_hours": "Mo,Su off; Tu-Fr 10:00-15:00,16:00-19:00; Sa 10:00-19:00",
+          "origin": "latin_american",
+          "outdoor_seating": "yes",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "phone": "+33 6 27 81 49 91",
+          "ref:FR:SIRET": "98740075100036",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
         "id": 1127012313,
-        "lat": 48.0001396,
-        "lon": 0.198986,
+        "lat": 48.0001452,
+        "lon": 0.1989854,
         "tags": {
           "check_date": "2024-10-13",
           "internet_access": "no",
           "name": "Rythm' n BD",
           "opening_hours": "Mo,Su off; Tu-Fr 10:00-18:30; Sa 10:00-19:00",
+          "operator": "Joël CHATEAU",
           "payment:cash": "yes",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
           "phone": "+33 2 43 57 77 64",
+          "ref:FR:SIRET": "81236857900015",
           "shop": "books"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1151060259,
+        "lat": 47.9971605,
+        "lon": 0.1938301,
+        "tags": {
+          "name": "Épicerie 7j/7",
+          "ref:FR:SIRET": "87969841300017",
+          "shop": "convenience"
         }
       },
       {
@@ -361,15 +389,26 @@
         "lat": 48.0057771,
         "lon": 0.1970327,
         "tags": {
+          "addr:city": "Le Mans",
           "addr:housenumber": "13",
+          "addr:postcode": "72000",
           "addr:street": "Rue de la Barillerie",
-          "name": "Librairie Bulle!",
-          "opening_hours": "Mo 13:00-19:00; Tu-Sa 10:00-19:00",
-          "phone": "+33243280623",
+          "contact:email": "contact@libbulle.com",
+          "contact:facebook": "https://www.facebook.com/librairie.bulle/",
+          "contact:instagram": "https://www.instagram.com/librairie_bulle_officiel/",
+          "contact:phone": "+33243280623",
+          "contact:website": "https://www.librairie-bulle.fr/",
+          "name": "Librairie Bulle",
+          "opening_hours": "Mo 13:00-19:00; Tu-Sa 10:00-19:00; 2026 Dec 24,2026 Dec 31 10:00-18:00; 2026 Dec 25 off; 2027 Jan 01 off",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "payment:mastercard": "yes",
           "ref:FR:SIRET": "32610976600021",
           "shop": "books",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2013",
-          "website": "https://www.librairie-bulle.fr/"
+          "website:orders": "https://www.canalbd.net/bulle/",
+          "wheelchair": "yes"
         }
       },
       {
@@ -408,6 +447,18 @@
       },
       {
         "type": "node",
+        "id": 2124500856,
+        "lat": 48.0058484,
+        "lon": 0.19786,
+        "tags": {
+          "name": "Librairie Bulle - Espace logistique",
+          "opening_hours": "Tu-Fr 13:00-19:00; Sa 10:00-13:00,14:00-19:00",
+          "shop": "books",
+          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2013"
+        }
+      },
+      {
+        "type": "node",
         "id": 2124500873,
         "lat": 48.0056754,
         "lon": 0.198463,
@@ -432,6 +483,8 @@
           "brand:wikidata": "Q3210704",
           "brand:wikipedia": "fr:La Mie câline",
           "name": "La Mie Câline",
+          "opening_hours": "Mo-Sa 07:00-19:30; Su off",
+          "phone": "+33 2 43 87 60 97",
           "ref:FR:SIRET": "40826765600010",
           "shop": "bakery",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2013",
@@ -447,6 +500,7 @@
         "tags": {
           "addr:housenumber": "61",
           "addr:street": "Avenue François Mitterrand",
+          "check_date": "2026-09-13",
           "name": "L'hédoniste",
           "opening_hours": "Mo-Sa 07:00-19:00",
           "phone": "+33 2 43 24 98 94",
@@ -480,7 +534,7 @@
         "lon": 0.1895108,
         "tags": {
           "name": "La Croquise",
-          "opening_hours": "Mo-Sa 06:45-19:30; We off; Su 06:45-18:00",
+          "opening_hours": "Mo-Sa 06:45-19:30; PH 06:45-18:00; Su off",
           "pastry": "yes",
           "ref:FR:SIRET": "35208407300050",
           "shop": "bakery"
@@ -510,7 +564,10 @@
         "lat": 47.9988547,
         "lon": 0.1953053,
         "tags": {
+          "check_date": "2026-10-16",
+          "check_date:opening_hours": "2026-10-16",
           "name": "L'Épi d'or",
+          "opening_hours": "Mo-Su 06:00-24:00",
           "ref:FR:SIRET": "88911598600016",
           "shop": "bakery"
         }
@@ -601,8 +658,10 @@
         "tags": {
           "check_date": "2025-05-06",
           "contact:phone": "+33 2 43 84 35 03",
+          "indoor_seating": "yes",
           "name": "Le Pain d'Or",
           "opening_hours": "06:30-21:00; We off",
+          "outdoor_seating": "no",
           "pastry": "yes",
           "ref:FR:SIRET": "91302979900016",
           "shop": "bakery"
@@ -686,6 +745,7 @@
         "lat": 48.000668,
         "lon": 0.1972557,
         "tags": {
+          "check_date": "2026-09-13",
           "name": "Valérie dollar exotique",
           "ref:FR:SIRET": "92017903300013",
           "shop": "convenience"
@@ -721,6 +781,7 @@
           "addr:housenumber": "95",
           "addr:postcode": "72000",
           "addr:street": "Avenue du Général Leclerc",
+          "check_date": "2026-11-09",
           "name": "Caribbean shop Epicerie",
           "ref:FR:SIRET": "80521902900016",
           "shop": "convenience",
@@ -786,6 +847,7 @@
         "lat": 48.0010815,
         "lon": 0.1824747,
         "tags": {
+          "check_date:opening_hours": "2026-10-25",
           "craft": "bakery",
           "name": "La fleur de blé",
           "opening_hours": "06:30-20:00; We off",
@@ -803,7 +865,7 @@
           "chocolate": "yes",
           "craft": "bakery",
           "name": "Maison Legui",
-          "opening_hours": "Mo-Sa 07:00-20:00; Su 07:00-14:30",
+          "opening_hours": "Mo-Sa 07:00-20:00; Su 07:00-14:30; Tu off",
           "pastry": "yes",
           "ref:FR:SIRET": "81427507900022",
           "shop": "bakery"
@@ -880,22 +942,12 @@
         "lat": 48.0075766,
         "lon": 0.196021,
         "tags": {
+          "check_date": "2026-09-13",
           "description": "Spécialisée en livre de partitions et d'apprentissage de la musique",
           "name": "Le Pilier aux Clefs",
           "ref:FR:SIRET": "50376841800025",
           "shop": "books",
           "website": "https://www.lepilierauxclefs.fr/"
-        }
-      },
-      {
-        "type": "node",
-        "id": 10032493891,
-        "lat": 47.9912989,
-        "lon": 0.2053855,
-        "tags": {
-          "name": "Evan Épicerie",
-          "ref:FR:SIRET": "88232815600014",
-          "shop": "convenience"
         }
       },
       {
@@ -923,6 +975,7 @@
           "contact:website": "https://www.magasins-u.com/magasin/superu-lemans",
           "drive_through": "only",
           "name": "Utile",
+          "opening_hours": "Mo-Sa 08:30-20:00; Su 09:00-12:45",
           "shop": "convenience"
         }
       },
@@ -932,9 +985,11 @@
         "lat": 48.0055322,
         "lon": 0.1931586,
         "tags": {
-          "check_date": "2025-05-05",
+          "check_date": "2026-09-06",
+          "check_date:opening_hours": "2026-09-06",
           "contact:website": "https://ximiti.eu/",
           "name": "Ximiti",
+          "opening_hours": "Mo-Su,PH 00:00-23:59",
           "ref:FR:SIRET": "91014902000018",
           "self_service": "only",
           "shop": "convenience"
@@ -957,7 +1012,11 @@
         "lat": 47.9899849,
         "lon": 0.2069338,
         "tags": {
+          "check_date:opening_hours": "2026-07-02",
           "name": "Afghan Market",
+          "opening_hours": "Mo-Su 09:30-19:00",
+          "opening_hours:signed": "no",
+          "phone": "+33243187026",
           "ref:FR:SIRET": "92097567900019",
           "shop": "convenience"
         }
@@ -1008,7 +1067,7 @@
           "addr:postcode": "72000",
           "addr:street": "Place Saint-Michel",
           "amenity": "cafe",
-          "check_date": "2026-05-01",
+          "check_date": "2026-09-13",
           "indoor_seating": "yes",
           "name": "Chez Cha’Cheshire",
           "opening_hours": "Tu-Sa 09:30-19:00",
@@ -1044,7 +1103,9 @@
           "addr:postcode": "72000",
           "addr:street": "Place du Huit Mai 1945",
           "name": "Monop'daily",
-          "shop": "convenience"
+          "opening_hours": "Mo-Th 06:00-21:00; Fr 06:00-22:00; Sa 06:00-20:30; Su 08:00-22:30",
+          "shop": "convenience",
+          "website": "https://www.monoprix.fr/2971.html"
         }
       },
       {
@@ -1103,6 +1164,17 @@
       },
       {
         "type": "node",
+        "id": 13109037748,
+        "lat": 47.9948784,
+        "lon": 0.1957104,
+        "tags": {
+          "name": "Victoire Market",
+          "phone": "+33 2 43 39 01 65",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
         "id": 13301324257,
         "lat": 48.0055392,
         "lon": 0.2007554,
@@ -1142,6 +1214,8 @@
         "lat": 48.0031418,
         "lon": 0.1967166,
         "tags": {
+          "brand": "Augustin",
+          "brand:wikidata": "Q130232585",
           "name": "Augustin",
           "opening_hours": "Mo-Fr 07:00-20:00; Sa 05:00-20:00; Su 05:00-13:00",
           "ref:FR:SIRET": "99092644600016",
@@ -1166,6 +1240,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-09T17:38:07.281Z",
+  "fetchedAt": "2026-12-10T19:14:17.470Z",
   "staleDataWarning": true
 }
