@@ -231,7 +231,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-10T19:28:11Z",
+      "timestamp_osm_base": "2026-12-11T20:42:37Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -352,6 +352,7 @@
         "lat": 49.2550216,
         "lon": 4.0331659,
         "tags": {
+          "addr:city": "Reims",
           "addr:housenumber": "15",
           "addr:postcode": "51100",
           "addr:street": "Rue Carnot",
@@ -359,8 +360,10 @@
           "brand:wikidata": "Q3211977",
           "email": "librairie.reims@laprocure.com",
           "name": "La Procure",
-          "opening_hours": "Tu-Fr 09:30-12:15, 13:30-19:00; Sa 09:30-12:30, 13:30-18:45",
-          "phone": "+33 3 26 77 58 41",
+          "opening_hours": "Mo 13:30-18:30; Tu-Fr 10:00-12:30,13:30-19:00; Sa 10:00-18:30; Su 14:00-18:30",
+          "phone": "+33 3 26 77 58 40",
+          "ref:FR:SIRET": "33558066800036",
+          "ref:vatin": "FR65335580668",
           "shop": "books",
           "source": "survey",
           "website": "https://www.laprocure.com/"
@@ -1041,6 +1044,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-10T19:14:17.470Z",
+  "fetchedAt": "2026-12-11T20:28:05.340Z",
   "staleDataWarning": true
 }

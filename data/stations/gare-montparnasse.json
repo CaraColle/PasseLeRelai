@@ -303,7 +303,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-10T19:15:08Z",
+      "timestamp_osm_base": "2026-12-11T20:28:28Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1310,6 +1310,8 @@
         "lon": 2.3162685,
         "tags": {
           "name": "Foulon",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "shop": "bakery"
         }
       },
@@ -1375,7 +1377,7 @@
         "lat": 48.8334811,
         "lon": 2.3314144,
         "tags": {
-          "check_date": "2024-07-10",
+          "check_date": "2026-12-11",
           "indoor_seating": "yes",
           "name": "Le Pain au Naturel",
           "opening_hours": "Tu-Su 06:00-20:30",
@@ -1680,8 +1682,12 @@
         "lat": 48.8389293,
         "lon": 2.3226118,
         "tags": {
-          "check_date": "2023-10-09",
+          "check_date": "2026-12-10",
+          "check_date:payment:credit_cards": "2026-12-10",
+          "check_date:payment:debit_cards": "2026-12-10",
           "name": "Mini Market",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "shop": "convenience",
           "source": "survey"
         }
@@ -2891,6 +2897,8 @@
         "lon": 2.3171693,
         "tags": {
           "name": "Chez Papy",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "shop": "bakery"
         }
       },
@@ -2947,11 +2955,15 @@
         "tags": {
           "addr:housenumber": "47",
           "addr:street": "Avenue du Maine",
-          "check_date": "2025-04-16",
+          "check_date": "2026-12-11",
+          "check_date:payment:credit_cards": "2026-12-11",
+          "check_date:payment:debit_cards": "2026-12-11",
           "indoor_seating": "yes",
           "name": "Lucia & Marcelo",
           "opening_hours": "Mo-Sa 06:30-20:00",
           "outdoor_seating": "no",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "phone": "+33 1 43 20 81 09",
           "ref:FR:SIRET": "80246886800020",
           "shop": "bakery",
@@ -3235,6 +3247,8 @@
         "lon": 2.3111509,
         "tags": {
           "name": "My Barquette AP7",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "shop": "convenience"
         }
       },
@@ -3580,6 +3594,8 @@
         "lon": 2.3112913,
         "tags": {
           "name": "La Falguire",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "shop": "convenience"
         }
       },
@@ -3590,6 +3606,8 @@
         "lon": 2.3099581,
         "tags": {
           "name": "Sunshine Market",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "shop": "convenience"
         }
       },
@@ -3918,6 +3936,8 @@
         "lon": 2.3201078,
         "tags": {
           "name": "Marché de l'Ouest",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "shop": "convenience"
         }
       },
@@ -4478,6 +4498,8 @@
           "indoor": "room",
           "level": "-2",
           "name": "Lunch Team Café",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "room": "shop",
           "shop": "bakery"
         }
@@ -4630,6 +4652,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-10T19:14:17.470Z",
+  "fetchedAt": "2026-12-11T20:28:05.340Z",
   "staleDataWarning": true
 }

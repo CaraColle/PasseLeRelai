@@ -331,7 +331,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-10T19:18:11Z",
+      "timestamp_osm_base": "2026-12-11T20:31:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -4245,6 +4245,17 @@
         }
       },
       {
+        "type": "node",
+        "id": 14481265601,
+        "lat": 48.8756128,
+        "lon": 2.324533,
+        "tags": {
+          "addr:street": "Cour de Rome",
+          "name": "Relay – Saint-Lazare – Cours de Rome",
+          "shop": "books"
+        }
+      },
+      {
         "type": "way",
         "id": 53823596,
         "center": {
@@ -4697,6 +4708,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-10T19:14:17.470Z",
+  "fetchedAt": "2026-12-11T20:28:05.340Z",
   "staleDataWarning": true
 }

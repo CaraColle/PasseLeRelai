@@ -263,7 +263,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-10T19:19:08Z",
+      "timestamp_osm_base": "2026-12-11T20:32:34Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -2137,10 +2137,12 @@
           "addr:housenumber": "2",
           "addr:postcode": "75005",
           "addr:street": "Rue de Bazeilles",
+          "check_date": "2026-12-09",
+          "check_date:opening_hours": "2026-12-09",
           "indoor_seating": "yes",
           "level": "0",
-          "name": "Saines Saveurs",
-          "opening_hours": "Mo,Tu,Th-Su 07:00-20:00",
+          "name": "Union",
+          "opening_hours": "Mo-Sa 08:00-20:00",
           "outdoor_seating": "yes",
           "phone": "+33 1 47 07 35 40",
           "shop": "bakery",
@@ -4984,6 +4986,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-10T19:14:17.470Z",
+  "fetchedAt": "2026-12-11T20:28:05.340Z",
   "staleDataWarning": true
 }

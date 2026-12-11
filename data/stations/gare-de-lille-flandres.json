@@ -263,7 +263,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-10T19:26:10Z",
+      "timestamp_osm_base": "2026-12-11T20:40:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -889,7 +889,7 @@
           "delivery": "yes",
           "indoor_seating": "yes",
           "name": "Mamatte",
-          "opening_hours": "Mo-Sa 07:30-19:00; Su 07:30-13:00",
+          "opening_hours": "Mo-Sa 07:30-19:00; Su 07:30-13:00; 2026 Dec 24,2026 Dec 31 07:30-17:00; 2026 Dec 25 off; 2027 Jan 01 off",
           "pastry": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -1497,7 +1497,7 @@
           "internet_access": "wlan",
           "internet_access:fee": "no",
           "name": "Mamatte",
-          "opening_hours": "Mo-Su 07:00-20:00",
+          "opening_hours": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 07:00-17:00; 2026 Dec 25 off; 2027 Jan 01 off",
           "pastry": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -1775,6 +1775,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-10T19:14:17.470Z",
+  "fetchedAt": "2026-12-11T20:28:05.340Z",
   "staleDataWarning": true
 }
