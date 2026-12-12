@@ -227,7 +227,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-11T20:44:40Z",
+      "timestamp_osm_base": "2026-12-12T19:32:44Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -816,10 +816,11 @@
         "lat": 45.1903569,
         "lon": 5.7166093,
         "tags": {
-          "check_date": "2025-11-15",
+          "check_date": "2026-09-30",
           "check_date:opening_hours": "2025-01-25",
           "name": "Supérette de la gare",
           "opening_hours": "Mo-Su 08:00-01:00",
+          "panoramax": "65ebf548-7aee-4fe1-8640-40ffa8254244",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
           "shop": "convenience",
@@ -1014,9 +1015,11 @@
         "lat": 45.1886788,
         "lon": 5.7068422,
         "tags": {
+          "check_date": "2026-09-28",
           "check_date:opening_hours": "2022-11-29",
           "name": "DKN Beauty Lounge by Le Bénin Cosmétique",
           "opening_hours": "Tu-Sa 10:00-19:00",
+          "panoramax": "34975d60-edf9-4a09-b534-db143ded4fde",
           "ref:FR:SIRET": "34539204700048",
           "shop": "convenience",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2013",
@@ -1398,8 +1401,10 @@
         "lat": 45.1899699,
         "lon": 5.7273825,
         "tags": {
+          "check_date": "2026-07-23",
           "name": "Les Gones",
           "note": "Est en « fermeture définitive » depuis son ouverture il y a bientot un an, mais n'a pas encore fermé. Le nom de l'enseigne n'apparait même pas et il faut demander pour l'avoir.",
+          "panoramax": "c3b7acd2-cbc1-450d-96a4-e6c2f385b041",
           "ref:FR:SIRET": "82933689000183",
           "shop": "books",
           "source": "survey"
@@ -1579,11 +1584,12 @@
           "addr:housenumber": "20",
           "addr:postcode": "38000",
           "addr:street": "Boulevard Maréchal Foch",
-          "check_date": "2025-05-12",
+          "check_date": "2026-07-22",
           "indoor_seating": "no",
           "name": "Gourmand & Mignon",
           "opening_hours": "Mo-Th,Su 07:30-20:00; Fr 07:30-16:00",
           "outdoor_seating": "yes",
+          "panoramax": "27ac36b5-d7fb-4676-8ccd-4ea596150b5f",
           "pastry": "yes",
           "payment:mastercard": "yes",
           "payment:visa": "yes",
@@ -1599,10 +1605,11 @@
         "lat": 45.1880362,
         "lon": 5.7210119,
         "tags": {
-          "check_date": "2025-12-06",
+          "check_date": "2026-07-21",
           "check_date:opening_hours": "2025-12-06",
           "name": "Mutrafa 38",
           "opening_hours": "Mo-Sa 09:00-19:00; Su 14:15-19:00",
+          "panoramax": "b148f68e-7c01-472f-8f25-5ce3991a3448",
           "ref:FR:SIRET": "84013209600016",
           "shop": "convenience",
           "source": "survey",
@@ -2071,10 +2078,11 @@
         "lat": 45.1801767,
         "lon": 5.7176619,
         "tags": {
-          "check_date": "2024-12-17",
+          "check_date": "2026-10-28",
           "check_date:opening_hours": "2024-12-17",
           "name": "Alimentation Générale",
           "opening_hours:signed": "no",
+          "panoramax": "e9832b79-2cc3-4631-aa1e-97ece7d0fae9",
           "shop": "convenience"
         }
       },
@@ -2222,10 +2230,11 @@
         "lat": 45.1874081,
         "lon": 5.7147893,
         "tags": {
-          "check_date": "2024-08-30",
+          "check_date": "2026-10-27",
           "check_date:opening_hours": "2024-08-30",
           "name": "La Chouquette",
           "opening_hours:signed": "no",
+          "panoramax": "5fc43f7d-2a61-413c-9d84-a1842b31b8c9",
           "pastry": "yes",
           "ref:FR:SIRET": "95231270000018",
           "shop": "bakery",
@@ -2256,9 +2265,10 @@
         "lat": 45.184523,
         "lon": 5.7221235,
         "tags": {
-          "check_date": "2023-07-08",
+          "check_date": "2026-07-22",
           "name": "Saigon Store",
           "origin": "asian",
+          "panoramax": "1f03b3e9-9e5a-40b1-bb07-00206d4fedd6",
           "ref:FR:SIRET": "98478524600013",
           "shop": "convenience",
           "wheelchair": "limited"
@@ -2335,7 +2345,7 @@
           "addr:housenumber": "54 bis",
           "addr:postcode": "38000",
           "addr:street": "Rue Abbé Grégoire",
-          "check_date": "2024-08-28",
+          "check_date": "2026-12-12",
           "contact:email": "contact@lepaindescairns.fr",
           "indoor_seating": "no",
           "level": "0",
@@ -2683,11 +2693,12 @@
           "addr:street": "Avenue Alsace Lorraine",
           "amenity": "cafe",
           "books": "international",
-          "check_date": "2025-08-25",
+          "check_date": "2026-09-30",
           "contact:phone": "+33 4 76 86 46 80",
           "instagram": "https://www.instagram.com/peanut_butter_books/",
           "name": "Peanut Butter Books",
           "opening_hours": "Tu-Fr 10:30-19:00, Sa 11:00-18:00",
+          "panoramax": "3c696a58-7829-4e55-b19c-0b8078012e0d",
           "ref:FR:SIRET": "93314087300011",
           "shop": "books",
           "wheelchair": "no"
@@ -2826,6 +2837,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-11T20:28:05.340Z",
+  "fetchedAt": "2026-12-12T19:17:30.582Z",
   "staleDataWarning": true
 }

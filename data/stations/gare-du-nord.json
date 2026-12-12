@@ -311,7 +311,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-11T20:30:33Z",
+      "timestamp_osm_base": "2026-12-12T19:18:33Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -321,7 +321,7 @@
         "lat": 48.87268,
         "lon": 2.3637772,
         "tags": {
-          "check_date": "2025-11-09",
+          "check_date": "2026-12-11",
           "contact:city": "Paris",
           "contact:housenumber": "83",
           "contact:phone": "+33 1 40 40 24 00",
@@ -2232,12 +2232,17 @@
         "lat": 48.8776486,
         "lon": 2.3697143,
         "tags": {
+          "check_date:opening_hours": "2026-12-12",
           "disused:brand": "Kiloutou",
           "disused:brand:wikidata": "Q3196672",
           "disused:name": "Kiloutou",
           "disused:shop": "tool_hire",
+          "indoor_seating": "yes",
           "name": "Firmin",
-          "shop": "bakery"
+          "opening_hours:signed": "no",
+          "outdoor_seating": "pedestrian_zone",
+          "shop": "bakery",
+          "wheelchair": "yes"
         }
       },
       {
@@ -5465,7 +5470,7 @@
         "lat": 48.8659073,
         "lon": 2.3574866,
         "tags": {
-          "check_date": "2025-06-20",
+          "check_date": "2026-12-12",
           "contact:website": "https://www.liberte-paris.com/",
           "indoor_seating": "yes",
           "name": "Liberté",
@@ -8159,6 +8164,15 @@
         }
       },
       {
+        "type": "node",
+        "id": 14484220931,
+        "lat": 48.8775795,
+        "lon": 2.3700924,
+        "tags": {
+          "shop": "kiosk"
+        }
+      },
+      {
         "type": "way",
         "id": 48920136,
         "center": {
@@ -8515,6 +8529,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-11T20:28:05.340Z",
+  "fetchedAt": "2026-12-12T19:17:30.582Z",
   "staleDataWarning": true
 }
