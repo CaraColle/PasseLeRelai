@@ -331,7 +331,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-12T19:21:33Z",
+      "timestamp_osm_base": "2026-12-13T18:53:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -2707,11 +2707,12 @@
         "lat": 45.7697964,
         "lon": 4.8565554,
         "tags": {
-          "check_date": "2026-11-07",
+          "check_date": "2026-12-13",
+          "check_date:opening_hours": "2026-12-13",
           "email": "bonjour@moello.fr",
           "instagram": "moello_boulangerie",
           "name": "Moello",
-          "opening_hours": "Mo-Su,PH 07:00-20:00",
+          "opening_hours": "Mo-Su 07:00-20:00",
           "phone": "+33 4 72 14 44 54",
           "shop": "bakery",
           "start_date": "2026-11-07",
@@ -3575,6 +3576,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-12T19:17:30.582Z",
+  "fetchedAt": "2026-12-13T18:50:22.272Z",
   "staleDataWarning": true
 }

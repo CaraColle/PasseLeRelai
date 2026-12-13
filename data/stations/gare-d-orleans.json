@@ -259,7 +259,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-12T19:43:49Z",
+      "timestamp_osm_base": "2026-12-13T19:12:50Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -427,9 +427,9 @@
         "lat": 47.8942432,
         "lon": 1.9010368,
         "tags": {
-          "addr:housenumber": "43",
-          "addr:street": "Quai de Prague",
           "check_date:opening_hours": "2024-05-16",
+          "contact:housenumber": "43",
+          "contact:street": "Quai de Prague",
           "name": "Loiseau",
           "opening_hours": "Mo-Fr 06:30-13:30, Mo-Sa 15:30-19:00, Sa 06:30-18:30",
           "shop": "bakery"
@@ -1207,6 +1207,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-12T19:17:30.582Z",
+  "fetchedAt": "2026-12-13T18:50:22.272Z",
   "staleDataWarning": true
 }

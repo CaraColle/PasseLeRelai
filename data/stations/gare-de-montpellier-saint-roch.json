@@ -311,7 +311,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-12T19:24:35Z",
+      "timestamp_osm_base": "2026-12-13T18:57:35Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -2045,11 +2045,13 @@
         "tags": {
           "addr:housenumber": "9",
           "addr:street": "Boulevard Victor Hugo",
-          "check_date": "2025-05-10",
+          "check_date": "2026-12-13",
+          "check_date:opening_hours": "2026-12-13",
           "contact:facebook": "painbrut",
           "contact:instagram": "painbrut",
+          "email": "pain.brut.mtp@gmail.com",
           "name": "Pain Brut",
-          "opening_hours": "Tu-Sa 08:00-18:30",
+          "opening_hours": "Tu-Sa 08:30-18:30",
           "organic": "only",
           "phone": "+33 7 67 84 11 16",
           "ref:FR:SIRET": "84391205600028",
@@ -2342,8 +2344,9 @@
         "lat": 43.6074428,
         "lon": 3.8781867,
         "tags": {
-          "name": "Epicerie Afgane",
-          "phone": "+33605531882",
+          "check_date": "2026-12-13",
+          "name": "Épicerie Afghane",
+          "phone": "+33 6 05 53 18 82",
           "ref:FR:SIRET": "93180668100017",
           "shop": "convenience",
           "survey:date": "2025-06-08"
@@ -2655,6 +2658,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-12T19:17:30.582Z",
+  "fetchedAt": "2026-12-13T18:50:22.272Z",
   "staleDataWarning": true
 }

@@ -267,7 +267,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-12T19:45:51Z",
+      "timestamp_osm_base": "2026-12-13T19:13:47Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -552,9 +552,9 @@
         "tags": {
           "addr:housenumber": "67",
           "brand": "Le Comptoir Irlandais",
-          "check_date:opening_hours": "2023-08-25",
+          "check_date:opening_hours": "2026-12-13",
           "name": "Le Comptoir Irlandais",
-          "opening_hours": "Tu-Sa 10:00-19:00; Mo,Su off",
+          "opening_hours": "Mo-Sa 10:00-19:00",
           "payment:cash": "yes",
           "phone": "+33 2 35 07 11 00",
           "ref:FR:SIRET": "38524664000127",
@@ -758,6 +758,34 @@
           "shop": "bakery",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2016",
           "website": "https://www.valentinforlife.fr/",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4597083379,
+        "lat": 49.4424237,
+        "lon": 1.0980846,
+        "tags": {
+          "addr:housenumber": "11",
+          "brand": "U Express",
+          "brand:wikidata": "Q2529029",
+          "brand:wikipedia": "en:Système U",
+          "check_date": "2026-09-04",
+          "contact:website": "https://www.magasins-u.com/magasin/uexpress-rouenmairie",
+          "currency:EUR": "yes",
+          "delivery": "no",
+          "drive_through": "no",
+          "name": "U Express",
+          "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-13:00",
+          "operator": "SCDB",
+          "organic": "yes",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "phone": "+33 2 32 76 11 50",
+          "ref:FR:SIRET": "43013003900018",
+          "shop": "convenience",
           "wheelchair": "yes"
         }
       },
@@ -2062,6 +2090,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-12T19:17:30.582Z",
+  "fetchedAt": "2026-12-13T18:50:22.272Z",
   "staleDataWarning": true
 }

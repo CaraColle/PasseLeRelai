@@ -311,7 +311,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-12T19:18:33Z",
+      "timestamp_osm_base": "2026-12-13T18:50:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -3866,6 +3866,15 @@
         "tags": {
           "name": "Les Arpenteurs",
           "shop": "books"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4886248007,
+        "lat": 48.8898436,
+        "lon": 2.3413051,
+        "tags": {
+          "shop": "convenience"
         }
       },
       {
@@ -8529,6 +8538,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-12T19:17:30.582Z",
+  "fetchedAt": "2026-12-13T18:50:22.272Z",
   "staleDataWarning": true
 }
