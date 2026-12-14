@@ -323,7 +323,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-13T18:51:36Z",
+      "timestamp_osm_base": "2026-12-14T20:27:17Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1124,6 +1124,7 @@
         "lat": 48.8745313,
         "lon": 2.3548958,
         "tags": {
+          "check_date": "2026-12-13",
           "contact:city": "Paris",
           "contact:housenumber": "4",
           "contact:instagram": "laperledesiles_officiel",
@@ -1135,8 +1136,7 @@
           "opening_hours": "Mo-Sa 09:30-18:45",
           "phone": "+33 1 42 47 13 73",
           "ref:FR:SIRET": "48905230800017",
-          "shop": "convenience",
-          "survey:date": "2023-07-04"
+          "shop": "convenience"
         }
       },
       {
@@ -1720,7 +1720,8 @@
         "lat": 48.8771647,
         "lon": 2.3515562,
         "tags": {
-          "check_date": "2025-08-22",
+          "check_date": "2026-12-13",
+          "check_date:opening_hours": "2026-12-13",
           "contact:city": "Paris",
           "contact:housenumber": "94",
           "contact:phone": "+33 1 47 70 02 44",
@@ -1729,7 +1730,7 @@
           "contact:website": "https://www.leoniebakery.com/boutiques",
           "indoor_seating": "yes",
           "name": "Léonie",
-          "opening_hours": "Tu-Sa 07:00-20:30; Su off",
+          "opening_hours": "Mo-Sa 07:00-20:30; Su 08:00-19:30",
           "outdoor_seating": "no",
           "ref:FR:SIRET": "52040293400027",
           "shop": "bakery",
@@ -9928,6 +9929,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-13T18:50:22.272Z",
+  "fetchedAt": "2026-12-14T20:26:07.834Z",
   "staleDataWarning": true
 }

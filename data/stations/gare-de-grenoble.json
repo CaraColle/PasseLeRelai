@@ -227,7 +227,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-13T19:03:40Z",
+      "timestamp_osm_base": "2026-12-14T20:41:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -684,7 +684,7 @@
           "delivery": "yes",
           "elevator": "yes",
           "name": "Librairie Papeterie Arthaud",
-          "opening_hours": "Mo-Sa 10:00-19:00; 2026 Dec 13 10:00-19:00; 2026 Dec 14-19 09:45-19:30; 2026 Dec 20-21 10:00-07:00; 2026 Dec 21-23 09:45-19:30; 2026 Dec 24 09:45-18:00; 2026 Dec 25 off",
+          "opening_hours": "Mo-Sa 10:00-19:00; 2026 Dec 14-19 09:45-19:30; 2026 Dec 20-21 10:00-07:00; 2026 Dec 21-23 09:45-19:30; 2026 Dec 24 09:45-18:00; 2026 Dec 25 off",
           "payment:cash": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -897,9 +897,10 @@
         "lat": 45.1874765,
         "lon": 5.7124166,
         "tags": {
-          "check_date": "2024-08-10",
+          "check_date": "2026-06-23",
           "name": "L'Épicerie",
           "opening_hours": "Tu-Su 15:00-24:00",
+          "panoramax": "813a69b6-7c21-4a2c-91e9-8022c2dbd1a8",
           "ref:FR:SIRET": "81119701100018",
           "shop": "convenience",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2013"
@@ -1285,9 +1286,11 @@
         "lat": 45.1913792,
         "lon": 5.7289239,
         "tags": {
-          "name": "Lucky Express Shop",
+          "check_date": "2026-07-21",
+          "name": "Lucky Shop",
           "opening_hours": "Mo-Su 12:00-01:00",
           "origin": "asian",
+          "panoramax": "b4499333-4a81-49af-9371-6da24742e9fe",
           "ref:FR:SIRET": "90423193300014",
           "shop": "convenience"
         }
@@ -2151,10 +2154,11 @@
           "addr:housenumber": "29",
           "addr:postcode": "38100",
           "addr:street": "Cours de la Libération et du Général de Gaulle",
-          "check_date": "2025-09-02",
+          "check_date": "2026-06-25",
           "check_date:opening_hours": "2025-09-02",
           "name": "Insom'Night",
           "opening_hours:signed": "no",
+          "panoramax": "f5fd1193-eda0-4101-8714-9c6036df6a61",
           "phone": "+33 4 76 87 31 88",
           "ref:FR:SIRET": "93867021300017",
           "shop": "convenience",
@@ -2178,25 +2182,6 @@
           "ref:FR:SIRET": "98480625700015",
           "shop": "convenience",
           "wheelchair": "yes"
-        }
-      },
-      {
-        "type": "node",
-        "id": 5084524434,
-        "lat": 45.1793541,
-        "lon": 5.7158022,
-        "tags": {
-          "addr:housenumber": "10",
-          "addr:street": "Cours de la Libération et du Général de Gaulle",
-          "check_date": "2025-06-14",
-          "name": "Le P'tit Caucase",
-          "opening_hours": "Mo-Sa 10:00-00:00; Su 10:00-24:00",
-          "payment:cash": "yes",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "ref:FR:SIRET": "92140656700013",
-          "shop": "convenience",
-          "wheelchair": "limited"
         }
       },
       {
@@ -2323,11 +2308,12 @@
         "tags": {
           "books": "comic",
           "brand": "Momie",
-          "check_date": "2025-08-06",
+          "check_date": "2026-07-21",
           "email": "grenoble@momie.fr",
           "name": "Momie Mangas",
           "opening_hours": "Mo-Sa 10:00-19:00",
           "operator": "SAS Momie Folie",
+          "panoramax": "cd27c5e2-295d-4a2b-b98e-6067dd0425c4",
           "phone": "+33 4 76 51 66 22",
           "ref:FR:SIRET": "87892780500035",
           "shop": "books",
@@ -2605,6 +2591,7 @@
           "addr:housenumber": "32",
           "addr:postcode": "38000",
           "addr:street": "Rue Nicolas Chorier",
+          "air_conditioning": "yes",
           "brand": "Biocoop",
           "brand:wikidata": "Q2904039",
           "bulk_purchase": "yes",
@@ -2837,6 +2824,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-13T18:50:22.272Z",
+  "fetchedAt": "2026-12-14T20:26:07.834Z",
   "staleDataWarning": true
 }

@@ -267,10 +267,37 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-13T19:13:47Z",
+      "timestamp_osm_base": "2026-12-14T20:52:47Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
+      {
+        "type": "node",
+        "id": 355921934,
+        "lat": 49.4436576,
+        "lon": 1.087827,
+        "tags": {
+          "brand": "U Express",
+          "brand:wikidata": "Q2529029",
+          "brand:wikipedia": "en:Système U",
+          "check_date:opening_hours": "2026-09-02",
+          "contact:housenumber": "1",
+          "diet:halal": "only",
+          "diet:kosher": "only",
+          "loc_name": "U Express Rouen Cauchoise",
+          "name": "U Express",
+          "opening_hours": "Mo-Sa 08:00-21:00; Su 08:30-13:00",
+          "operator": "Rouendis",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "phone": "+33 2 35 71 83 04",
+          "ref:FR:SIRET": "69050160600014",
+          "shop": "convenience",
+          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre;mise à jour : 2009",
+          "website": "https://www.magasins-u.com/magasin/uexpress-rouenvieuxmarche",
+          "wheelchair": "yes"
+        }
+      },
       {
         "type": "node",
         "id": 471537615,
@@ -944,6 +971,7 @@
         "tags": {
           "addr:housenumber": "12",
           "name": "Comme à la maison II",
+          "opening_hours": "Mo-Su 11:00-14:30,18:30-02:00",
           "second_day": "no",
           "shop": "bakery"
         }
@@ -1519,7 +1547,7 @@
           "contact:website": "https://www.canalbd.net/funambules",
           "delivery": "no",
           "name": "Funambules",
-          "opening_hours": "Tu-Sa 10:00-13:00,14:00-19:00; 2026 Dec 24,2026 Dec 31 10:00-17:00; 2026 Dec 25 off; 2027 Jan 01 off",
+          "opening_hours": "Mo 14:00-19:00; Tu-Sa 10:00-19:00; Su 11:00-13:00,14:00-18:00; 2026 Dec 24,2026 Dec 31 10:00-17:00; 2026 Dec 25 off; 2027 Jan 01 off",
           "payment:cheque": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -2090,6 +2118,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-13T18:50:22.272Z",
+  "fetchedAt": "2026-12-14T20:26:07.834Z",
   "staleDataWarning": true
 }
