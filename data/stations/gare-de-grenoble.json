@@ -227,7 +227,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-16T00:18:49Z",
+      "timestamp_osm_base": "2026-12-16T15:21:45Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1668,8 +1668,10 @@
         "lat": 45.1881833,
         "lon": 5.7181731,
         "tags": {
-          "check_date": "2026-12-02",
+          "check_date": "2026-12-16",
+          "check_date:opening_hours": "2026-12-16",
           "name": "Asian super market",
+          "opening_hours:signed": "no",
           "panoramax": "1b2582ed-ba11-4bf7-97ea-04d83b7a35da",
           "shop": "convenience",
           "wheelchair": "no"
@@ -1839,8 +1841,10 @@
         "lat": 45.1881645,
         "lon": 5.7184576,
         "tags": {
-          "check_date": "2026-02-18",
+          "check_date": "2026-12-16",
+          "check_date:opening_hours": "2026-12-16",
           "name": "Le magasin Elioss",
+          "opening_hours:signed": "no",
           "ref:FR:SIRET": "89961058800043",
           "shop": "convenience",
           "wheelchair": "no"
@@ -2824,6 +2828,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-16T00:01:29.357Z",
+  "fetchedAt": "2026-12-16T15:04:47.181Z",
   "staleDataWarning": true
 }

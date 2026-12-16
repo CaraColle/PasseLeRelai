@@ -267,7 +267,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-16T00:10:49Z",
+      "timestamp_osm_base": "2026-12-16T15:12:38Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -314,18 +314,21 @@
         "lat": 47.2152035,
         "lon": -1.5558867,
         "tags": {
+          "branch": "Nantes",
           "brand": "Ppo Ppo Mart",
-          "check_date": "2026-12-12",
+          "check_date": "2026-12-16",
           "contact:housenumber": "14",
           "contact:instagram": "ppoppo_mart",
           "contact:street": "Rue de la Barillerie",
+          "level": "0-2",
           "name": "Ppo Ppo Mart",
           "opening_hours": "Mo-Su 10:00-20:00",
           "ref:FR:SIRET": "99463228900017",
           "shop": "convenience",
           "was:amenity": "bank",
           "was:name": "CIC",
-          "wheelchair": "limited"
+          "wheelchair": "limited",
+          "wheelchair:description": "Accès au n°1 rue de la Haute Casserie"
         }
       },
       {
@@ -2493,6 +2496,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-16T00:01:29.357Z",
+  "fetchedAt": "2026-12-16T15:04:47.181Z",
   "staleDataWarning": true
 }

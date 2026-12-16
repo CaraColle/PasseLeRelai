@@ -283,7 +283,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-16T00:08:50Z",
+      "timestamp_osm_base": "2026-12-16T15:10:38Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1031,21 +1031,6 @@
         "tags": {
           "name": "Mini Market",
           "shop": "convenience"
-        }
-      },
-      {
-        "type": "node",
-        "id": 4867513438,
-        "lat": 45.7457553,
-        "lon": 4.8362157,
-        "tags": {
-          "diet:vegetarian": "yes",
-          "name": "Boulang' Pâtiss'",
-          "opening_hours": "Mo-Sa 07:00-18:00",
-          "opening_hours:signed": "no",
-          "ref:FR:SIRET": "81172643900029",
-          "shop": "bakery",
-          "survey:date": "2020-12-25"
         }
       },
       {
@@ -2344,6 +2329,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-16T00:01:29.357Z",
+  "fetchedAt": "2026-12-16T15:04:47.181Z",
   "staleDataWarning": true
 }

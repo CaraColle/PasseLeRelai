@@ -311,7 +311,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-16T00:01:36Z",
+      "timestamp_osm_base": "2026-12-16T15:05:35Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -534,6 +534,23 @@
           "ref:FR:SIRET": "98427386200016",
           "shop": "bakery",
           "takeaway": "only",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 775370004,
+        "lat": 48.8704507,
+        "lon": 2.3578003,
+        "tags": {
+          "addr:floor": "0",
+          "brand": "U Express",
+          "brand:wikidata": "Q2529029",
+          "check_date": "2025-09-22",
+          "level": "0",
+          "name": "U Express",
+          "old_name": "Franprix",
+          "shop": "convenience",
           "wheelchair": "yes"
         }
       },
@@ -8551,6 +8568,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-16T00:01:29.357Z",
+  "fetchedAt": "2026-12-16T15:04:47.181Z",
   "staleDataWarning": true
 }
