@@ -323,7 +323,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-14T20:27:17Z",
+      "timestamp_osm_base": "2026-12-16T00:03:33Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -5236,6 +5236,7 @@
           "alt_name": "Gibert Joseph Barbès",
           "brand": "Gibert Joseph",
           "brand:wikidata": "Q3105347",
+          "check_date": "2026-12-15",
           "contact:city": "Paris",
           "contact:fax": "+33 1 42 64 17 96",
           "contact:housenumber": "15",
@@ -9550,6 +9551,17 @@
         }
       },
       {
+        "type": "node",
+        "id": 14492285479,
+        "lat": 48.8841711,
+        "lon": 2.3469757,
+        "tags": {
+          "check_date": "2026-12-15",
+          "name": "Food Market",
+          "shop": "convenience"
+        }
+      },
+      {
         "type": "way",
         "id": 54036466,
         "center": {
@@ -9929,6 +9941,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-14T20:26:07.834Z",
+  "fetchedAt": "2026-12-16T00:01:29.357Z",
   "staleDataWarning": true
 }

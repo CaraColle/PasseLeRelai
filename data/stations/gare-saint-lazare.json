@@ -331,7 +331,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-14T20:28:20Z",
+      "timestamp_osm_base": "2026-12-16T00:05:49Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1348,10 +1348,13 @@
         "tags": {
           "addr:housenumber": "63",
           "addr:street": "Rue Caulaincourt",
-          "name": "Maison lardeux",
-          "opening_hours": "Fr-Tu 07:30-20:00",
+          "brand": "Merci Jérôme",
+          "brand:wikidata": "Q142608383",
+          "name": "Merci Jérôme",
+          "opening_hours": "Mo-Su 06:30-21:00",
+          "phone": "+33 1 42 64 56 11",
           "shop": "bakery",
-          "survey:date": "2024-11-03"
+          "website": "https://mercijerome.com/nos-emplacements"
         }
       },
       {
@@ -3542,13 +3545,17 @@
         "lat": 48.8714622,
         "lon": 2.3381511,
         "tags": {
+          "brand": "Merci Jérôme",
+          "brand:wikidata": "Q142608383",
           "check_date": "2026-05-29",
           "indoor_seating": "yes",
           "name": "Merci Jérôme !",
           "opening_hours": "Mo-Sa 07:00-19:30",
           "outdoor_seating": "yes",
+          "phone": "+33 1 42 33 71 34",
           "ref:FR:SIRET": "83128332000016",
-          "shop": "bakery"
+          "shop": "bakery",
+          "website": "https://mercijerome.com/nos-emplacements"
         }
       },
       {
@@ -4708,6 +4715,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-14T20:26:07.834Z",
+  "fetchedAt": "2026-12-16T00:01:29.357Z",
   "staleDataWarning": true
 }
