@@ -323,7 +323,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-17T10:47:05Z",
+      "timestamp_osm_base": "2026-12-19T09:52:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -5205,6 +5205,20 @@
       },
       {
         "type": "node",
+        "id": 5645720953,
+        "lat": 48.8637191,
+        "lon": 2.366711,
+        "tags": {
+          "addr:city": "Paris",
+          "addr:postcode": "75011",
+          "brand": "NOUS anti-gaspi",
+          "brand:wikidata": "Q130144283",
+          "name": "NOUS anti-gaspi",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
         "id": 5645720954,
         "lat": 48.8696413,
         "lon": 2.3617205,
@@ -9579,6 +9593,16 @@
         }
       },
       {
+        "type": "node",
+        "id": 14502368179,
+        "lat": 48.8736425,
+        "lon": 2.3713012,
+        "tags": {
+          "name": "l'illu",
+          "shop": "books"
+        }
+      },
+      {
         "type": "way",
         "id": 54036466,
         "center": {
@@ -9958,6 +9982,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-18T10:19:42.396Z",
+  "fetchedAt": "2026-12-19T09:52:06.398Z",
   "staleDataWarning": true
 }

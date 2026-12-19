@@ -259,7 +259,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-16T15:31:56Z",
+      "timestamp_osm_base": "2026-12-19T10:14:48Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -269,10 +269,10 @@
         "lat": 47.9074412,
         "lon": 1.8937473,
         "tags": {
-          "addr:city": "Orléans",
-          "addr:housenumber": "7",
-          "addr:postcode": "45000",
-          "addr:street": "Place Dunois",
+          "contact:city": "Orléans",
+          "contact:housenumber": "7",
+          "contact:postcode": "45000",
+          "contact:street": "Place Dunois",
           "name": "Alvéolage des Pains et du Partage",
           "opening_hours": "Tu-Fr 07:00-13:45,15:45-19:15; Sa 07:30-18:00",
           "phone": "+33 2 38 68 04 82",
@@ -441,10 +441,10 @@
         "lat": 47.9041483,
         "lon": 1.9130406,
         "tags": {
-          "addr:city": "Orléans",
-          "addr:housenumber": "12",
-          "addr:postcode": "45000",
-          "addr:street": "Rue Porte Saint-Vincent",
+          "contact:city": "Orléans",
+          "contact:housenumber": "12",
+          "contact:postcode": "45000",
+          "contact:street": "Rue Porte Saint-Vincent",
           "email": "ayrole@orange.fr",
           "image": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/8d/13/b8/9b/7abe-4153-b9c0-f0ac41b2a72a.jpg",
           "name": "Antoine Ayrole et Rachel Maureille",
@@ -1104,10 +1104,10 @@
         "lat": 47.9119612,
         "lon": 1.9151678,
         "tags": {
-          "addr:city": "Orléans",
-          "addr:housenumber": "1",
-          "addr:postcode": "45000",
-          "addr:street": "Rue de Bel Air",
+          "contact:city": "Orléans",
+          "contact:housenumber": "1",
+          "contact:postcode": "45000",
+          "contact:street": "Rue de Bel Air",
           "name": "Panier du Centre",
           "opening_hours": "Mo-Su 09:00-00:00",
           "phone": "+33 219051799",
@@ -1212,6 +1212,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-18T10:19:42.396Z",
+  "fetchedAt": "2026-12-19T09:52:06.398Z",
   "staleDataWarning": true
 }

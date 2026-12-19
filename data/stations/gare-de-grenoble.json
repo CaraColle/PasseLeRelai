@@ -227,7 +227,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-17T11:00:21Z",
+      "timestamp_osm_base": "2026-12-19T10:05:51Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -805,6 +805,8 @@
           "old_name": "La Fougasse Dauphinoise",
           "opening_hours": "Tu-Su 06:30-20:00",
           "panoramax": "7c4d5dc8-b4b2-480d-bf12-3c02cd663538",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:SIRET": "45325726300013",
           "shop": "bakery",
           "wheelchair": "yes"
@@ -816,8 +818,8 @@
         "lat": 45.1903569,
         "lon": 5.7166093,
         "tags": {
-          "check_date": "2026-09-30",
-          "check_date:opening_hours": "2025-01-25",
+          "check_date": "2026-12-18",
+          "check_date:opening_hours": "2026-12-18",
           "name": "Supérette de la gare",
           "opening_hours": "Mo-Su 08:00-01:00",
           "panoramax": "65ebf548-7aee-4fe1-8640-40ffa8254244",
@@ -2828,6 +2830,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-18T10:19:42.396Z",
+  "fetchedAt": "2026-12-19T09:52:06.398Z",
   "staleDataWarning": true
 }

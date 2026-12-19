@@ -331,7 +331,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-17T10:47:05Z",
+      "timestamp_osm_base": "2026-12-19T09:53:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1842,10 +1842,17 @@
         "lat": 48.8713814,
         "lon": 2.31594,
         "tags": {
-          "check_date": "2026-04-13",
+          "check_date": "2026-12-17",
+          "contact:facebook": "https://www.facebook.com/librairie.art.lardanchet",
+          "contact:housenumber": "100",
+          "contact:street": "Rue du Faubourg Saint-Honoré",
           "name": "Lardanchet",
-          "opening_hours": "Tu-Fr 12:00-18:00; Sa 14:00-18:00; PH,Su,Mo off",
+          "opening_hours": "Tu-Fr 10:00-19:00; Sa 11:00-13:00,14:00-19:00",
+          "phone": "+33 1 42 66 68 32",
+          "ref:FR:SIRET": "58203619000012",
+          "ref:vatin": "FR39582036190",
           "shop": "books",
+          "website": "https://www.lardanchet.fr",
           "wheelchair": "limited"
         }
       },
@@ -4715,6 +4722,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-18T10:19:42.396Z",
+  "fetchedAt": "2026-12-19T09:52:06.398Z",
   "staleDataWarning": true
 }
