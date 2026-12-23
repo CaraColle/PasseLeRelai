@@ -275,7 +275,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-21T11:41:35Z",
+      "timestamp_osm_base": "2026-12-23T11:14:56Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -324,21 +324,6 @@
           "ref:FR:NAF": "1071C",
           "ref:FR:SIRET": "75167913500010",
           "shop": "bakery"
-        }
-      },
-      {
-        "type": "node",
-        "id": 481119842,
-        "lat": 48.5815918,
-        "lon": 7.7435537,
-        "tags": {
-          "check_date": "2024-03-21",
-          "name": "Librairie Dinali",
-          "opening_hours": "Mo 14:00-19:00; Tu-Sa 10:00-19:00",
-          "second_hand": "yes",
-          "shop": "books",
-          "source": "survey",
-          "wheelchair": "yes"
         }
       },
       {
@@ -1094,7 +1079,7 @@
           "contact:website": "https://www.canalbd.net/ca-va-buller",
           "delivery": "yes",
           "name": "Ça va Buller",
-          "opening_hours": "Mo-Sa 10:00-19:00; Su 10:00-18:30",
+          "opening_hours": "Mo-Sa 10:00-19:00",
           "operator": "Canal BD",
           "payment:american_express": "yes",
           "payment:cash": "only",
@@ -1781,6 +1766,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-22T10:59:32.931Z",
+  "fetchedAt": "2026-12-23T11:09:56.212Z",
   "staleDataWarning": true
 }

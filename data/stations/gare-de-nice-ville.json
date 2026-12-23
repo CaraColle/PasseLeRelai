@@ -263,7 +263,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-07-24T11:04:51Z",
+      "timestamp_osm_base": "2026-12-23T11:12:55Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -282,6 +282,8 @@
           "contact:postcode": "06000",
           "name": "Utile",
           "opening_hours": "Mo-Sa 07:30-20:30; Su 09:00-20:30",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "573750619",
           "ref:FR:SIRET": "57375061900070",
           "shop": "convenience"
         }
@@ -296,6 +298,8 @@
           "brand:wikidata": "Q2529029",
           "name": "Utile",
           "opening_hours": "Mo-Su 07:00-21:00",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "573750619",
           "ref:FR:SIRET": "57375061900104",
           "shop": "convenience"
         }
@@ -303,16 +307,61 @@
       {
         "type": "node",
         "id": 313186227,
-        "lat": 43.6976128,
-        "lon": 7.2704003,
+        "lat": 43.6976283,
+        "lon": 7.2704191,
         "tags": {
           "brand": "Monop'",
           "brand:wikidata": "Q89913683",
+          "contact:city": "Nice",
+          "contact:facebook": "https://www.facebook.com/Monoprix",
+          "contact:housenumber": "15",
+          "contact:instagram": "https://www.instagram.com/monoprix",
+          "contact:linkedin": "https://www.linkedin.com/company/monoprix/",
+          "contact:phone": "+33 4 92 00 78 20",
+          "contact:pinterest": "https://www.pinterest.fr/monoprix/",
+          "contact:postcode": "06000",
+          "contact:street": "Place Massena",
+          "contact:tiktok": "https://www.tiktok.com/@monoprix",
+          "contact:twitter": "https://twitter.com/monoprix",
+          "contact:website": "https://www.monoprix.fr/2196.html",
+          "contact:youtube": "https://www.youtube.com/@monoprix",
+          "cuisine": "sandwich",
+          "delivery": "yes",
           "name": "Monop'",
-          "opening_hours": "Mo-Sa 08:00-23:45; Su 09:00-21:45",
+          "opening_hours": "Mo-Sa 08:00-23:55; Su 09:00-21:55; 2026 Dec 24,2026 Dec 31 08:00-19:00; 2026 Dec 25 08:00-20:00; 2027 Jan 01 08:00-20:00",
+          "payment:american_express": "yes",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "payment:jcb": "yes",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
           "ref:FR:SIRET": "44465668001095",
           "shop": "convenience",
-          "website": "https://www.monoprix.fr/2196.html"
+          "website:orders": "https://www.monoprix.fr/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 360364359,
+        "lat": 43.7138311,
+        "lon": 7.2503728,
+        "tags": {
+          "brand": "Utile",
+          "brand:wikidata": "Q2529029",
+          "check_date:opening_hours": "2022-11-01",
+          "contact:city": "Nice",
+          "contact:housename": "Super U",
+          "contact:housenumber": "175",
+          "contact:postcode": "06100",
+          "contact:street": "Avenue de Pessicart",
+          "name": "Utile",
+          "opening_hours": "Mo-Sa 07:30-20:00; Su 08:00-13:00",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIREN": "992768283",
+          "ref:FR:SIRET": "99276828300010",
+          "shop": "convenience",
+          "wheelchair": "yes"
         }
       },
       {
@@ -345,8 +394,6 @@
         "lon": 7.2706295,
         "tags": {
           "contact:facebook": "https://www.facebook.com/librairiemassena/",
-          "contact:housenumber": "55",
-          "contact:street": "Rue Gioffredo",
           "name": "Librairie Masséna",
           "opening_hours": "Mo-Sa 10:00-19:00",
           "phone": "+33 4 93 80 90 16",
@@ -355,7 +402,6 @@
           "ref:FR:SIRET": "45230263100018",
           "ref:vatin": "FR28452302631",
           "shop": "books",
-          "source": "INSEE - 2026-07",
           "website": "https://www.librairiemassena.com/"
         }
       },
@@ -461,6 +507,9 @@
           "check_date": "2023-06-27",
           "name": "Utile",
           "opening_hours": "07:30-20:00",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIREN": "487714826",
+          "ref:FR:SIRET": "48771482600012",
           "shop": "convenience"
         }
       },
@@ -474,6 +523,8 @@
           "brand:wikidata": "Q2529029",
           "brand:wikipedia": "fr:Système U",
           "name": "Utile",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "573750619",
           "ref:FR:SIRET": "57375061901789",
           "shop": "convenience"
         }
@@ -555,11 +606,14 @@
         "tags": {
           "brand": "Eric Kayser",
           "brand:wikidata": "Q99231745",
+          "check_date": "2026-09-12",
+          "check_date:opening_hours": "2026-09-12",
           "name": "Eric Kayser",
+          "opening_hours": "06:30-19:30",
           "pastry": "yes",
           "ref:FR:SIRET": "80770348300048",
           "shop": "bakery",
-          "website": "https://www.maison-kayser.com/gb/boulangeries/100004014-nice-malaussena.html"
+          "website": "https://maison-kayser.com/boulangerie/nice-malaussena/"
         }
       },
       {
@@ -580,19 +634,6 @@
       },
       {
         "type": "node",
-        "id": 1691039349,
-        "lat": 43.7099885,
-        "lon": 7.2587808,
-        "tags": {
-          "name": "L'Épi de Blé",
-          "pastry": "yes",
-          "ref:FR:SIRET": "53302770200018",
-          "shop": "bakery",
-          "wheelchair": "yes"
-        }
-      },
-      {
-        "type": "node",
         "id": 1789809984,
         "lat": 43.7027822,
         "lon": 7.254192,
@@ -601,6 +642,7 @@
           "addr:housenumber": "10",
           "addr:street": "Boulevard Tzarewitch",
           "name": "L'Impériale",
+          "opening_hours": "Mo-Sa 06:00-19:30",
           "ref:FR:NAF": "10.71D",
           "ref:FR:SIREN": "397482597",
           "ref:FR:SIRET": "39748259700028",
@@ -666,27 +708,11 @@
           "indoor_seating": "yes",
           "name": "Brioche Dorée",
           "official_name": "Brioche Dorée Nice - Médecin",
-          "opening_hours": "Mo-Sa 08:00-19:30; Su 09:30-17:30",
+          "opening_hours": "Mo-Sa 08:00-19:30; Su 09:30-18:30",
           "outdoor_seating": "yes",
           "ref:FR:SIRET": "31890659100835",
           "shop": "bakery",
-          "website": "https://www.briochedoree.fr/store-finder/194003"
-        }
-      },
-      {
-        "type": "node",
-        "id": 1867139433,
-        "lat": 43.6960693,
-        "lon": 7.273711,
-        "tags": {
-          "brand": "Vival",
-          "brand:wikidata": "Q7937525",
-          "check_date": "2023-07-05",
-          "name": "Vival",
-          "operator": "Vival",
-          "shop": "convenience",
-          "website": "https://magasins.vival.fr/fr/vival-nice-gassin",
-          "wheelchair": "yes"
+          "website": "https://www.briochedoree.fr/"
         }
       },
       {
@@ -792,6 +818,9 @@
           "opening_hours": "Mo-Su 08:00-21:00; Su 09:00-13:00",
           "operator": "Système U",
           "phone": "+33 4 93 87 49 53",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "411288459",
+          "ref:FR:SIRET": "41128845900026",
           "shop": "convenience",
           "website": "https://www.magasins-u.com/magasin/uexpress-nicebaquis"
         }
@@ -836,6 +865,8 @@
           "brand": "Utile",
           "brand:wikidata": "Q2529029",
           "name": "Utile",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "573750619",
           "ref:FR:SIRET": "57375061902480",
           "shop": "convenience"
         }
@@ -843,11 +874,9 @@
       {
         "type": "node",
         "id": 2024661358,
-        "lat": 43.7045433,
-        "lon": 7.2648869,
+        "lat": 43.7045385,
+        "lon": 7.2648909,
         "tags": {
-          "contact:housenumber": "1",
-          "contact:street": "Rue de Belgique",
           "name": "Deniz Alimentation",
           "ref:FR:SIRET": "81376403200013",
           "shop": "convenience"
@@ -861,7 +890,7 @@
         "tags": {
           "addr:housenumber": "105",
           "addr:street": "Avenue Saint-Lambert",
-          "name": "Aux délices de Jeanne d'Arc",
+          "name": "Aux Délices de Jeanne d'Arc",
           "opening_hours": "06:00-19:00; We off",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIREN": "493679823",
@@ -926,15 +955,12 @@
         "lat": 43.6956928,
         "lon": 7.2584121,
         "tags": {
-          "addr:housenumber": "7",
-          "addr:street": "Rue de Rivoli",
           "name": "Moulin de Flor",
           "opening_hours": "Mo-Su 07:00-19:30",
           "ref:FR:NAF": "10.71B",
           "ref:FR:SIREN": "805010949",
           "ref:FR:SIRET": "80501094900016",
-          "shop": "bakery",
-          "source": "INSEE - 2026-07"
+          "shop": "bakery"
         }
       },
       {
@@ -963,6 +989,7 @@
           "addr:housenumber": "44 bis",
           "addr:street": "Boulevard Gambetta",
           "name": "My Bakery",
+          "opening_hours": "Mo-Su,PH 06:00-21:00",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIREN": "989285929",
           "ref:FR:SIRET": "98928592900018",
@@ -982,6 +1009,9 @@
           "brand:wikipedia": "fr:Système U",
           "name": "Utile",
           "opening_hours": "Mo-Th,Fr,Sa 07:00-20:30; Su 08:00-20:30",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIREN": "790080733",
+          "ref:FR:SIRET": "79008073300013",
           "shop": "convenience",
           "website": "https://magasins.utile-upf.fr/170-utile-nice-foncet"
         }
@@ -1038,8 +1068,6 @@
         "lat": 43.705129,
         "lon": 7.2645926,
         "tags": {
-          "addr:housenumber": "1",
-          "addr:street": "Avenue Thiers",
           "indoor_seating": "no",
           "name": "La Pétrie de la Gare",
           "opening_hours": "We-Mo 06:30-19:30",
@@ -1048,7 +1076,6 @@
           "ref:FR:SIREN": "798359600",
           "ref:FR:SIRET": "79835960000029",
           "shop": "bakery",
-          "source": "INSEE - 2026-07",
           "wheelchair": "limited"
         }
       },
@@ -1178,6 +1205,9 @@
           "brand": "Utile",
           "brand:wikidata": "Q2529029",
           "name": "Utile",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "573750619",
+          "ref:FR:SIRET": "57375061901359",
           "shop": "convenience"
         }
       },
@@ -1209,8 +1239,6 @@
         "lat": 43.695662,
         "lon": 7.2721484,
         "tags": {
-          "addr:housenumber": "8",
-          "addr:street": "Rue Saint-François de Paule",
           "amenity": "cafe",
           "check_date": "2026-02-05",
           "name": "Jeannot",
@@ -1221,7 +1249,6 @@
           "ref:FR:SIREN": "815311006",
           "ref:FR:SIRET": "81531100600010",
           "shop": "bakery",
-          "source": "INSEE - 2026-07",
           "website": "https://www.boulangeriejeannot.com/",
           "wheelchair": "no"
         }
@@ -1276,7 +1303,7 @@
           "phone": "+33 4 93 85 18 74",
           "ref:FR:SIRET": "82089381600018",
           "shop": "convenience",
-          "website": "https://magasins.spar.fr/fr/s/spar-nice-bosio"
+          "website": "https://vival.casino.fr/stores/tl908/nice-2-rue-raoul-bosio"
         }
       },
       {
@@ -1285,14 +1312,11 @@
         "lat": 43.6954719,
         "lon": 7.2654497,
         "tags": {
-          "addr:housenumber": "2",
-          "addr:street": "Rue Halévy",
           "name": "Nha Trang",
           "ref:FR:NAF": "47.11B",
           "ref:FR:SIREN": "531858991",
           "ref:FR:SIRET": "53185899100015",
-          "shop": "convenience",
-          "source": "INSEE - 2026-07"
+          "shop": "convenience"
         }
       },
       {
@@ -1348,7 +1372,7 @@
         "lon": 7.2561512,
         "tags": {
           "check_date": "2025-06-26",
-          "name": "Cave à cigare",
+          "name": "Cave à Cigare",
           "opening_hours": "Mo-Sa 06:00-24:00; Su 07:00-24:00",
           "shop": "kiosk"
         }
@@ -1377,7 +1401,7 @@
           "brand:wikidata": "Q3321241",
           "brand:wikipedia": "fr:Monoprix (France)",
           "name": "Monop'",
-          "opening_hours": "24/7",
+          "opening_hours": "Mo-Su 00:01-23:59",
           "shop": "convenience",
           "website": "https://www.monoprix.fr/1921.html"
         }
@@ -1465,13 +1489,10 @@
       {
         "type": "node",
         "id": 6438379153,
-        "lat": 43.7037763,
-        "lon": 7.2662431,
+        "lat": 43.7037666,
+        "lon": 7.2662377,
         "tags": {
           "amenity": "cafe",
-          "contact:city": "Nice",
-          "contact:housenumber": "50",
-          "contact:street": "Avenue Jean Médecin",
           "facebook": "https://www.facebook.com/profile.php?id=100065404783108",
           "indoor_seating": "yes",
           "name": "La Brioche Chaude",
@@ -1481,7 +1502,6 @@
           "ref:FR:SIREN": "853896215",
           "ref:FR:SIRET": "85389621500011",
           "shop": "bakery",
-          "source": "INSEE - 2026-07",
           "wheelchair": "limited"
         }
       },
@@ -1538,9 +1558,12 @@
           "opening_hours": "Tu-Sa 07:00-19:30; Su 07:00-13:30",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
-          "phone": "+33892316205",
+          "phone": "0 892 31 62 05",
+          "ref:FR:NAF": "10.71C",
+          "ref:FR:SIREN": "813624756",
           "ref:FR:SIRET": "81362475600017",
           "shop": "bakery",
+          "source": "INSEE - 2026-07",
           "wheelchair": "yes"
         }
       },
@@ -1552,7 +1575,7 @@
         "tags": {
           "addr:housenumber": "26",
           "addr:street": "Rue Benoit Bunico",
-          "check_date": "2024-12-07",
+          "check_date": "2026-10-17",
           "check_date:opening_hours": "2024-12-07",
           "name": "Epicerie",
           "opening_hours": "Mo-Su 08:00-23:00",
@@ -1580,6 +1603,24 @@
           "opening_hours": "Mo-Su 08:00-13:00,15:00-20:00",
           "shop": "convenience",
           "website": "https://magasins.vival.fr/fr/vival-nice-cessole"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7876966844,
+        "lat": 43.6951875,
+        "lon": 7.2566119,
+        "tags": {
+          "brand": "U Express",
+          "brand:wikidata": "Q2529029",
+          "name": "U Express",
+          "opening_hours": "Mo-Sa 08:30-20:30; Su 08:30-20:00",
+          "phone": "+33 4 92 00 91 30",
+          "ref:FR:NAF": "47.11D",
+          "ref:FR:SIREN": "752382572",
+          "ref:FR:SIRET": "75238257200028",
+          "shop": "convenience",
+          "website": "https://www.magasins-u.com/magasin/uexpress-nicefrance.m9054"
         }
       },
       {
@@ -1632,7 +1673,7 @@
         "tags": {
           "addr:housenumber": "26",
           "addr:street": "Rue de la Préfecture",
-          "check_date": "2026-06-04",
+          "check_date": "2026-10-17",
           "name": "Épicerie Provençale",
           "opening_hours": "Mo-Su 08:00-00:30",
           "ref:FR:NAF": "47.19B",
@@ -1689,17 +1730,14 @@
       {
         "type": "node",
         "id": 9380199322,
-        "lat": 43.7034872,
-        "lon": 7.2644462,
+        "lat": 43.703492,
+        "lon": 7.2644616,
         "tags": {
-          "addr:housenumber": "25",
-          "addr:street": "Rue d'Angleterre",
           "name": "La Goulette",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIREN": "441723988",
           "ref:FR:SIRET": "44172398800016",
-          "shop": "bakery",
-          "source": "INSEE - 2026-07"
+          "shop": "bakery"
         }
       },
       {
@@ -1710,7 +1748,7 @@
         "tags": {
           "books": "children",
           "facebook": "https://www.facebook.com/librairielesparleuses/",
-          "name": "Les parleuses",
+          "name": "Les Parleuses",
           "opening_hours": "Tu-Sa 10:00-19:00",
           "phone": "+33 4 93 01 27 34",
           "ref:FR:SIRET": "84138376300015",
@@ -1730,7 +1768,7 @@
           "check_date": "2025-06-21",
           "description": "Café littéraire",
           "diet:vegetarian": "no",
-          "name": "Les parleuses",
+          "name": "Les Parleuses",
           "opening_hours": "Tu-Sa 10:00-19:00",
           "outdoor_seating": "yes",
           "ref:FR:NAF": "47.61Z",
@@ -1739,19 +1777,6 @@
           "source": "INSEE - 2026-07",
           "website": "https://www.lesparleuses.com/",
           "wheelchair": "limited"
-        }
-      },
-      {
-        "type": "node",
-        "id": 9689821715,
-        "lat": 43.7052339,
-        "lon": 7.2665794,
-        "tags": {
-          "check_date": "2025-07-09",
-          "check_date:opening_hours": "2025-07-09",
-          "name": "Alimentation générale",
-          "opening_hours": "Mo-Sa 10:30-18:30; Su off",
-          "shop": "convenience"
         }
       },
       {
@@ -1808,18 +1833,15 @@
       {
         "type": "node",
         "id": 10050508691,
-        "lat": 43.694214,
-        "lon": 7.2532223,
+        "lat": 43.6942188,
+        "lon": 7.2532176,
         "tags": {
-          "addr:housenumber": "113",
-          "addr:street": "Rue de France",
           "check_date": "2025-11-20",
           "name": "Drink Market",
           "ref:FR:NAF": "47.11B",
           "ref:FR:SIREN": "889982989",
           "ref:FR:SIRET": "88998298900028",
-          "shop": "convenience",
-          "source": "INSEE - 2026-07"
+          "shop": "convenience"
         }
       },
       {
@@ -1828,6 +1850,7 @@
         "lat": 43.6976616,
         "lon": 7.2706754,
         "tags": {
+          "check_date": "2026-11-05",
           "name": "Flamme et fumee",
           "ref:FR:SIRET": "30964604000019",
           "shop": "kiosk"
@@ -1890,14 +1913,11 @@
         "lat": 43.6966506,
         "lon": 7.2603048,
         "tags": {
-          "addr:housenumber": "19",
-          "addr:street": "Rue Meyerbeer",
           "check_date": "2025-03-02",
           "name": "Matrioshka",
           "ref:FR:NAF": "47.11B",
           "ref:FR:SIRET": "90043464800029",
-          "shop": "convenience",
-          "source": "INSEE - 2026-07"
+          "shop": "convenience"
         }
       },
       {
@@ -1906,13 +1926,13 @@
         "lat": 43.6972882,
         "lon": 7.2614412,
         "tags": {
-          "addr:housenumber": "7",
-          "addr:street": "Rue Dalpozzo",
           "brand": "Utile",
           "brand:wikidata": "Q2529029",
           "check_date": "2025-03-19",
           "name": "Utile",
           "opening_hours": "Mo-Sa 08:00-20:00; Su 09:00-13:00",
+          "ref:FR:NAF": "47.11C",
+          "ref:FR:SIREN": "573750619",
           "ref:FR:SIRET": "57375061901391",
           "shop": "convenience"
         }
@@ -1936,17 +1956,8 @@
         "lat": 43.6970565,
         "lon": 7.2648822,
         "tags": {
-          "addr:housenumber": "3",
-          "addr:street": "Rue Maccarani",
-          "email": "contact@multari.fr",
-          "name": "Multari",
-          "opening_hours": "Mo-Su 06:00-20:00",
-          "ref:FR:NAF": "56.10C",
-          "ref:FR:SIREN": "753921436",
-          "ref:FR:SIRET": "75392143600030",
-          "shop": "bakery",
-          "source": "INSEE - 2026-07",
-          "website": "https://www.multari.fr"
+          "name": "Carrément Bon",
+          "shop": "bakery"
         }
       },
       {
@@ -1955,8 +1966,7 @@
         "lat": 43.7000245,
         "lon": 7.2704253,
         "tags": {
-          "name": "Délices & Gourmandises",
-          "ref:FR:SIRET": "89174509300015",
+          "name": "Solea",
           "shop": "bakery"
         }
       },
@@ -1977,8 +1987,6 @@
         "lat": 43.695831,
         "lon": 7.2596173,
         "tags": {
-          "addr:housenumber": "46",
-          "addr:street": "Rue de France",
           "coffee": "yes",
           "cuisine": "salad;sandwich;coffee_shop",
           "email": "contact@biobrod.fr",
@@ -1991,7 +1999,6 @@
           "ref:FR:SIREN": "911120095",
           "ref:FR:SIRET": "91112009500011",
           "shop": "bakery",
-          "source": "INSEE - 2026-07",
           "website": "https://www.biobrod.fr/"
         }
       },
@@ -2015,16 +2022,13 @@
         "lat": 43.6971089,
         "lon": 7.2617349,
         "tags": {
-          "addr:housenumber": "20",
-          "addr:street": "Rue de la Buffa",
           "facebook": "https://www.facebook.com/Auxdelicesdelabuffa/",
           "name": "Aux Délices de la Buffa",
-          "opening_hours": "Mo-Fr 07:00-18:00;Sa 07:00-13:00;Su off",
+          "opening_hours": "Mo-Fr 07:00-17:00;Sa 07:00-13:00;Su off",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIREN": "843235623",
           "ref:FR:SIRET": "84323562300017",
-          "shop": "bakery",
-          "source": "INSEE - 2026-07"
+          "shop": "bakery"
         }
       },
       {
@@ -2062,14 +2066,11 @@
         "lat": 43.702716,
         "lon": 7.2664489,
         "tags": {
-          "addr:housenumber": "35",
-          "addr:street": "Avenue Jean Médecin",
-          "name": "Tabac de l'étoile",
+          "name": "Tabac de l'Étoile",
           "ref:FR:NAF": "47.26Z",
           "ref:FR:SIREN": "802224808",
           "ref:FR:SIRET": "80222480800013",
           "shop": "kiosk",
-          "source": "INSEE - 2026-07",
           "wheelchair": "yes"
         }
       },
@@ -2079,8 +2080,6 @@
         "lat": 43.702542,
         "lon": 7.2656637,
         "tags": {
-          "addr:housenumber": "18",
-          "addr:street": "Rue de Russie",
           "check_date": "2026-01-30",
           "indoor_seating": "yes",
           "name": "Albert Planchais",
@@ -2095,6 +2094,7 @@
         "lon": 7.2645311,
         "tags": {
           "name": "Le Floride",
+          "opening_hours": "Mo-Sa 07:00-20:00",
           "shop": "kiosk"
         }
       },
@@ -2105,6 +2105,7 @@
         "lon": 7.2644131,
         "tags": {
           "name": "DOM",
+          "opening_hours": "Mo-Sa 07:00-19:00; Su 07:00-13:30",
           "pastry": "yes",
           "ref:FR:SIRET": "82416842100025",
           "shop": "bakery"
@@ -2116,16 +2117,13 @@
         "lat": 43.7026786,
         "lon": 7.2626655,
         "tags": {
-          "addr:housenumber": "10 bis",
-          "addr:street": "Avenue Durante",
           "indoor_seating": "yes",
           "name": "La Clémentine",
           "outdoor_seating": "yes",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIREN": "830218178",
           "ref:FR:SIRET": "83021817800010",
-          "shop": "bakery",
-          "source": "INSEE - 2026-07"
+          "shop": "bakery"
         }
       },
       {
@@ -2143,20 +2141,17 @@
       {
         "type": "node",
         "id": 11136692065,
-        "lat": 43.7040976,
-        "lon": 7.264479,
+        "lat": 43.7041121,
+        "lon": 7.2644649,
         "tags": {
-          "addr:housenumber": "31",
-          "addr:street": "Rue d'Angleterre",
           "description": "Librairie spécialisée en Bande Dessinée",
           "email": "nice@bdfugue.com",
-          "name": "BD fugue",
+          "name": "BD Fugue",
           "phone": "+33 4 93 87 49 22",
           "ref:FR:NAF": "47.61Z",
           "ref:FR:SIREN": "479805319",
           "ref:FR:SIRET": "47980531900015",
           "shop": "books",
-          "source": "INSEE - 2026-07",
           "wheelchair": "yes"
         }
       },
@@ -2177,8 +2172,6 @@
         "lat": 43.6993196,
         "lon": 7.2590969,
         "tags": {
-          "addr:housenumber": "7",
-          "addr:street": "Rue Berlioz",
           "check_date": "2026-05-07",
           "name": "Berlioz",
           "opening_hours": "Mo 06:45-14:00;Tu off;We-Fr 06:45-18:00;Sa 06:45-13:30, 15:00-18:00;Su 07:00-13:00",
@@ -2211,8 +2204,10 @@
         "tags": {
           "addr:housenumber": "73",
           "addr:street": "Boulevard Gambetta",
-          "check_date": "2025-08-01",
+          "check_date": "2026-11-11",
+          "check_date:opening_hours": "2026-11-11",
           "name": "Les Boulanges",
+          "opening_hours": "Mo-Sa 07:00-19:30",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIRET": "91482423000033",
           "shop": "bakery",
@@ -2248,6 +2243,9 @@
           "name": "Utile",
           "opening_hours": "Mo-Sa 07:30-20:30, Su 09:00-13:00",
           "phone": "+33 4 93 85 47 30",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIREN": "483412706",
+          "ref:FR:SIRET": "48341270600028",
           "shop": "convenience"
         }
       },
@@ -2357,8 +2355,7 @@
           "name": "Eric Kayser",
           "opening_hours": "Mo-Su 06:30-21:30",
           "pastry": "yes",
-          "shop": "bakery",
-          "website": "https://www.maison-kayser.com/fr/boulangeries/100004016-iconic.html"
+          "shop": "bakery"
         }
       },
       {
@@ -2418,11 +2415,11 @@
       {
         "type": "node",
         "id": 12072004936,
-        "lat": 43.7060477,
-        "lon": 7.265866,
+        "lat": 43.706037,
+        "lon": 7.2658901,
         "tags": {
           "description": "Boulangerie, pâtisserie, viennoiseries, snack",
-          "name": "The moon",
+          "name": "The Moon",
           "pastry": "yes",
           "shop": "bakery"
         }
@@ -2439,22 +2436,10 @@
       },
       {
         "type": "node",
-        "id": 12091917786,
-        "lat": 43.7049561,
-        "lon": 7.2646033,
-        "tags": {
-          "name": "Grocer",
-          "shop": "convenience"
-        }
-      },
-      {
-        "type": "node",
         "id": 12091917787,
-        "lat": 43.7031429,
-        "lon": 7.264045,
+        "lat": 43.7031498,
+        "lon": 7.2640385,
         "tags": {
-          "addr:housenumber": "16",
-          "addr:street": "Rue de Suisse",
           "name": "Le Message",
           "ref:FR:SIRET": "41815906700010",
           "shop": "books",
@@ -2464,11 +2449,9 @@
       {
         "type": "node",
         "id": 12091919724,
-        "lat": 43.703239,
-        "lon": 7.2645163,
+        "lat": 43.7032317,
+        "lon": 7.2645116,
         "tags": {
-          "addr:housenumber": "23",
-          "addr:street": "Rue d'Angleterre",
           "name": "Market Sultan",
           "opening_hours": "Mo-Sa 09:00-13:00",
           "ref:FR:SIRET": "50461710100028",
@@ -2478,31 +2461,25 @@
       },
       {
         "type": "node",
-        "id": 12091922232,
-        "lat": 43.7018826,
-        "lon": 7.2627163,
+        "id": 12091922237,
+        "lat": 43.7025643,
+        "lon": 7.2643949,
         "tags": {
-          "addr:housenumber": "6",
-          "addr:street": "Avenue Durante",
-          "name": "Alim Durante",
-          "ref:FR:SIRET": "98193802000014",
+          "name": "Épicerie provençale",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIREN": "829481449",
+          "ref:FR:SIRET": "82948144900017",
           "shop": "convenience"
         }
       },
       {
         "type": "node",
-        "id": 12091922237,
-        "lat": 43.7025648,
-        "lon": 7.2643781,
+        "id": 12208507677,
+        "lat": 43.7042256,
+        "lon": 7.2651825,
         "tags": {
-          "addr:housenumber": "15",
-          "addr:street": "Rue d'Italie",
-          "name": "Épicerie provençale",
-          "ref:FR:NAF": "47.11B",
-          "ref:FR:SIREN": "829481449",
-          "ref:FR:SIRET": "82948144900017",
-          "shop": "convenience",
-          "source": "INSEE - 2026-07"
+          "name": "Brunet",
+          "shop": "bakery"
         }
       },
       {
@@ -2540,23 +2517,6 @@
       },
       {
         "type": "node",
-        "id": 12309670902,
-        "lat": 43.7021127,
-        "lon": 7.259701,
-        "tags": {
-          "addr:housenumber": "38",
-          "addr:street": "Rue Berlioz",
-          "name": "ELA Market",
-          "opening_hours": "Mo-Su 10:00-00:30",
-          "ref:FR:NAF": "47.11B",
-          "ref:FR:SIREN": "933757312",
-          "ref:FR:SIRET": "93375731200014",
-          "shop": "convenience",
-          "source": "INSEE - 2026-07"
-        }
-      },
-      {
-        "type": "node",
         "id": 12314304089,
         "lat": 43.7100229,
         "lon": 7.2614332,
@@ -2567,18 +2527,26 @@
       },
       {
         "type": "node",
-        "id": 12422060989,
-        "lat": 43.7015404,
-        "lon": 7.2626242,
+        "id": 12404539198,
+        "lat": 43.6945753,
+        "lon": 7.256455,
         "tags": {
-          "addr:housenumber": "4 ter",
-          "addr:street": "Avenue Durante",
+          "amenity": "cafe",
+          "name": "Le Palais des Prestiges",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12422060989,
+        "lat": 43.7015428,
+        "lon": 7.2626403,
+        "tags": {
           "name": "Mini Market",
           "ref:FR:NAF": "47.11B",
           "ref:FR:SIREN": "928167113",
           "ref:FR:SIRET": "92816711300010",
-          "shop": "convenience",
-          "source": "INSEE - 2026-07"
+          "shop": "convenience"
         }
       },
       {
@@ -2629,6 +2597,16 @@
       },
       {
         "type": "node",
+        "id": 12685554701,
+        "lat": 43.7044824,
+        "lon": 7.2636365,
+        "tags": {
+          "name": "Azurea Magasin",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
         "id": 12741888811,
         "lat": 43.7063586,
         "lon": 7.2666981,
@@ -2647,7 +2625,9 @@
           "brand": "Vival",
           "brand:wikidata": "Q7937525",
           "name": "Vival",
-          "shop": "convenience"
+          "opening_hours": "Mo-Fr 07:00-20:00; Sa-Su 08:00-20:00",
+          "shop": "convenience",
+          "website": "https://vival.casino.fr/stores/e3327/nice-76-boulevard-francois-grosso"
         }
       },
       {
@@ -2818,9 +2798,10 @@
       {
         "type": "node",
         "id": 13342188579,
-        "lat": 43.6979265,
-        "lon": 7.2617338,
+        "lat": 43.6979321,
+        "lon": 7.2617316,
         "tags": {
+          "amenity": "cafe",
           "name": "Le Country Store",
           "shop": "bakery"
         }
@@ -2833,8 +2814,22 @@
         "tags": {
           "brand": "Monop'",
           "brand:wikidata": "Q89913683",
+          "contact:city": "Nice",
+          "contact:housenumber": "7",
+          "contact:instagram": "https://www.instagram.com/monoprix",
+          "contact:postcode": "06300",
+          "contact:street": "Rue Alexandre Mari",
+          "contact:twitter": "https://twitter.com/Monoprix",
+          "contact:website": "https://www.monoprix.fr/3018.html",
           "name": "Monop'",
-          "shop": "convenience"
+          "opening_hours": "Mo-Sa 07:00-22:00; Su 10:00-20:00",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
+          "shop": "convenience",
+          "wheelchair": "yes"
         }
       },
       {
@@ -2843,18 +2838,15 @@
         "lat": 43.6972049,
         "lon": 7.260312,
         "tags": {
-          "addr:housenumber": "25",
-          "addr:street": "Rue Meyerbeer",
           "amenity": "cafe",
           "indoor_seating": "yes",
           "name": "La Base",
-          "opening_hours": "Mo off;Tu-We 08:00-18:30;Th off;Fr-Su 08:00-18:30",
+          "opening_hours": "Mo off;Tu-We 08:00-18:00;Th off;Fr-Su 08:00-18:00",
           "outdoor_seating": "no",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIREN": "990233090",
           "ref:FR:SIRET": "99023309000028",
-          "shop": "bakery",
-          "source": "INSEE - 2026-07"
+          "shop": "bakery"
         }
       },
       {
@@ -2864,6 +2856,101 @@
         "lon": 7.2631929,
         "tags": {
           "name": "Top Market",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14156768153,
+        "lat": 43.6987671,
+        "lon": 7.2657613,
+        "tags": {
+          "name": "Les Petits Marchands",
+          "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14192112501,
+        "lat": 43.7025474,
+        "lon": 7.2637315,
+        "tags": {
+          "name": "Al Maruda",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14206464275,
+        "lat": 43.6981845,
+        "lon": 7.2676807,
+        "tags": {
+          "name": "Le Longchamp",
+          "shop": "kiosk"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14219097523,
+        "lat": 43.7002921,
+        "lon": 7.2764854,
+        "tags": {
+          "book": "comic",
+          "name": "Le Dojo",
+          "shop": "books"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14251056575,
+        "lat": 43.6953778,
+        "lon": 7.2662378,
+        "tags": {
+          "shop": "kiosk"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14379789046,
+        "lat": 43.6956079,
+        "lon": 7.2568385,
+        "tags": {
+          "name": "Les Palmiers",
+          "shop": "kiosk"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14430446902,
+        "lat": 43.6986419,
+        "lon": 7.2710864,
+        "tags": {
+          "name": "Around the World",
+          "opening_hours": "Mo-Sa 10:00-19:00;Su off",
+          "shop": "books"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14443779912,
+        "lat": 43.706709,
+        "lon": 7.2684908,
+        "tags": {
+          "name": "Lépante market",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14503748742,
+        "lat": 43.7070246,
+        "lon": 7.2574165,
+        "tags": {
+          "access": "members",
+          "contact:website": "https://www.nicecoop.fr/",
+          "description": "Association citoyenne pour un circuit alternatif et participatif de distribution de produits de consommation sur Nice.",
+          "name": "Nice Coop",
+          "operator:type": "association",
           "shop": "convenience"
         }
       },
@@ -2905,6 +2992,9 @@
           "payment:cash": "yes",
           "payment:debit_cards": "yes",
           "phone": "+33 4 93 51 76 27",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIREN": "440005981",
+          "ref:FR:SIRET": "44000598100012",
           "shop": "convenience",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2009",
           "wheelchair": "yes"
@@ -2968,18 +3058,6 @@
       },
       {
         "type": "way",
-        "id": 1337722310,
-        "center": {
-          "lat": 43.7015854,
-          "lon": 7.2562928
-        },
-        "tags": {
-          "building": "kiosk",
-          "shop": "kiosk"
-        }
-      },
-      {
-        "type": "way",
         "id": 1378672230,
         "center": {
           "lat": 43.6971228,
@@ -2992,6 +3070,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-22T10:59:32.931Z",
+  "fetchedAt": "2026-12-23T11:09:56.212Z",
   "staleDataWarning": true
 }

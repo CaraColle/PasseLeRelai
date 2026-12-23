@@ -301,9 +301,9 @@
   },
   "shops": {
     "version": 0.6,
-    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "generator": "Overpass API via overpass-rust v.0.3.6",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-21T11:30:13Z",
+      "timestamp_osm_base": "2026-12-23T11:07:53Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -2349,15 +2349,6 @@
           "opening_hours": "Mo 11:00-21:00; Tu-Sa 08:30-20:45; Su 09:00-13:30",
           "shop": "convenience",
           "wheelchair": "yes"
-        }
-      },
-      {
-        "type": "node",
-        "id": 6414117396,
-        "lat": 48.8517997,
-        "lon": 2.3181084,
-        "tags": {
-          "shop": "books"
         }
       },
       {
@@ -4565,6 +4556,7 @@
         },
         "tags": {
           "building": "yes",
+          "check_date": "2026-12-22",
           "name:signed": "no",
           "shop": "kiosk"
         }
@@ -4665,6 +4657,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-22T10:59:32.931Z",
+  "fetchedAt": "2026-12-23T11:09:56.212Z",
   "staleDataWarning": true
 }

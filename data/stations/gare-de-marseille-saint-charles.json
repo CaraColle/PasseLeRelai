@@ -237,9 +237,9 @@
   },
   "shops": {
     "version": 0.6,
-    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "generator": "Overpass API via overpass-rust v.0.3.6",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-21T11:35:21Z",
+      "timestamp_osm_base": "2026-12-23T11:07:53Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -683,8 +683,8 @@
         "tags": {
           "addr:housenumber": "75",
           "addr:street": "Boulevard Chave",
-          "name": "Tendance gourmande",
-          "opening_hours": "Mo,Tu,Th-Sa 06:30-19:00; Su 07:00-13:00",
+          "name": "Masa madre",
+          "opening_hours": "Mo-Sa 07:30-19:30",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIREN": "749854550",
           "ref:FR:SIRET": "74985455000011",
@@ -1231,8 +1231,8 @@
       {
         "type": "node",
         "id": 3129205202,
-        "lat": 43.2999642,
-        "lon": 5.3876771,
+        "lat": 43.3000265,
+        "lon": 5.3879329,
         "tags": {
           "email": "contact@transit-librairie.org",
           "name": "Librairie Transit",
@@ -3776,6 +3776,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-22T10:59:32.931Z",
+  "fetchedAt": "2026-12-23T11:09:56.212Z",
   "staleDataWarning": true
 }
