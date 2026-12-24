@@ -227,7 +227,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-21T11:51:51Z",
+      "timestamp_osm_base": "2026-12-24T11:22:51Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -405,10 +405,11 @@
         "lat": 45.1878869,
         "lon": 5.7193258,
         "tags": {
-          "check_date": "2026-04-21",
+          "check_date": "2026-12-23",
+          "check_date:opening_hours": "2026-12-23",
           "indoor_seating": "yes",
           "name": "Sésame",
-          "opening_hours": "Mo-Sa 06:00-02:00, Su 06:00-20:00",
+          "opening_hours": "Mo-Sa 07:00-19:00; Su 07:30-19:00",
           "outdoor_seating": "no",
           "pastry": "yes",
           "payment:credit_cards": "yes",
@@ -430,7 +431,7 @@
           "brand:wikidata": "Q3213589",
           "brand:wikipedia": "fr:La Vie Claire",
           "bulk_purchase": "yes",
-          "check_date": "2026-01-22",
+          "check_date": "2026-12-21",
           "contact:facebook": "https://www.facebook.com/Lavieclaire",
           "name": "La Vie Claire",
           "opening_hours": "Mo-Sa 09:00-19:30",
@@ -684,7 +685,7 @@
           "delivery": "yes",
           "elevator": "yes",
           "name": "Librairie Papeterie Arthaud",
-          "opening_hours": "Mo-Sa 10:00-19:00; 2026 Dec 20-21 10:00-07:00; 2026 Dec 21-23 09:45-19:30; 2026 Dec 24 09:45-18:00; 2026 Dec 25 off",
+          "opening_hours": "Mo-Sa 10:00-19:00; 2026 Dec 24 09:45-18:00; 2026 Dec 25 off",
           "payment:cash": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -1351,6 +1352,10 @@
         "lat": 45.1882522,
         "lon": 5.7252797,
         "tags": {
+          "addr:city": "Grenoble",
+          "addr:housenumber": "4",
+          "addr:postcode": "38000",
+          "addr:street": "Rue Paul Bert",
           "amenity": "cafe",
           "check_date": "2026-09-03",
           "check_date:opening_hours": "2026-09-03",
@@ -1372,6 +1377,8 @@
           "phone": "+33 4 76 26 74 83",
           "ref:FR:SIRET": "92781303000016",
           "shop": "books",
+          "toilets": "yes",
+          "toilets:wheelchair": "limited",
           "wheelchair": "limited"
         }
       },
@@ -2294,6 +2301,23 @@
       },
       {
         "type": "node",
+        "id": 7030942633,
+        "lat": 45.1774183,
+        "lon": 5.7274853,
+        "tags": {
+          "addr:floor": "0",
+          "addr:housenumber": "35",
+          "addr:street": "Rue des Déportés du 11 Novembre 1943",
+          "check_date": "2026-12-21",
+          "level": "0",
+          "name": "Supérette du Monde",
+          "opening_hours": "Mo-Sa 09:00-19:30; Su 10:30-18:30",
+          "shop": "convenience",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
         "id": 7363564586,
         "lat": 45.1879166,
         "lon": 5.7178119,
@@ -2703,7 +2727,7 @@
         "lat": 45.1880797,
         "lon": 5.7200186,
         "tags": {
-          "check_date": "2026-01-22",
+          "check_date": "2026-12-21",
           "check_date:opening_hours": "2025-12-06",
           "name": "Smart alimentation",
           "opening_hours": "Mo-Sa 10:00-12:00,12:00-23:00; Su 11:00-00:00",
@@ -2830,6 +2854,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-23T11:09:56.212Z",
+  "fetchedAt": "2026-12-24T11:10:12.167Z",
   "staleDataWarning": true
 }

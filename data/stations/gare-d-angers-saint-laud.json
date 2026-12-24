@@ -271,7 +271,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-21T11:52:51Z",
+      "timestamp_osm_base": "2026-12-24T11:24:57Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -289,6 +289,18 @@
           "name": "Chez Lux",
           "shop": "bakery",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1877846195,
+        "lat": 47.4746621,
+        "lon": -0.5608513,
+        "tags": {
+          "check_date": "2026-12-23",
+          "name": "Potager city",
+          "shop": "convenience",
+          "source": "INSEE - 2026-05"
         }
       },
       {
@@ -369,6 +381,7 @@
         "lat": 47.4745119,
         "lon": -0.560526,
         "tags": {
+          "check_date": "2026-12-23",
           "craft": "caterer",
           "name": "Le Phnom",
           "opening_hours": "Mo 11:00-14:00,17:00-20:00; Tu-Sa 10:00-14:00,15:30-20:30",
@@ -523,6 +536,7 @@
         "lat": 47.475926,
         "lon": -0.5506585,
         "tags": {
+          "check_date": "2026-12-21",
           "name": "Comptoir d'Asie",
           "ref:FR:SIRET": "52022269600020",
           "shop": "convenience"
@@ -916,6 +930,17 @@
           "ref:FR:SIRET": "51818133400039",
           "shop": "books",
           "source": "INSEE - 2026-05"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7414352847,
+        "lat": 47.4696818,
+        "lon": -0.5491021,
+        "tags": {
+          "check_date": "2026-12-21",
+          "name": "Maison Becam",
+          "shop": "bakery"
         }
       },
       {
@@ -1327,6 +1352,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-23T11:09:56.212Z",
+  "fetchedAt": "2026-12-24T11:10:12.167Z",
   "staleDataWarning": true
 }

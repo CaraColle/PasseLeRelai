@@ -231,7 +231,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-07-24T11:04:51Z",
+      "timestamp_osm_base": "2026-12-24T11:31:04Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -258,11 +258,21 @@
         "tags": {
           "addr:housenumber": "99",
           "addr:street": "Rue du Blamont",
-          "name": "La Gourmandise",
+          "name": "La Gourmandise du Blamont",
           "opening_hours": "Mo-Fr 07:00-13:30,15:30-19:00; Sa 07:00-12:30; Su off",
           "phone": "+33 3 22 91 42 31",
           "ref:FR:SIRET": "90868560500010",
           "shop": "bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1241643213,
+        "lat": 49.8892795,
+        "lon": 2.2953643,
+        "tags": {
+          "name": "Froc",
+          "shop": "kiosk"
         }
       },
       {
@@ -279,17 +289,29 @@
           "brand:website": "https://www.monoprix.fr/",
           "brand:wikidata": "Q89913683",
           "brand:wikipedia": "fr:Monoprix (France)",
-          "contact:city": "Amiens",
-          "contact:housenumber": "28",
-          "contact:postcode": "80000",
-          "contact:street": "Rue de Noyon",
+          "contact:facebook": "https://www.facebook.com/Monoprix",
+          "contact:instagram": "https://www.instagram.com/monoprix",
+          "contact:linkedin": "https://www.linkedin.com/company/monoprix/",
+          "contact:phone": "+33 3 22 92 81 92",
+          "contact:pinterest": "https://www.pinterest.fr/monoprix/",
+          "contact:tiktok": "https://www.tiktok.com/@monoprix",
+          "contact:twitter": "https://twitter.com/monoprix",
+          "contact:website": "https://www.monoprix.fr/1436.html",
+          "contact:youtube": "https://www.youtube.com/@monoprix",
+          "cuisine": "sandwich",
+          "delivery": "yes",
           "name": "Monop'",
           "opening_hours": "Mo-Sa 07:30-21:50; Su 08:00-19:50",
           "operator": "Noyondis",
-          "phone": "+33 3 22 92 81 92",
+          "payment:american_express": "yes",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "payment:mastercard": "yes",
+          "payment:visa": "yes",
           "ref:FR:SIRET": "44465668000899",
           "shop": "convenience",
-          "website": "https://www.monoprix.fr/",
+          "website:orders": "https://courses.monoprix.fr/content/campagne-acq?esl-k=sem-google%7Cnx%7Cc%7Cm%7Ck%7Cp%7Ct%7Cdc%7Ca20492255477%7Cg20492255477&gclsrc=aw.ds",
           "wheelchair": "yes"
         }
       },
@@ -326,27 +348,35 @@
         "lon": 2.2977811,
         "tags": {
           "contact:city": "Amiens",
+          "contact:email": "bulleenstock80@gmail.com",
+          "contact:facebook": "https://www.facebook.com/Bulleenstock",
           "contact:housenumber": "4",
+          "contact:instagram": "https://www.instagram.com/bulleenstock/",
+          "contact:phone": "+33 3 22 91 50 10",
           "contact:postcode": "80000",
           "contact:street": "Rue du Marché Lanselles",
+          "contact:twitter": "https://twitter.com/@BulleEnStock",
+          "contact:website": "https://www.bulleenstock.com/",
+          "contact:youtube": "https://www.youtube.com/@bullestock9463",
           "delivery": "yes",
           "name": "Bulle en Stock Neuf Et Occasion",
-          "opening_hours": "Mo-Sa 10:00-19:30; Su 10:00-18:30",
+          "opening_hours": "Mo-Sa 10:00-19:30",
           "payment:american_express": "yes",
           "payment:cheque": "yes",
           "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
           "payment:diners_club": "yes",
+          "payment:discover": "yes",
           "payment:discover_card": "yes",
           "payment:jcb": "yes",
           "payment:mastercard": "yes",
           "payment:unionpay": "yes",
           "payment:visa": "yes",
-          "phone": "+33 3 22 91 50 10",
           "ref:FR:SIRET": "43258329200011",
           "shop": "books",
           "source": "Bing;DGFiP - Cadastre 2014",
-          "website": "https://www.bulleenstock.com/"
+          "website:orders": "https://www.bulleenstock.com/"
         }
       },
       {
@@ -360,11 +390,11 @@
           "brand": "Spar",
           "brand:wikidata": "Q610492",
           "name": "Spar",
-          "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-20:00",
+          "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-21:00",
           "phone": "+33 3 22 43 19 85",
           "ref:FR:SIRET": "89890750600015",
           "shop": "convenience",
-          "website": "https://magasins.spar.fr/fr/s/spar-amiens-beauville"
+          "website": "https://spar.casino.fr/stores/tt829/amiens-287-boulevard-beauville"
         }
       },
       {
@@ -387,16 +417,28 @@
         "lon": 2.2972459,
         "tags": {
           "contact:city": "Amiens",
+          "contact:email": "serviceclients@librairiemartelle.com",
+          "contact:facebook": "https://www.facebook.com/libmartelle/",
           "contact:housenumber": "3",
+          "contact:instagram": "https://www.instagram.com/librairiemartelle/",
+          "contact:linkedin": "https://fr.linkedin.com/company/librairie-martelle",
           "contact:phone": "+33 3 22 71 54 54",
           "contact:postcode": "80000",
           "contact:street": "Rue des Vergeaux",
-          "contact:website": "http://www.librairiemartelle.com/",
+          "contact:tiktok": "https://www.tiktok.com/@librairiemartelle",
+          "contact:twitter": "https://twitter.com/libmartelle",
+          "contact:website": "https://www.librairiemartelle.com/",
+          "contact:youtube": "https://www.youtube.com/@librairiemartelle4303",
+          "delivery": "yes",
           "name": "Librairie Martelle",
-          "opening_hours": "Mo-Sa 10:00-19:00",
+          "opening_hours": "Mo 10:00-19:00; Tu-We 10:00-19:30; Th 10:00-18:00; Fr-Sa 10:00-19:00; 2026 Dec 25 off; 2027 Jan 01 off",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:SIRET": "30107378900010",
           "shop": "books",
-          "survey:date": "2025-12-19"
+          "survey:date": "2025-12-19",
+          "wheelchair": "yes"
         }
       },
       {
@@ -424,21 +466,6 @@
           "name": "Table et Saveurs",
           "opening_hours": "Mo 14:00-19:15; Tu-Sa 09:30-19:15; Su 09:30-12:30",
           "shop": "convenience"
-        }
-      },
-      {
-        "type": "node",
-        "id": 3103831019,
-        "lat": 49.8923002,
-        "lon": 2.2976932,
-        "tags": {
-          "addr:housenumber": "8",
-          "addr:street": "Rue des Jacobins",
-          "name": "Tarterie des Jacobins",
-          "opening_hours": "Mo-Sa 07:00-19:00; Su off",
-          "phone": "+33 3 22 91 23 23",
-          "ref:FR:SIRET": "88328669200016",
-          "shop": "bakery"
         }
       },
       {
@@ -578,7 +605,7 @@
         "tags": {
           "addr:housenumber": "102",
           "addr:street": "Rue Jules Barni",
-          "check_date": "2024-09-06",
+          "check_date": "2026-11-28",
           "internet_access": "no",
           "name": "La Pétrie / Barni",
           "opening_hours": "Mo-Sa 07:00-19:30; Su off",
@@ -600,15 +627,15 @@
           "brand": "Spar",
           "brand:wikidata": "Q610492",
           "brand:wikipedia": "en:SPAR (retailer)",
-          "check_date": "2024-09-06",
+          "check_date": "2026-11-28",
           "internet_access": "no",
           "name": "Spar",
-          "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-13:00",
+          "opening_hours": "Mo-Th 08:00-24:00; Fr-Sa 00:00-01:00,08:00-24:00; Su 08:00-24:00",
           "payment:visa": "yes",
           "phone": "+33 962 573 676",
           "ref:FR:SIRET": "93168597800013",
           "shop": "convenience",
-          "website": "https://magasins.spar.fr/fr/s/spar-supermarche-amiens-jules-barni"
+          "website": "https://spar.casino.fr/stores/tl713/amiens-106-rue-jules-barni"
         }
       },
       {
@@ -720,37 +747,24 @@
       },
       {
         "type": "node",
-        "id": 3901285778,
-        "lat": 49.8946121,
-        "lon": 2.2977813,
-        "tags": {
-          "contact:city": "Amiens",
-          "contact:housenumber": "11",
-          "contact:phone": "+33 3 60 24 37 86",
-          "contact:postcode": "80000",
-          "contact:street": "Rue des Lombards",
-          "contact:website": "https://www.facebook.com/Chapeau-melon-et-piles-de-livres-179874868773902/",
-          "name": "Chapeau Melon et Piles de Livres",
-          "ref:FR:SIRET": "53489484500013",
-          "shop": "books",
-          "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2015"
-        }
-      },
-      {
-        "type": "node",
         "id": 3902534855,
         "lat": 49.8956209,
         "lon": 2.3027049,
         "tags": {
-          "check_date": "2025-06-28",
+          "addr:city": "Amiens",
+          "addr:housenumber": "37",
+          "addr:postcode": "80000",
+          "addr:street": "Rue du Hocquet",
+          "check_date": "2026-09-15",
           "contact:city": "Amiens",
           "contact:housenumber": "37",
-          "contact:phone": "+33 3 22 92 23 52",
+          "contact:phone": "+33 9 50 06 23 52",
           "contact:postcode": "80000",
           "contact:street": "Rue du Hocquet",
           "contact:website": "http://librairiedulabyrinthe.fr/",
+          "email": "contact@librairiedulabyrinthe.fr",
           "name": "Librairie du Labyrinthe",
-          "opening_hours": "Tu-Fr,Su 11:00-12:30, Sa 10:00-12:30, Tu-Su 15:00-19:00",
+          "opening_hours": "Tu-Fr 11:00-12:30,14:00-19:00; Sa 10:00-13:00,14:00-19:00; Su 11:00-12:30,15:00-19:00",
           "ref:FR:SIRET": "34446512500039",
           "shop": "books",
           "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2015"
@@ -991,6 +1005,7 @@
           "addr:housenumber": "12",
           "addr:street": "Place de l'Hôtel de Ville",
           "bulk_purchase": "only",
+          "check_date:opening_hours": "2026-12-01",
           "contact:city": "Amiens",
           "contact:facebook": "https://www.facebook.com/laboiteabio/",
           "contact:housenumber": "12",
@@ -1122,7 +1137,7 @@
           "addr:street": "Rue du Hocquet",
           "check_date": "2025-08-28",
           "name": "Canal Pain",
-          "opening_hours": "Tu,Fr 12:00-19:00; Sa 09:00-12:00",
+          "opening_hours": "Tu 12:00-18:00; We,Fr 12:00-19:00; Th 08:00-17:00; Sa 09:00-12:00",
           "operator": "Association Coopérative Amiénoise Boulangère",
           "payment:cash": "yes",
           "payment:coins": "yes",
@@ -1141,6 +1156,59 @@
           "ref:FR:SIRET": "92540867600011",
           "shop": "convenience",
           "survey:date": "2025-07-07"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14104286701,
+        "lat": 49.8975564,
+        "lon": 2.296172,
+        "tags": {
+          "name": "Jasmi Supermarché",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14134769001,
+        "lat": 49.895239,
+        "lon": 2.3062534,
+        "tags": {
+          "addr:housenumber": "36",
+          "addr:postcode": "80000",
+          "addr:street": "Rue des Augustins",
+          "check_date": "2026-08-30",
+          "check_date:opening_hours": "2026-08-30",
+          "level": "0",
+          "name": "Superette",
+          "note": "La devanture du magasin est toujours la devanture du magasin qui occupait ce bâtiment avant cette supérette (Stick-It Communication).",
+          "opening_hours": "Mo-Su 11:00-04:30",
+          "phone": "+33 6 51 93 35 89",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "way",
+        "id": 139395627,
+        "center": {
+          "lat": 49.8956678,
+          "lon": 2.3027357
+        },
+        "tags": {
+          "addr:city": "Amiens",
+          "addr:housenumber": "37",
+          "addr:postcode": "80000",
+          "addr:street": "Rue du Hocquet",
+          "building": "yes",
+          "check_date": "2026-09-15",
+          "email": "contact@librairiedulabyrinthe.fr",
+          "name": "Librairie du Labyrinthe",
+          "opening_hours": "Tu-Fr 11:00-12:30,14:00-19:00; Sa 10:00-13:00,14:00-19:00; Su 11:00-12:30,15:00-19:00",
+          "phone": "+33 9 50 06 23 52",
+          "ref:FR:SIRET": "34446512500039",
+          "shop": "books",
+          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011",
+          "website": "https://www.librairiedulabyrinthe.fr/"
         }
       },
       {
@@ -1189,6 +1257,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-23T11:09:56.212Z",
+  "fetchedAt": "2026-12-24T11:10:12.167Z",
   "staleDataWarning": true
 }

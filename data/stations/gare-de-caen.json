@@ -307,7 +307,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-20T10:21:36Z",
+      "timestamp_osm_base": "2026-12-24T11:39:19Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -781,26 +781,6 @@
           "ref:FR:SIRET": "97819503000017",
           "shop": "convenience",
           "start_date": "2024-04-08"
-        }
-      },
-      {
-        "type": "node",
-        "id": 4142975598,
-        "lat": 49.1803134,
-        "lon": -0.356082,
-        "tags": {
-          "contact:facebook": "https://www.facebook.com/Librairieleauvivecaen/",
-          "contact:housenumber": "6",
-          "contact:instagram": "librairieleauvivecaen",
-          "contact:street": "Place de la Résistance",
-          "name": "L'Eau Vive",
-          "note": "Fermeture le 24/12/2026 : https://www.ouest-france.fr/normandie/caen-14000/commerces-a-caen-la-librairie-leau-vive-ferme-definitivement-apres-40-ans-dactivite-0860ea8e-ed6f-11f1-a537-0ce2713191ee",
-          "opening_hours": "Tu 10:00-13:00,14:00-18:00; We 10:00-13:00,14:00-19:00; Th 10:00-13:00,14:00-18:00; Fr-Sa 10:00-13:00,14:00-19:00",
-          "opening_hours:url": "https://www.librairieleauvive.com/",
-          "ref:FR:SIRET": "80446964100018",
-          "shop": "books",
-          "start_date": "1986",
-          "website": "https://www.librairieleauvive.com/"
         }
       },
       {
@@ -1483,11 +1463,9 @@
           "lon": -0.3324912
         },
         "tags": {
-          "addr:city": "Hérouville-Saint-Clair",
-          "addr:housenumber": "11",
-          "addr:postcode": "14200",
-          "addr:street": "Rue des Siettes",
           "building": "yes",
+          "contact:housenumber": "11",
+          "contact:street": "Rue des Siettes",
           "name": "Boutique AWS",
           "opening_hours": "Mo-Sa 09:30-12:30,14:00-18:00",
           "phone": "+33 9 52 58 65 82",
@@ -1496,6 +1474,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-23T11:09:56.212Z",
+  "fetchedAt": "2026-12-24T11:10:12.167Z",
   "staleDataWarning": true
 }

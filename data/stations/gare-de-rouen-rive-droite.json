@@ -267,10 +267,37 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-05-31T22:37:44Z",
+      "timestamp_osm_base": "2026-12-24T11:38:12Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
+      {
+        "type": "node",
+        "id": 355921934,
+        "lat": 49.4436576,
+        "lon": 1.087827,
+        "tags": {
+          "brand": "U Express",
+          "brand:wikidata": "Q2529029",
+          "brand:wikipedia": "en:Système U",
+          "check_date:opening_hours": "2026-09-02",
+          "contact:housenumber": "1",
+          "diet:halal": "only",
+          "diet:kosher": "only",
+          "loc_name": "U Express Rouen Cauchoise",
+          "name": "U Express",
+          "opening_hours": "Mo-Sa 08:00-21:00; Su 08:30-13:00",
+          "operator": "Rouendis",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "phone": "+33 2 35 71 83 04",
+          "ref:FR:SIRET": "69050160600014",
+          "shop": "convenience",
+          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre;mise à jour : 2009",
+          "website": "https://www.magasins-u.com/magasin/uexpress-rouenvieuxmarche",
+          "wheelchair": "yes"
+        }
+      },
       {
         "type": "node",
         "id": 471537615,
@@ -401,13 +428,19 @@
         "lat": 49.4498543,
         "lon": 1.1036206,
         "tags": {
-          "addr:housenumber": "51",
           "brand": "CocciMarket",
           "brand:wikidata": "Q90020480",
+          "contact:city": "Rouen",
+          "contact:housenumber": "51",
+          "contact:postcode": "76000",
+          "contact:street": "Rue de Bihorel",
           "name": "CocciMarket",
+          "opening_hours": "Mo-Su 09:00-21:00",
           "operator": "Cocci Market",
-          "ref:FR:SIRET": "52487355100039",
-          "shop": "convenience"
+          "phone": "+33 2 35 89 66 18",
+          "ref:FR:SIRET": "94262491700020",
+          "shop": "convenience",
+          "website": "https://www.coccinelle.fr/magasin/rouen-0"
         }
       },
       {
@@ -489,11 +522,18 @@
           "addr:city": "Bihorel",
           "addr:housenumber": "180",
           "addr:postcode": "76420",
-          "addr:street": "Route de neufchâtel",
+          "addr:street": "Route de Neufchâtel",
+          "indoor_seating": "no",
           "name": "Pétrin de Rouen",
+          "organic": "yes",
+          "outdoor_seating": "no",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:SIRET": "42050271800018",
           "shop": "bakery",
-          "source": "Local knowledge"
+          "source": "Local knowledge",
+          "takeaway": "only",
+          "wheelchair": "yes"
         }
       },
       {
@@ -532,9 +572,10 @@
           "name": "Coccinelle Express",
           "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-22:00",
           "panoramax": "1626fb6a-2b4d-4330-92a7-610cf5d33356",
+          "phone": "+33 2 35 70 54 74",
           "ref:FR:SIRET": "81213359300010",
           "shop": "convenience",
-          "website": "https://www.coccinelle.fr/Trouver_Un_Magasin/Details/coccinelle-express/rouen/9-rue-st-gervais"
+          "website": "https://www.coccinelle.fr/magasin/rouen"
         }
       },
       {
@@ -543,19 +584,16 @@
         "lat": 49.44497,
         "lon": 1.0921392,
         "tags": {
-          "addr:city": "Rouen",
           "addr:housenumber": "67",
-          "addr:postcode": "76000",
-          "addr:street": "Rue Jeanne d'Arc",
           "brand": "Le Comptoir Irlandais",
-          "check_date:opening_hours": "2023-08-25",
+          "check_date:opening_hours": "2026-12-13",
           "name": "Le Comptoir Irlandais",
-          "opening_hours": "Mo 14:00-19:00; Tu,We 10:00-13:00,14:00-19:00; Th-Sa 10:00-19:00",
+          "opening_hours": "Mo-Sa 10:00-19:00",
           "payment:cash": "yes",
           "phone": "+33 2 35 07 11 00",
           "ref:FR:SIRET": "38524664000127",
           "shop": "convenience",
-          "website": "https://www.comptoir-irlandais.com/",
+          "website": "https://www.comptoir-irlandais.com/fr/magasin/41-store-41-le-comptoir-irlandais-de-rouen",
           "wheelchair": "no"
         }
       },
@@ -740,9 +778,7 @@
         "lat": 49.4437639,
         "lon": 1.0881005,
         "tags": {
-          "contact:city": "Rouen",
           "contact:housenumber": "2",
-          "contact:postcode": "76000",
           "contact:street": "Rue Cauchoise",
           "indoor_seating": "no",
           "instagram": "https://www.instagram.com/valentinforlife/",
@@ -761,6 +797,34 @@
       },
       {
         "type": "node",
+        "id": 4597083379,
+        "lat": 49.4424237,
+        "lon": 1.0980846,
+        "tags": {
+          "addr:housenumber": "11",
+          "brand": "U Express",
+          "brand:wikidata": "Q2529029",
+          "brand:wikipedia": "en:Système U",
+          "check_date": "2026-09-04",
+          "contact:website": "https://www.magasins-u.com/magasin/uexpress-rouenmairie",
+          "currency:EUR": "yes",
+          "delivery": "no",
+          "drive_through": "no",
+          "name": "U Express",
+          "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-13:00",
+          "operator": "SCDB",
+          "organic": "yes",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "phone": "+33 2 32 76 11 50",
+          "ref:FR:SIRET": "43013003900018",
+          "shop": "convenience",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
         "id": 4597195807,
         "lat": 49.4415029,
         "lon": 1.0983595,
@@ -769,6 +833,7 @@
           "addr:housenumber": "70",
           "addr:postcode": "76000",
           "addr:street": "Rue d'Amiens",
+          "check_date": "2026-09-26",
           "name": "Dolce Vita",
           "opening_hours": "Tu,We,Fr,Sa 11:30-18:30; Th 11:30-18:00",
           "payment:cash": "yes",
@@ -777,37 +842,6 @@
           "ref:FR:SIRET": "79297853800025",
           "shop": "books",
           "wheelchair": "no"
-        }
-      },
-      {
-        "type": "node",
-        "id": 4597409125,
-        "lat": 49.4425519,
-        "lon": 1.0930924,
-        "tags": {
-          "addr:housenumber": "29",
-          "brand": "Utile",
-          "brand:wikidata": "Q2529029",
-          "brand:wikipedia": "en:Système U",
-          "contact:facebook": "https://www.facebook.com/Utile.EspaceDuPalais",
-          "currency:EUR": "yes",
-          "delivery": "yes",
-          "drive_through": "yes",
-          "internet_access": "wlan",
-          "internet_access:fee": "no",
-          "level": "0",
-          "name": "Utile",
-          "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-13:00",
-          "operator": "Distri Rouen Palais",
-          "organic": "yes",
-          "payment:cash": "yes",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "phone": "+33 2 35 36 42 41",
-          "second_hand": "no",
-          "shop": "convenience",
-          "website": "https://www.magasins-u.com/",
-          "wheelchair": "yes"
         }
       },
       {
@@ -844,7 +878,7 @@
           "phone": "+33 2 35 88 94 83",
           "ref:FR:SIRET": "40255275600015",
           "shop": "convenience",
-          "website": "http://coccimarket.fr",
+          "website": "https://www.coccinelle.fr/magasin/rouen-3",
           "wheelchair": "yes"
         }
       },
@@ -854,8 +888,9 @@
         "lat": 49.4389205,
         "lon": 1.0971321,
         "tags": {
-          "addr:housenumber": "38",
           "check_date": "2026-01-10",
+          "contact:housenumber": "38",
+          "contact:street": "Rue de la République",
           "currency:EUR": "yes",
           "delivery": "yes",
           "drive_through": "no",
@@ -943,6 +978,7 @@
         "tags": {
           "addr:housenumber": "12",
           "name": "Comme à la maison II",
+          "opening_hours": "Mo-Su 11:00-14:30,18:30-02:00",
           "second_day": "no",
           "shop": "bakery"
         }
@@ -985,7 +1021,7 @@
           "phone": "+33 2 35 73 15 71",
           "ref:FR:SIRET": "84898213800010",
           "shop": "convenience",
-          "website": "https://www.coccinelle.fr/",
+          "website": "https://www.coccinelle.fr/magasin/rouen-1",
           "wheelchair": "no"
         }
       },
@@ -1008,7 +1044,7 @@
           "phone": "+33 2 35 71 46 23",
           "ref:FR:SIRET": "90799962700017",
           "shop": "convenience",
-          "website": "https://www.spar.fr/"
+          "website": "https://petitcasino.casino.fr/stores/tz202/rouen-42-avenue-jacques-chastellain"
         }
       },
       {
@@ -1044,6 +1080,7 @@
           "addr:housenumber": "54",
           "addr:postcode": "76000",
           "addr:street": "Rue de la Vicomte",
+          "check_date": "2026-09-14",
           "name": "Le Fournil Jeanne d'Arc",
           "opening_hours": "Mo-Fr 07:00-20:00; Sa 07:30-20:00",
           "operator": "Patrick Judas",
@@ -1119,14 +1156,13 @@
         "lat": 49.4414322,
         "lon": 1.0993796,
         "tags": {
-          "addr:city": "Rouen",
-          "addr:housenumber": "247",
-          "addr:postcode": "76000",
-          "addr:street": "Rue Eau de Robec",
+          "contact:housenumber": "247",
+          "contact:street": "Rue Eau de Robec",
           "currency:EUR": "yes",
           "delivery": "yes",
           "drive_through": "no",
           "email": "contact@lemarchedurobec.com",
+          "facebook": "https://www.facebook.com/lemarchedurobec/",
           "name": "Le Marché du Robec",
           "opening_hours": "Mo 15:00-19:30; Tu-We 10:00-19:30; Th 14:00-19:30; Fr-Sa 10:00-19:30",
           "organic": "yes",
@@ -1148,7 +1184,8 @@
           "contact:street": "Rue de la République",
           "name": "GAM",
           "payment:cash": "yes",
-          "shop": "convenience"
+          "shop": "convenience",
+          "wheelchair": "no"
         }
       },
       {
@@ -1171,25 +1208,11 @@
         "lat": 49.4391046,
         "lon": 1.0966096,
         "tags": {
-          "contact:facebook": "https://www.facebook.com/Boulangerie-Robergeot-106614147650468/",
-          "contact:housenumber": "3",
-          "contact:street": "Rue du Général Leclerc",
-          "currency:EUR": "yes",
-          "delivery": "no",
-          "drive_through": "no",
-          "email": "marc.robergeot@orange.fr",
           "indoor_seating": "no",
-          "name": "M et Mme Robergeot",
-          "opening_hours": "Mo-Fr 06:15-19:00",
-          "organic": "no",
-          "outdoor_seating": "no",
-          "payment:cash": "yes",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "phone": "+33 2 35 70 00 87",
+          "name": "Maison Brière",
+          "outdoor_seating": "sidewalk",
           "ref:FR:SIRET": "97957351600015",
           "shop": "bakery",
-          "takeaway": "only",
           "wheelchair": "yes"
         }
       },
@@ -1239,10 +1262,16 @@
         "lat": 49.4403689,
         "lon": 1.1017937,
         "tags": {
-          "addr:housenumber": "47",
+          "contact:housenumber": "49",
+          "contact:street": "Rue d'Amiens",
+          "email": "contact@librairielelotus.com",
           "name": "Le Lotus",
+          "opening_hours": "Tu 11:00-13:00,16:00-19:00; We-Fr 11:00-13:00,14:00-19:00; Sa 11:00-19:00",
+          "phone": "+33 2 35 07 46 34",
           "ref:FR:SIRET": "32788080300025",
-          "shop": "books"
+          "ref:vatin": "FR50327880803",
+          "shop": "books",
+          "website": "https://www.librairielelotus.com/"
         }
       },
       {
@@ -1326,28 +1355,6 @@
       },
       {
         "type": "node",
-        "id": 7371301988,
-        "lat": 49.444719,
-        "lon": 1.096993,
-        "tags": {
-          "addr:housenumber": "72",
-          "currency:EUR": "yes",
-          "delivery": "no",
-          "drive_through": "no",
-          "name": "Librairie Théo-Phil",
-          "opening_hours": "Mo-Sa 11:00-13:00,14:00-19:00",
-          "panoramax": "fdd281a6-6de5-4392-947e-026893f14a0f",
-          "payment:cash": "yes",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "phone": "+33 6 37 01 64 04",
-          "shop": "books",
-          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2020",
-          "website": "https://www.theo-phil.fr/"
-        }
-      },
-      {
-        "type": "node",
         "id": 7371431942,
         "lat": 49.4388622,
         "lon": 1.0988275,
@@ -1357,11 +1364,15 @@
           "contact:housenumber": "14",
           "contact:postcode": "76000",
           "contact:street": "Rue Alsace Lorraine",
+          "indoor_seating": "no",
           "name": "Bastien",
+          "outdoor_seating": "no",
           "ref:FR:SIRET": "84843659800041",
           "shop": "bakery",
           "survey:date": "2025-12-05",
-          "was:shop": "bakery"
+          "takeaway": "only",
+          "was:shop": "bakery",
+          "wheelchair": "no"
         }
       },
       {
@@ -1441,9 +1452,12 @@
           "description": "Librairie fantastique et salon de thé",
           "name": "Les Grimoires de Morgane",
           "opening_hours": "Mo 14:00-19:00; Tu-Sa 10:00-19:00",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:SIRET": "90113211800018",
           "shop": "books",
-          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2020"
+          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2020",
+          "wheelchair": "yes"
         }
       },
       {
@@ -1453,9 +1467,8 @@
         "lon": 1.0943451,
         "tags": {
           "addr:housenumber": "124",
-          "addr:street": "Rue Jeanne d'Arc",
           "brand": "GAM",
-          "check_date": "2025-01-22",
+          "check_date": "2026-09-20",
           "check_date:opening_hours": "2024-05-24",
           "contact:housenumber": "124",
           "contact:street": "Rue Jeanne d'Arc",
@@ -1496,6 +1509,7 @@
           "shop": "books",
           "takeaway": "yes",
           "website": "https://www.armitiere.com/",
+          "wheelchair": "yes",
           "wikidata": "Q22247970",
           "wikipedia": "fr:L'Armitière"
         }
@@ -1507,7 +1521,6 @@
         "lon": 1.0938799,
         "tags": {
           "addr:housenumber": "119",
-          "addr:street": "Rue Jeanne d'Arc",
           "brand": "Yvonne",
           "indoor_seating": "yes",
           "internet_access": "wlan",
@@ -1532,21 +1545,27 @@
         "lon": 1.0915223,
         "tags": {
           "contact:city": "Rouen",
+          "contact:email": "contact@librairie-funambules.com",
+          "contact:facebook": "https://www.facebook.com/Funambules-358205947579674/",
           "contact:housenumber": "55",
+          "contact:instagram": "https://www.instagram.com/funambuleslib/",
+          "contact:phone": "+33 2 32 12 61 72",
           "contact:postcode": "76000",
           "contact:street": "Rue Jeanne d'Arc",
+          "contact:twitter": "https://twitter.com/bdfunambules",
+          "contact:website": "https://www.canalbd.net/funambules",
           "delivery": "no",
-          "email": "funambuleslib@canalbd.net",
-          "name": "Librairie Funambules",
-          "opening_hours": "Tu-Sa 10:00-13:00, 14:00-19:00",
+          "name": "Funambules",
+          "opening_hours": "Mo 14:00-19:00; Tu-We 10:00-13:00,14:00-19:00; Th 10:00-16:00; Sa 11:00-13:00,14:00-19:00; 2026 Dec 24,2026 Dec 31 10:00-17:00; 2026 Dec 25 off; 2027 Jan 01 off",
           "payment:cheque": "yes",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
           "payment:mastercard": "yes",
           "payment:visa": "yes",
-          "phone": "+33 2 32 12 61 72",
           "ref:FR:SIRET": "75066111800018",
           "shop": "books",
-          "website": "https://www.canalbd.net/funambules"
+          "wheelchair": "yes"
         }
       },
       {
@@ -1568,26 +1587,46 @@
       },
       {
         "type": "node",
+        "id": 8069459905,
+        "lat": 49.4411094,
+        "lon": 1.0878385,
+        "tags": {
+          "contact:housenumber": "64",
+          "contact:street": "Rue du Général Giraud",
+          "instagram": "cest_la_r_barber",
+          "name": "C'est la R Market",
+          "ref:FR:SIRET": "98139830800016",
+          "shop": "convenience",
+          "source": "INSEE - 06/2019",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
         "id": 8870190160,
         "lat": 49.4399332,
         "lon": 1.0906936,
         "tags": {
           "books": "comic",
           "check_date": "2026-02-28",
-          "contact:housenumber": "102",
+          "contact:city": "Rouen",
+          "contact:email": "augrandnullepart@orange.fr",
+          "contact:facebook": "https://www.facebook.com/AuGrandNullePart/",
+          "contact:housenumber": "66",
+          "contact:instagram": "https://www.instagram.com/augrandnullepart/",
+          "contact:phone": "+33 2 35 98 01 84",
           "contact:postcode": "76000",
-          "contact:street": "Rue du Général Leclerc",
-          "delivery": "no",
-          "email": "augrandnullepart@orange.fr",
-          "facebook": "https://www.facebook.com/AuGrandNullePart",
-          "instagram": "https://www.instagram.com/augrandnullepart",
+          "contact:street": "Rue Jeanne d'Arc",
+          "contact:website": "https://www.facebook.com/AuGrandNullePart",
           "name": "Librairie Au Grand Nulle Part",
-          "opening_hours": "Mo-Sa 10:30-19:00; Su 11:00-18:00",
-          "phone": "+33 2 35 98 01 84",
+          "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-19:30",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "payment:mastercard": "yes",
           "ref:FR:SIRET": "44316455300010",
           "shop": "books",
-          "website": "https://www.librairie-augrandnullepart.fr/",
-          "wheelchair": "limited",
+          "wheelchair": "yes",
           "wheelchair:description:en": "Door at street level, 40% of the store is accessible (at street-level), the remaining require 2 steps.",
           "wheelchair:description:fr": "Porte accessible au niveau de la rue, 40% du magasin est au niveau de la rue, l'espace restant demandant de gravir 2 marches."
         }
@@ -1613,15 +1652,14 @@
         "lat": 49.442719,
         "lon": 1.0908029,
         "tags": {
-          "addr:city": "Rouen",
           "addr:housenumber": "37 bis",
-          "addr:postcode": "76000",
-          "addr:street": "Rue Jeanne d'Arc",
-          "check_date": "2026-01-30",
+          "check_date": "2026-06-15",
+          "check_date:opening_hours": "2026-06-15",
           "indoor_seating": "yes",
           "name": "Luval",
           "old_name": "Luval",
-          "outdoor_seating": "yes",
+          "opening_hours": "Mo-Sa 07:00-19:30; Su 07:00-19:00",
+          "outdoor_seating": "sidewalk",
           "payment:cash": "yes",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
@@ -1830,12 +1868,13 @@
           "contact:instagram": "https://www.instagram.com/lebibliovorerouen/",
           "contact:phone": "+33652882126",
           "contact:website": "https://www.lebibliovore.fr/les-librairies/rouen/",
-          "name": "Le Bibbliovore",
+          "name": "Le Bibliovore",
           "opening_hours": "Tu 14:30-19:00; We 10:00-13:00,14:30-19:00; Th 14:30-19:00; Fr-Sa 10:00-13:00,14:30-19:00",
           "ref:FR:SIRET": "98781308600012",
           "second_hand": "only",
           "shop": "books",
-          "start_date": "2024-04-19"
+          "start_date": "2024-04-19",
+          "wheelchair": "no"
         }
       },
       {
@@ -1844,8 +1883,10 @@
         "lat": 49.4428974,
         "lon": 1.090791,
         "tags": {
-          "check_date": "2026-01-30",
+          "check_date": "2026-06-15",
+          "check_date:opening_hours": "2026-06-15",
           "name": "9 Provinces",
+          "opening_hours": "Mo 10:20-19:00; Tu-Sa 10:30-19:00",
           "ref:FR:SIRET": "51995285700018",
           "shop": "convenience"
         }
@@ -1905,11 +1946,19 @@
           "addr:housenumber": "22",
           "addr:postcode": "76000",
           "addr:street": "Rue Mollien",
-          "name": "Kissikol, Devenir Consom'Acteur",
+          "alt_name": "Kissikol, Devenir Consom'Acteur",
+          "contact:email": "contact@kissikol.org",
+          "contact:facebook": "Kissikol",
+          "contact:website": "https://kissikol.org/",
+          "description": "Création d'une coopérative de consommateurs pour reprendre la main sur notre alimentation. Une épicerie et bientôt un supermarché coopératif et participatif à Rouen",
+          "name": "Kissikol",
           "opening_hours": "We, Fr 14:00-19:00; Sa 10:00-17:00",
           "operator": "Association Kissikol, Devenir Consom'Acteur",
+          "operator:type": "association",
+          "organic": "yes",
           "payment:cash": "yes",
           "payment:cheque": "yes",
+          "ref:FR:SIRET": "89746901100034",
           "shop": "convenience"
         }
       },
@@ -1933,6 +1982,27 @@
         }
       },
       {
+        "type": "node",
+        "id": 14072728077,
+        "lat": 49.4344799,
+        "lon": 1.0856307,
+        "tags": {
+          "name": "Que la night",
+          "shop": "convenience",
+          "survey:date": "2026-08-04"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14518099697,
+        "lat": 49.4417995,
+        "lon": 1.1015745,
+        "tags": {
+          "name": "Carmen's",
+          "shop": "convenience"
+        }
+      },
+      {
         "type": "way",
         "id": 64750278,
         "center": {
@@ -1941,9 +2011,15 @@
         },
         "tags": {
           "addr:housenumber": "184",
-          "building": "commercial",
+          "brand": "Bonjour",
+          "brand:wikidata": "Q110278299",
+          "building": "retail",
+          "description": "Boutique et caisse de paiement de la station-service",
+          "name": "Bonjour",
           "opening_hours": "Mo-Fr 06:00-20:30; Sa,Su 07:30-20:30",
-          "operator": "Total",
+          "payment:cards": "yes",
+          "payment:cash": "yes",
+          "payment:contactless": "yes",
           "shop": "convenience",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
         }
@@ -1971,8 +2047,10 @@
         },
         "tags": {
           "access": "private",
+          "air_conditioning": "no",
           "brand": "Mozza & Co.",
           "indoor": "room",
+          "internet_access": "no",
           "level": "0",
           "name": "Mozza & Co.",
           "shop": "bakery"
@@ -2016,9 +2094,63 @@
           "website": "https://www.groupe-blachere.com/",
           "wheelchair": "yes"
         }
+      },
+      {
+        "type": "way",
+        "id": 1556444871,
+        "center": {
+          "lat": 49.4425725,
+          "lon": 1.093036
+        },
+        "tags": {
+          "brand": "Utile",
+          "brand:wikidata": "Q2529029",
+          "brand:wikipedia": "en:Système U",
+          "contact:facebook": "https://www.facebook.com/Utile.EspaceDuPalais",
+          "currency:EUR": "yes",
+          "delivery": "yes",
+          "drive_through": "yes",
+          "indoor": "room",
+          "internet_access": "wlan",
+          "internet_access:fee": "no",
+          "level": "0",
+          "name": "Utile",
+          "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-13:00",
+          "operator": "Distri Rouen Palais",
+          "organic": "yes",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "phone": "+33 2 35 36 42 41",
+          "ref:FR:SIRET": "93465332000010",
+          "second_hand": "no",
+          "shop": "convenience",
+          "website": "https://www.magasins-u.com/",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1568013415,
+        "center": {
+          "lat": 49.463014,
+          "lon": 1.0806792
+        },
+        "tags": {
+          "check_date": "2026-10-14",
+          "indoor": "room",
+          "indoor_seating": "no",
+          "level": "1",
+          "name": "Ô Délices des Coquets",
+          "opening_hours": "Tu-Sa 08:00-19:00",
+          "outdoor_seating": "no",
+          "shop": "bakery",
+          "takeaway": "only",
+          "wheelchair": "yes"
+        }
       }
     ]
   },
-  "fetchedAt": "2026-12-23T11:09:56.212Z",
+  "fetchedAt": "2026-12-24T11:10:12.167Z",
   "staleDataWarning": true
 }
