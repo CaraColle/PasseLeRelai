@@ -303,8 +303,9 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-07-24T11:04:51Z",
-      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+      "timestamp_osm_base": "2026-12-25T11:21:49Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "note": "Served by backend: Overpass2"
     },
     "elements": [
       {
@@ -351,7 +352,7 @@
           "email": "rennes-alma@delarte.fr",
           "indoor_seating": "yes",
           "name": "Brioche Dorée",
-          "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-19:00",
+          "opening_hours": "Mo-Sa 08:30-19:00",
           "operator": "Groupe Le Duff",
           "organic": "no",
           "outdoor_seating": "yes",
@@ -360,7 +361,7 @@
           "shop": "bakery",
           "smoking": "outside",
           "takeaway": "yes",
-          "website": "https://www.briochedoree.fr/restaurants/447-rennes-14-place-du-colombier",
+          "website": "https://www.briochedoree.fr/",
           "wheelchair": "yes"
         }
       },
@@ -431,6 +432,25 @@
       },
       {
         "type": "node",
+        "id": 1135946495,
+        "lat": 48.0938923,
+        "lon": -1.6628548,
+        "tags": {
+          "addr:city": "Rennes",
+          "addr:housenumber": "10",
+          "addr:postcode": "35200",
+          "addr:street": "Place du Souvenir",
+          "level": "0",
+          "name": "Maré market",
+          "opening_hours": "Mo-Su 10:00-20:00",
+          "shop": "convenience",
+          "source:addr": "Rennes Métropole",
+          "source:addr:housenumber:ref": "69173",
+          "source:addr:version": "2016-04-01"
+        }
+      },
+      {
+        "type": "node",
         "id": 1233462761,
         "lat": 48.1142417,
         "lon": -1.6590823,
@@ -441,7 +461,7 @@
           "addr:street": "Rue de Paris",
           "level": "0",
           "name": "Aux Gourmandises de Grégoire",
-          "opening_hours": "Mo-Sa 07:00-19:30; We,Th off; Su 07:00-13:00",
+          "opening_hours": "Mo-Sa 07:00-19:30; Su 07:00-13:00; We,Th off",
           "ref:FR:SIRET": "52410964200016",
           "shop": "bakery",
           "source:addr": "Rennes Métropole",
@@ -521,18 +541,17 @@
         "lat": 48.1146197,
         "lon": -1.6774154,
         "tags": {
-          "addr:city": "Rennes",
-          "addr:housenumber": "19",
-          "addr:postcode": "35000",
-          "addr:street": "Rue Hoche",
+          "contact:housenumber": "19",
+          "contact:street": "Rue Hoche",
           "email": "librairie-critic@gmail.com",
           "name": "Critic",
-          "opening_hours": "Mo 14:00-19:00; Tu-Sa 10:00-19:00; PH off",
+          "opening_hours": "Mo 14:00-19:00; Tu-Sa 10:30-19:00",
           "payment:cash": "yes",
           "phone": "+33 2 23 20 24 98",
           "ref:FR:NAF": "47.61Z",
           "ref:FR:SIREN": "431709849",
           "ref:FR:SIRET": "43170984900019",
+          "ref:vatin": "FR12431709849",
           "shop": "books",
           "source": "INSEE - 2025-08",
           "source:addr": "Rennes Métropole",
@@ -548,6 +567,9 @@
         "lon": -1.6807473,
         "tags": {
           "check_date:opening_hours": "2026-05-30",
+          "contact:housenumber": "60",
+          "contact:street": "Rue de Saint-Malo",
+          "level": "0",
           "mapillary": "1228445414761487",
           "mapillary:0": "555887209806555",
           "mapillary:1": "573063018059487",
@@ -556,7 +578,9 @@
           "panoramax": "0bb4bf20-af90-4bae-9155-81ab5d2f56a8",
           "panoramax:0": "0c0f07b9-5bae-4d67-b53d-4673dd70a25d",
           "panoramax:1": "70487581-c4cb-497d-80e6-92a37f506069",
-          "ref:FR:SIRET": "80340079500016",
+          "phone": "+33954406936",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIRET": "98107828000014",
           "shop": "convenience"
         }
       },
@@ -618,21 +642,6 @@
       },
       {
         "type": "node",
-        "id": 1802188240,
-        "lat": 48.1143729,
-        "lon": -1.6813342,
-        "tags": {
-          "check_date": "2023-07-13",
-          "indoor_seating": "yes",
-          "name": "Fournil de Pierre",
-          "organic": "yes",
-          "outdoor_seating": "yes",
-          "ref:FR:SIRET": "70204551900114",
-          "shop": "bakery"
-        }
-      },
-      {
-        "type": "node",
         "id": 1886876239,
         "lat": 48.1125073,
         "lon": -1.6759495,
@@ -685,15 +694,18 @@
         "lat": 48.1069814,
         "lon": -1.6862733,
         "tags": {
-          "addr:street": "Place de la Rotonde",
           "bulk_purchase": "yes",
           "contact:facebook": "epicerieaugrandair",
+          "contact:housenumber": "19",
           "contact:instagram": "lepicerieaugrandair",
+          "contact:street": "Rue de la Motte-Picquet",
           "email": "lepicerieaugrandair@bbox.fr",
           "name": "L'Épicerie au Grand Air",
           "opening_hours": "Mo 13:00-19:30; Tu-Sa 09:45-19:30",
           "organic": "only",
           "phone": "+33 9 81 95 40 40",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIRET": "10465089000015",
           "shop": "convenience",
           "website": "https://www.lepicerieaugrandair.com"
         }
@@ -798,22 +810,6 @@
       },
       {
         "type": "node",
-        "id": 2861556325,
-        "lat": 48.1093326,
-        "lon": -1.6658635,
-        "tags": {
-          "addr:city": "Rennes",
-          "addr:postcode": "35000",
-          "name": "Oscar",
-          "opening_hours": "Mo-Fr 07:15-19:15; Sa 08:15-13:15",
-          "payment:cash": "yes",
-          "ref:FR:SIRET": "83898924200014",
-          "shop": "bakery",
-          "wheelchair": "no"
-        }
-      },
-      {
-        "type": "node",
         "id": 3112840931,
         "lat": 48.1103134,
         "lon": -1.679096,
@@ -829,13 +825,13 @@
           "contact:phone": "+33 2 99 78 30 07",
           "indoor_seating": "no",
           "name": "Brioche Dorée Express",
-          "opening_hours": "Mo-Sa 07:30-19:00",
+          "opening_hours": "Mo-Sa 08:00-19:00",
           "operator": "Groupe Le Duff",
           "outdoor_seating": "no",
           "ref:FR:SIRET": "31890659100108",
           "shop": "bakery",
           "takeaway": "only",
-          "website": "https://www.briochedoree.fr/restaurants/137-rennes-2-rue-dorleans",
+          "website": "https://www.briochedoree.fr/",
           "wheelchair": "yes"
         }
       },
@@ -853,15 +849,15 @@
           "brand:website": "https://www.briochedoree.fr",
           "brand:wikidata": "Q2925606",
           "brand:wikipedia": "fr:Brioche Dorée",
-          "check_date:opening_hours": "2025-08-16",
+          "check_date:opening_hours": "2026-09-03",
           "contact:phone": "+33 2 99 79 00 65",
           "name": "Brioche Dorée",
-          "opening_hours": "Mo-Sa 08:00-19:00",
+          "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:30-19:00",
           "opening_hours:signed": "no",
           "operator": "Groupe Le Duff",
           "ref:FR:SIRET": "31890659100066",
           "shop": "bakery",
-          "website": "https://www.briochedoree.fr/restaurants/138-rennes-2-rue-lebastard",
+          "website": "https://www.briochedoree.fr/",
           "wheelchair": "limited"
         }
       },
@@ -875,7 +871,7 @@
           "addr:street": "Rue de Paris",
           "level": "0",
           "name": "Epicerie de Paris chez Zizou",
-          "opening_hours": "Mo-We 10:00-23:00, Th-Sa 10:00-25:00, Su 13:00-25:00",
+          "opening_hours": "Mo-We 10:00-23:00, Th-Sa 10:00-01:00, Su 13:00-01:00",
           "ref:FR:NAF": "47.29Z",
           "ref:FR:SIREN": "902759877",
           "ref:FR:SIRET": "90275987700019",
@@ -890,14 +886,16 @@
         "lat": 48.1142693,
         "lon": -1.6773935,
         "tags": {
-          "addr:city": "Rennes",
-          "addr:housenumber": "15",
-          "addr:postcode": "35000",
-          "addr:street": "Rue Hoche",
+          "contact:city": "Rennes",
+          "contact:housenumber": "15",
+          "contact:postcode": "35000",
+          "contact:street": "Rue Hoche",
           "diet:vegan": "only",
           "indoor_seating": "yes",
-          "name": "Plantigrade",
-          "opening_hours": "Tu-Fr 10:00-13:30,15:30-19:00; Th 10:00-13:30; Sa 11:00-19:00",
+          "name": "Felicità",
+          "opening_hours": "Tu-Sa 09:00-19:30; Mo 13:30-19:30",
+          "ref:FR:NAF": "47.29Z",
+          "ref:FR:SIRET": "83909685600027",
           "shop": "convenience"
         }
       },
@@ -941,6 +939,7 @@
           "addr:housenumber": "10",
           "addr:postcode": "35000",
           "addr:street": "Rue Saint-Hélier",
+          "check_date:opening_hours": "2026-09-04",
           "name": "Elluard",
           "old_name": "Cozic",
           "opening_hours": "Mo-Sa 07:00-20:00; PH off",
@@ -963,6 +962,8 @@
           "addr:housenumber": "16",
           "addr:postcode": "35000",
           "addr:street": "Rue des Fossés",
+          "brand": "La Procure",
+          "brand:wikidata": "Q3211977",
           "brand:wikipedia": "fr:La Procure",
           "delivery": "yes",
           "drive_through": "no",
@@ -1019,10 +1020,9 @@
         "lon": -1.6763453,
         "tags": {
           "addr:city": "Rennes",
-          "addr:country": "FR",
           "addr:housenumber": "20",
           "addr:postcode": "35000",
-          "addr:street": "Rue du Capitaine Alfred Dreyfus",
+          "addr:street": "Rue Alfred Dreyfus",
           "contact:facebook": "https://www.facebook.com/Librairieduvoyage",
           "contact:instagram": "http://instagram.com/librairievoyage",
           "contact:twitter": "https://twitter.com/librairievoyage",
@@ -1095,6 +1095,8 @@
           "addr:street": "Rue Saint-Hélier",
           "name": "Épicerie Saint-Hélier",
           "opening_hours": "Mo-Su 06:30-12:30",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIRET": "91374847100038",
           "shop": "convenience"
         }
       },
@@ -1107,6 +1109,8 @@
           "addr:housenumber": "11",
           "addr:postcode": "35000",
           "addr:street": "Rue de la Monnaie",
+          "brand": "Augustin",
+          "brand:wikidata": "Q130232585",
           "name": "Augustin",
           "opening_hours": "Mo-Sa 08:00-19:00",
           "ref:FR:NAF": "56.10C",
@@ -1175,10 +1179,7 @@
           "addr:street": "Avenue Sergent Maginot",
           "name": "Au champ des possibles",
           "opening_hours": "Mo,Fr 14:00-19:30",
-          "shop": "books",
-          "source:addr": "Rennes Métropole",
-          "source:addr:housenumber:ref": "74128",
-          "source:addr:version": "2016-04-01"
+          "shop": "books"
         }
       },
       {
@@ -1211,8 +1212,10 @@
           "addr:housenumber": "24",
           "addr:postcode": "35000",
           "addr:street": "Rue du Pré Botté",
-          "internet_access": "yes",
+          "check_date": "2026-07-26",
+          "internet_access": "wlan",
           "internet_access:fee": "yes",
+          "level": "0",
           "name": "Orient Express-Taxiphone",
           "opening_hours": "Mo-Sa 12:00-21:00; Su 17:00-21:00",
           "ref:FR:NAF": "47.11B",
@@ -1240,9 +1243,10 @@
           "indoor_seating": "yes",
           "name": "Le Fournil de Broceliande",
           "opening_hours": "Mo-Fr 07:00-19:30; PH off",
-          "operator": "Norab",
+          "operator": "SARL Indigo",
           "outdoor_seating": "no",
-          "ref:FR:SIRET": "49390882600016",
+          "ref:FR:NAF": "56.10C",
+          "ref:FR:SIRET": "79322129200063",
           "shop": "bakery",
           "wheelchair": "yes",
           "wheelchair:description": "Accessible en faisant appel au commerçant (rampe amovible)"
@@ -1316,7 +1320,6 @@
           "addr:housenumber": "121",
           "addr:postcode": "35000",
           "addr:street": "Rue de Nantes",
-          "name": "Mini Market",
           "ref:FR:SIRET": "95178528600018",
           "shop": "convenience",
           "wheelchair": "no"
@@ -1339,7 +1342,7 @@
           "operator": "Groupe Le Duff",
           "ref:FR:SIRET": "31890659101874",
           "shop": "bakery",
-          "website": "https://www.briochedoree.fr/restaurants/133-rennes-2-rue-dantrain"
+          "website": "https://www.briochedoree.fr/"
         }
       },
       {
@@ -1352,6 +1355,8 @@
           "addr:housenumber": "21",
           "addr:postcode": "35000",
           "addr:street": "Place du Colombier",
+          "brand": "Augustin",
+          "brand:wikidata": "Q130232585",
           "indoor_seating": "yes",
           "name": "Augustin",
           "opening_hours": "Mo-Sa 07:00-20:00",
@@ -1397,7 +1402,7 @@
           "addr:housenumber": "13",
           "addr:postcode": "35000",
           "addr:street": "Rue Vasselot",
-          "check_date:opening_hours": "2024-09-18",
+          "check_date:opening_hours": "2026-08-14",
           "diet:vegan": "yes",
           "diet:vegetarian": "yes",
           "indoor_seating": "no",
@@ -1429,14 +1434,17 @@
           "addr:postcode": "35000",
           "addr:street": "Rue Vasselot",
           "check_date:opening_hours": "2026-06-28",
+          "indoor_seating": "no",
           "name": "Le Grenier à Pain",
           "opening_hours": "Th-Mo 07:00-19:30",
+          "outdoor_seating": "no",
           "phone": "+33 2 99 79 63 30",
           "ref:FR:SIRET": "52388968100012",
           "shop": "bakery",
           "source:addr": "Rennes Métropole",
           "source:addr:housenumber:ref": "61069",
-          "source:addr:version": "2016-04-01"
+          "source:addr:version": "2016-04-01",
+          "takeaway": "only"
         }
       },
       {
@@ -1469,10 +1477,11 @@
           "addr:postcode": "35000",
           "addr:street": "Quai Émile Zola",
           "check_date:opening_hours": "2025-09-07",
-          "contact:email": "librairielanuitdestemps@gmail.com",
+          "contact:email": "librairielanuitdestemps@etik.com",
           "contact:facebook": "https://www.facebook.com/librairielanuitdestemps/",
           "contact:mastodon": "https://mastodon.social/@librairielanuitdestemps",
           "contact:phone": "+33 2 99 53 37 95",
+          "description": "Librairie indépendante et souriante à Rennes",
           "level": "0",
           "name": "La Nuit des temps",
           "opening_hours": "Tu-Sa 10:00-19:00",
@@ -1489,34 +1498,54 @@
       },
       {
         "type": "node",
+        "id": 5153916833,
+        "lat": 48.1123567,
+        "lon": -1.676178,
+        "tags": {
+          "contact:city": "Rennes",
+          "contact:housenumber": "10",
+          "contact:instagram": "aubledexotique",
+          "contact:phone": "+33 7 46 15 94 67",
+          "contact:postcode": "35000",
+          "contact:street": "Rue Victor Hugo",
+          "name": "Au Bled exotique",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIRET": "10784903600010",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
         "id": 5157791930,
         "lat": 48.1058355,
         "lon": -1.6807884,
         "tags": {
-          "addr:city": "Rennes",
-          "addr:housenumber": "2",
-          "addr:postcode": "35000",
-          "addr:street": "Rue de Plélo",
           "brand": "La Mie Câline",
           "brand:wikidata": "Q3210704",
           "brand:wikipedia": "fr:La Mie câline",
-          "check_date": "2024-07-09",
+          "check_date": "2026-08-19",
+          "contact:city": "Rennes",
+          "contact:housenumber": "2",
+          "contact:postcode": "35000",
+          "contact:street": "Rue de Plélo",
           "cuisine": "sandwich",
           "delivery": "no",
           "diet:vegetarian": "no",
           "drive_through": "no",
           "name": "La Mie Câline",
-          "opening_hours": "Mo-Fr 06:30-20:00; Sa 07:00-19:30",
-          "outdoor_seating": "no",
+          "opening_hours": "Mo-Fr 06:30-20:00; Sa 06:30-19:00; Su 06:30-18:30",
+          "operator": "SAS LMCRennes1",
+          "outdoor_seating": "yes",
           "payment:cash": "yes",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
           "phone": "+33 2 99 31 54 88",
-          "ref:FR:SIRET": "84022531200015",
+          "ref:FR:NAF": "10.71C",
+          "ref:FR:SIRET": "94810359300026",
           "shop": "bakery",
           "smoking": "outside",
           "takeaway": "only",
-          "website": "https://www.lamiecaline.com/",
+          "website": "https://www.lamiecaline.com/boutiques/rennes/",
           "wheelchair": "yes"
         }
       },
@@ -1531,13 +1560,13 @@
           "brand:wikidata": "Q3337081",
           "brand:wikipedia": "fr:Naturalia",
           "bulk_purchase": "yes",
-          "check_date:opening_hours": "2025-08-02",
+          "check_date:opening_hours": "2026-08-29",
           "contact:city": "Rennes",
           "contact:housenumber": "27",
           "contact:postcode": "35000",
           "contact:street": "Rue Saint-Hélier",
           "name": "Naturalia",
-          "opening_hours": "Mo-Sa 08:00-20:00",
+          "opening_hours": "Mo-Tu 08:00-20:00; We 08:00-13:00; Th-Sa 08:00-20:00",
           "organic": "only",
           "phone": "+33 2 23 45 22 25",
           "ref:FR:NAF": "47.11B",
@@ -1568,16 +1597,15 @@
         "lat": 48.1064437,
         "lon": -1.6783492,
         "tags": {
-          "addr:housenumber": "15",
-          "addr:street": "Rue de Plélo",
           "check_date:opening_hours": "2026-01-18",
+          "contact:housenumber": "15",
+          "contact:street": "Rue de Plélo",
           "name": "Assia Market",
           "opening_hours:signed": "no",
           "ref:FR:NAF": "47.11B",
-          "ref:FR:SIREN": "951643022",
-          "ref:FR:SIRET": "95164302200027",
+          "ref:FR:SIRET": "93528395200031",
           "shop": "convenience",
-          "source": "INSEE - 2025-08",
+          "source": "INSEE - 2026-12",
           "wheelchair": "no"
         }
       },
@@ -1685,11 +1713,53 @@
       },
       {
         "type": "node",
+        "id": 5565191447,
+        "lat": 48.1085714,
+        "lon": -1.6788576,
+        "tags": {
+          "addr:city": "Rennes",
+          "addr:housenumber": "10",
+          "addr:postcode": "35000",
+          "addr:street": "Rue Vasselot",
+          "brand": "Biocoop",
+          "brand:wikidata": "Q2904039",
+          "brand:wikipedia": "fr:Biocoop",
+          "bulk_purchase": "yes",
+          "check_date:opening_hours": "2024-10-25",
+          "diet:vegan": "yes",
+          "diet:vegetarian": "yes",
+          "name": "Biocoop",
+          "official_name": "Biocoop Scarabée Vasselot",
+          "opening_hours": "Mo-Sa 09:30-19:30",
+          "operator": "Société coopérative d'alimentation rennaise biologique et écologique",
+          "organic": "only",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "phone": "+33 2 90 22 69 79",
+          "ref:FR:NAF": "47.29Z",
+          "ref:FR:SIRET": "32800749700089",
+          "shop": "convenience",
+          "website": "https://scarabee-biocoop.fr/",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
         "id": 5620874140,
         "lat": 48.108928,
         "lon": -1.6776976,
         "tags": {
+          "check_date": "2026-09-04",
+          "check_date:opening_hours": "2026-09-04",
+          "contact:city": "Rennes",
+          "contact:housenumber": "9",
+          "contact:postcode": "35000",
+          "contact:street": "Rue Maréchal Joffre",
           "name": "Épicerie du Centre",
+          "opening_hours": "Mo-Su 10:30-23:00",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIRET": "47950570300062",
           "shop": "convenience"
         }
       },
@@ -1743,8 +1813,8 @@
           "addr:place": "Rue d'Antrain",
           "addr:postcode": "35000",
           "bulk_purchase": "only",
-          "check_date": "2026-07-11",
-          "check_date:opening_hours": "2026-07-11",
+          "check_date": "2026-11-28",
+          "check_date:opening_hours": "2026-11-28",
           "contact:city": "Rennes",
           "contact:facebook": "https://www.facebook.com/Ma.Joyeuse.Epiciere/",
           "contact:housenumber": "40",
@@ -1756,7 +1826,7 @@
           "email": "berangere@majoyeuseepiciere.fr",
           "name": "Ma Joyeuse Épicière",
           "old_name": "Mamie Mesure",
-          "opening_hours": "Tu, Th-Fr 10:00-14:00, 15:00-18:00; Sa 10:00-14:00, 15:30-18:00; We 15:00-18:00",
+          "opening_hours": "Tu-Fr 10:00-14:00, 15:00-19:00; Sa 09:30-19:00",
           "operator": "BOCALONS",
           "organic": "yes",
           "payment:cash": "yes",
@@ -1790,6 +1860,21 @@
       },
       {
         "type": "node",
+        "id": 5999007223,
+        "lat": 48.1094687,
+        "lon": -1.6757405,
+        "tags": {
+          "contact:housenumber": "5bis",
+          "contact:street": "Rue Toullier",
+          "name": "One Market",
+          "opening_hours": "Mo-Su,PH 14:00-01:00",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIRET": "10583580500018",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
         "id": 6008123316,
         "lat": 48.1110401,
         "lon": -1.6783459,
@@ -1803,6 +1888,8 @@
           "name": "La tête enfarinée",
           "opening_hours": "Tu-Sa 08:00-18:30",
           "organic": "only",
+          "ref:FR:NAF": "10.71C",
+          "ref:FR:SIRET": "50202229600029",
           "shop": "bakery",
           "wheelchair": "limited"
         }
@@ -1817,6 +1904,7 @@
           "addr:housenumber": "47",
           "addr:postcode": "35000",
           "addr:street": "Boulevard de la Liberté",
+          "check_date": "2026-10-10",
           "email": "librairienilme@gmail.com",
           "name": "Nilmë",
           "old_name": "Amaforme",
@@ -1827,6 +1915,7 @@
           "ref:FR:SIRET": "91279252000013",
           "shop": "books",
           "source": "INSEE - 2025-07",
+          "website": "https://librairienilme.carrd.co/",
           "wheelchair": "limited"
         }
       },
@@ -1892,27 +1981,15 @@
         "lat": 48.1038684,
         "lon": -1.6773064,
         "tags": {
+          "contact:city": "Rennes",
+          "contact:housenumber": "14",
+          "contact:postcode": "35000",
+          "contact:street": "Rue de l'Alma",
           "name": "Afghan Market",
-          "opening_hours": "Tu-Sa 10:00-19:00; Su 14:00-19:00",
-          "ref:FR:SIRET": "88918273900025",
-          "shop": "convenience"
-        }
-      },
-      {
-        "type": "node",
-        "id": 7136719992,
-        "lat": 48.0945262,
-        "lon": -1.6635058,
-        "tags": {
-          "addr:housenumber": "7",
-          "addr:street": "Rue Yvonnick Laurent",
-          "name": "Alimentation Sainte-Thérèse",
+          "opening_hours": "Th-Tu 10:00-23:00; We 10:00-13:30,15:20-23:00",
           "ref:FR:NAF": "47.11B",
-          "ref:FR:SIREN": "321766776",
-          "ref:FR:SIRET": "32176677600025",
-          "shop": "convenience",
-          "source": "INSEE - 2025-08",
-          "wheelchair": "no"
+          "ref:FR:SIRET": "93964695600010",
+          "shop": "convenience"
         }
       },
       {
@@ -1940,12 +2017,14 @@
         "lat": 48.1025416,
         "lon": -1.6841171,
         "tags": {
+          "check_date": "2026-08-21",
           "contact:city": "Rennes",
           "contact:housenumber": "71",
           "contact:postcode": "35000",
           "contact:street": "Boulevard de la Tour d'Auvergne",
           "name": "Exotique La Chekina",
           "opening_hours": "Mo-Sa 10:00-20:00; Su 15:00-18:00",
+          "phone": "+33605537432",
           "ref:FR:NAF": "47.11B",
           "ref:FR:SIRET": "98942417100027",
           "shop": "convenience"
@@ -2014,9 +2093,16 @@
         "lat": 48.1045954,
         "lon": -1.6717995,
         "tags": {
+          "contact:city": "Rennes",
+          "contact:housenumber": "34",
+          "contact:postcode": "35000",
+          "contact:street": "Avenue Louis Barthou",
           "level": "0",
           "name": "Épicerie de la Gare",
           "opening_hours": "Mo-Su 11:00-22:00",
+          "operator": "SARL MKA Multiservices",
+          "ref:FR:NAF": "47.78C",
+          "ref:FR:SIRET": "98059418800024",
           "shop": "convenience",
           "wheelchair": "no"
         }
@@ -2031,6 +2117,7 @@
           "addr:postcode": "35000",
           "addr:street": "Rue de Nantes",
           "name": "Levain",
+          "opening_hours": "Mo-Fr 08:30-19:30; Su 08:00-13:00",
           "ref:FR:SIRET": "94536046900015",
           "shop": "bakery"
         }
@@ -2090,6 +2177,8 @@
           "contact:street": "rue Ginguené",
           "name": "Breadly & Co",
           "opening_hours": "Mo-Sa 07:30-19:00",
+          "ref:FR:NAF": "10.71C",
+          "ref:FR:SIRET": "98834698700015",
           "shop": "bakery"
         }
       },
@@ -2110,6 +2199,26 @@
           "shop": "books",
           "source:opening_hours": "https://www.thelittlebookshop.fr/",
           "website": "https://www.thelittlebookshop.fr"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14140198401,
+        "lat": 48.10977,
+        "lon": -1.6830578,
+        "tags": {
+          "amenity": "cafe",
+          "contact:city": "Rennes",
+          "contact:housenumber": "19",
+          "contact:postcode": "35000",
+          "contact:street": "Quai Lamennais",
+          "name": "Le Quartier Littéraire",
+          "opening_hours": "Tu-Su 10:00-19:00",
+          "phone": "+33651280081",
+          "ref:FR:NAF": "47.61Z",
+          "ref:FR:SIRET": "10936456200016",
+          "shop": "books",
+          "website": "https://www.lequartierlitteraire.fr"
         }
       },
       {
@@ -2142,9 +2251,12 @@
         "tags": {
           "building": "yes",
           "check_date:opening_hours": "2025-05-09",
+          "contact:housenumber": "172",
+          "contact:street": "Rue de Châtillon",
           "name": "Épicerie du coin",
           "opening_hours:signed": "no",
-          "ref:FR:SIRET": "94147873700013",
+          "ref:FR:NAF": "47.11B",
+          "ref:FR:SIRET": "94464427700013",
           "shop": "convenience",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
         }
@@ -2211,6 +2323,7 @@
           "lon": -1.6726411
         },
         "tags": {
+          "check_date:opening_hours": "2026-12-23",
           "cuisine": "sandwich",
           "indoor": "room",
           "indoor_seating": "yes",
@@ -2233,7 +2346,7 @@
           "indoor": "room",
           "level": "-1",
           "name": "Ty Vorn Le Kiosque",
-          "opening_hours": "Mo-Fr 06:00-19:30; Sa 06:30-19:30; Su,PH 08:30-19:30",
+          "opening_hours": "Mo-Fr 06:00-20:00; Sa 06:00-20:00; Su,PH 08:30-20:00",
           "payment:credit_cards": "no",
           "payment:debit_cards": "yes",
           "ref:FR:NAF": "56.10C",
@@ -2247,6 +2360,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-24T11:10:12.167Z",
+  "fetchedAt": "2026-12-25T11:19:41.355Z",
   "staleDataWarning": true
 }

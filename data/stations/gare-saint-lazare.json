@@ -329,10 +329,11 @@
   },
   "shops": {
     "version": 0.6,
-    "generator": "Overpass API via overpass-rust v.0.3.6",
+    "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-24T11:08:46Z",
-      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+      "timestamp_osm_base": "2026-12-25T07:08:29Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "note": "Served by backend: Overpass171f"
     },
     "elements": [
       {
@@ -841,7 +842,7 @@
           "delivery": "yes",
           "internet_access": "no",
           "name": "Bulles en tête",
-          "opening_hours": "Mo-Sa 10:00-20:00; 2026 Dec 24 09:00-18:00; 2026 Dec 31 10:00-18:00",
+          "opening_hours": "Mo-Sa 10:00-20:00; 2026 Dec 31 10:00-18:00",
           "operator": "Nakache Jean-Pierre",
           "payment:american_express": "yes",
           "payment:cash": "yes",
@@ -4733,6 +4734,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-24T11:10:12.167Z",
+  "fetchedAt": "2026-12-25T11:19:41.355Z",
   "staleDataWarning": true
 }

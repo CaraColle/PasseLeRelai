@@ -275,8 +275,9 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-23T11:14:56Z",
-      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+      "timestamp_osm_base": "2026-12-25T11:20:43Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "note": "Served by backend: Overpass9"
     },
     "elements": [
       {
@@ -1453,26 +1454,30 @@
       {
         "type": "node",
         "id": 10876481905,
-        "lat": 48.5841547,
-        "lon": 7.7384809,
+        "lat": 48.5817376,
+        "lon": 7.73613,
         "tags": {
+          "access": "private",
           "addr:city": "Strasbourg",
           "addr:housenumber": "7",
           "addr:postcode": "67000",
-          "addr:street": "Rue Kageneck",
+          "addr:street": "Rue Saint-Michel",
           "bulk_purchase": "yes",
-          "check_date": "2026-02-16",
+          "check_date": "2026-12-23",
           "contact:bluesky": "https://bsky.app/profile/coopalim.bsky.social",
           "contact:facebook": "coopalim.strasbourg",
           "contact:instagram": "coopalimstrasbourg",
+          "description": "Épicerie coopérative et participative à Strasbourg",
           "email": "coopalim@gmail.com",
           "name": "Coopalim",
           "opening_hours": "\"Épicerie participative avec horaires affichés qui varient suivant les mois\"",
+          "operator": "SAS Coopalim - SCIC",
           "operator:type": "cooperative",
           "organic": "yes",
           "phone": "+33 6 65 31 73 19",
-          "ref:FR:SIRET": "83396096600020",
+          "ref:FR:SIRET": "83396096600038",
           "shop": "convenience",
+          "start_date": "2022-10",
           "website": "https://www.coopalimstrasbourg.com/"
         }
       },
@@ -1766,6 +1771,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-24T11:10:12.167Z",
+  "fetchedAt": "2026-12-25T11:19:41.355Z",
   "staleDataWarning": true
 }
