@@ -321,10 +321,11 @@
   },
   "shops": {
     "version": 0.6,
-    "generator": "Overpass API via overpass-rust v.0.3.6",
+    "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-24T11:08:46Z",
-      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+      "timestamp_osm_base": "2026-12-20T02:26:35Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "note": "Served by backend: Overpass1"
     },
     "elements": [
       {
@@ -1032,15 +1033,14 @@
           "addr:housenumber": "34 bis",
           "addr:postcode": "75010",
           "addr:street": "Rue de Dunkerque",
-          "check_date": "2026-12-23",
+          "check_date": "2025-08-10",
           "check_date:opening_hours": "2025-08-10",
           "description": "Librairie indépendante",
           "name": "Librairie Nordest",
           "opening_hours": "Mo 13:30-19:30; Tu-Sa 10:00-20:00",
-          "phone": "+33 1 48 74 45 59",
           "ref:FR:SIRET": "40822251100011",
-          "ref:vatin": "FR59408222511",
-          "shop": "books"
+          "shop": "books",
+          "website": "http://www.librairienordest.fr/"
         }
       },
       {
@@ -7295,17 +7295,15 @@
           "addr:postcode": "75003",
           "addr:street": "Rue Saint-Martin",
           "books": "comic",
-          "check_date": "2026-12-20",
+          "check_date": "2026-11-18",
           "contact:city": "Paris",
-          "contact:facebook": "SuperHeroslibrairie",
           "contact:housenumber": "175",
-          "contact:instagram": "superheros_lib",
           "contact:phone": "+33 1 42 74 34 74",
           "contact:postcode": "75003",
           "contact:street": "Rue Saint-Martin",
-          "contact:website": "https://librairie-superheros.com/",
+          "contact:website": "https://www.canalbd.net/super-heros",
           "level": "0",
-          "name": "Librairie Super Héros",
+          "name": "Canal BD - Librairie Super Héros",
           "opening_hours": "Mo-Sa 11:30-20:00",
           "payment:cash": "yes",
           "payment:credit_cards": "yes",
@@ -8267,12 +8265,11 @@
         "tags": {
           "addr:housenumber": "23",
           "addr:street": "Rue des Gravilliers",
-          "check_date": "2026-12-21",
-          "check_date:opening_hours": "2026-12-21",
+          "check_date": "2026-10-28",
           "contact:email": "contact@sain-boulangerie.com",
           "contact:website": "https://www.sain-boulangerie.com/",
           "name": "Sain",
-          "opening_hours": "Tu-Sa 07:30-19:30; Su 08:00-15:30",
+          "opening_hours": "Mo,PH off; Tu-Fr 08:30-11:00; Sa-Su 09:00-14:00",
           "shop": "bakery",
           "wheelchair": "no"
         }
@@ -9986,6 +9983,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-25T11:19:41.355Z",
+  "fetchedAt": "2026-12-26T10:48:41.392Z",
   "staleDataWarning": true
 }
