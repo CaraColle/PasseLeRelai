@@ -265,11 +265,10 @@
   },
   "shops": {
     "version": 0.6,
-    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "generator": "Overpass API via overpass-rust v.0.3.7",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-20T02:26:35Z",
-      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-      "note": "Served by backend: Overpass1"
+      "timestamp_osm_base": "2026-12-27T10:55:48Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
       {
@@ -2327,8 +2326,9 @@
         "lat": 47.2037522,
         "lon": -1.5544727,
         "tags": {
-          "check_date": "2026-01-03",
-          "check_date:opening_hours": "2026-03-15",
+          "addr:postcode": "44200",
+          "check_date": "2026-12-21",
+          "check_date:opening_hours": "2026-12-21",
           "contact:housenumber": "13",
           "contact:instagram": "copainslevain",
           "contact:phone": "+33 2 28 08 78 87",
@@ -2340,7 +2340,7 @@
           "diet:vegetarian": "yes",
           "indoor_seating": "yes",
           "name": "Copains & Levain",
-          "opening_hours": "Mo-Sa 07:30-20:00",
+          "opening_hours": "Mo-Fr 07:30-20:00; Sa 08:00-14:00",
           "outdoor_seating": "sidewalk",
           "pastry": "yes",
           "produced_on_site": "yes",
@@ -2497,6 +2497,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-26T10:48:41.392Z",
+  "fetchedAt": "2026-12-27T10:57:08.565Z",
   "staleDataWarning": true
 }

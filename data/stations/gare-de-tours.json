@@ -351,9 +351,9 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-25T11:23:49Z",
+      "timestamp_osm_base": "2026-12-27T10:58:51Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-      "note": "Served by backend: Overpass2"
+      "note": "Served by backend: Overpass8"
     },
     "elements": [
       {
@@ -721,9 +721,13 @@
         "lat": 47.3935127,
         "lon": 0.6807714,
         "tags": {
+          "contact:housenumber": "24",
+          "contact:street": "Place du Grand Marché",
           "name": "Le Livre",
           "opening_hours": "Tu-Sa 10:00-19:30; Mo 14:00-19:30",
+          "phone": "+33 2 47 66 35 52",
           "ref:FR:SIRET": "39288701400034",
+          "ref:vatin": "FR86392887014",
           "shop": "books",
           "website": "https://www.librairielelivre.com/"
         }
@@ -1911,6 +1915,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-26T10:48:41.392Z",
+  "fetchedAt": "2026-12-27T10:57:08.565Z",
   "staleDataWarning": true
 }

@@ -243,8 +243,9 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-24T11:20:50Z",
-      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+      "timestamp_osm_base": "2026-12-27T10:57:51Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "note": "Served by backend: Overpass8"
     },
     "elements": [
       {
@@ -1044,20 +1045,28 @@
         "lat": 49.5000983,
         "lon": 0.1277852,
         "tags": {
+          "access": "private",
           "addr:city": "Le Havre",
           "addr:housenumber": "145",
           "addr:postcode": "76600",
           "addr:street": "Rue Maréchal Joffre",
-          "check_date": "2026-12-19",
+          "bulk_purchase": "yes",
+          "check_date": "2026-12-27",
           "contact:email": "contact@lamouette-coop.fr",
+          "contact:facebook": "LaMouette.epicerie.coop.havraise",
+          "contact:instagram": "magasin.cooperatif.lh",
           "contact:phone": "+33 9 51 21 13 53",
-          "description": "Magasin coopératif autogéré",
+          "contact:website": "https://www.lamouette-coop.fr/",
+          "contact:youtube": "@lamouetteepiceriecoopLH",
+          "description": "La Mouette c'est un magasin coopératif et participatif, co-crée et co-géré par ses membres",
           "name": "La Mouette",
           "opening_hours": "Tu-Fr 16:30-19:15; We 12:00-19:15; Sa 10:00-12:45",
+          "operator": "SAS La Mouette",
           "operator:type": "cooperative",
+          "organic": "yes",
           "ref:FR:SIRET": "88046066200039",
           "shop": "convenience",
-          "website": "https://www.lamouette-coop.fr/"
+          "start_date": "2022-02-02"
         }
       },
       {
@@ -1092,6 +1101,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-26T10:48:41.392Z",
+  "fetchedAt": "2026-12-27T10:57:08.565Z",
   "staleDataWarning": true
 }
