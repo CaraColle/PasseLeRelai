@@ -259,8 +259,9 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-24T11:21:50Z",
-      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+      "timestamp_osm_base": "2026-12-28T12:49:19Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "note": "Served by backend: Overpass171f"
     },
     "elements": [
       {
@@ -1191,19 +1192,6 @@
       },
       {
         "type": "node",
-        "id": 12132182586,
-        "lat": 45.4398624,
-        "lon": 4.4015234,
-        "tags": {
-          "contact:email": "aucoeurduportugal@aucoeurduportugal.fr",
-          "contact:facebook": "https://www.facebook.com/p/Au-c%C5%93ur-du-Portugal-100076242156934/",
-          "contact:phone": "+33 4 77 38 92 78",
-          "name": "Au Coeur du Portugal",
-          "shop": "convenience"
-        }
-      },
-      {
-        "type": "node",
         "id": 12160146501,
         "lat": 45.4295614,
         "lon": 4.3928988,
@@ -1369,6 +1357,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-27T10:57:08.565Z",
+  "fetchedAt": "2026-12-28T12:48:12.123Z",
   "staleDataWarning": true
 }

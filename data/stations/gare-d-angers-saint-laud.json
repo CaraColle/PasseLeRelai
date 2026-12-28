@@ -271,9 +271,9 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-27T10:57:51Z",
+      "timestamp_osm_base": "2026-12-21T18:40:35Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-      "note": "Served by backend: Overpass8"
+      "note": "Served by backend: Overpass1"
     },
     "elements": [
       {
@@ -290,18 +290,6 @@
           "name": "Chez Lux",
           "shop": "bakery",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011"
-        }
-      },
-      {
-        "type": "node",
-        "id": 1877846195,
-        "lat": 47.4746621,
-        "lon": -0.5608513,
-        "tags": {
-          "check_date": "2026-12-23",
-          "name": "Potager city",
-          "shop": "convenience",
-          "source": "INSEE - 2026-05"
         }
       },
       {
@@ -382,7 +370,6 @@
         "lat": 47.4745119,
         "lon": -0.560526,
         "tags": {
-          "check_date": "2026-12-23",
           "craft": "caterer",
           "name": "Le Phnom",
           "opening_hours": "Mo 11:00-14:00,17:00-20:00; Tu-Sa 10:00-14:00,15:30-20:30",
@@ -1353,6 +1340,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-27T10:57:08.565Z",
+  "fetchedAt": "2026-12-28T12:48:12.123Z",
   "staleDataWarning": true
 }

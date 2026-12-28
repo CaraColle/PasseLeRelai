@@ -263,7 +263,7 @@
     "version": 0.6,
     "generator": "Overpass API via overpass-rust v.0.3.7",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-27T10:55:48Z",
+      "timestamp_osm_base": "2026-12-28T12:48:18Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1674,8 +1674,9 @@
           "addr:housenumber": "26",
           "addr:street": "Rue de la Préfecture",
           "check_date": "2026-10-17",
-          "name": "Épicerie Provençale",
-          "opening_hours": "Mo-Su 08:00-00:30",
+          "name": "Épicerie La Provençale",
+          "opening_hours": "Mo-Su 08:00-23:00; PH 08:00-23:00",
+          "phone": "+33 4 23 20 94 48",
           "ref:FR:NAF": "47.19B",
           "ref:FR:SIREN": "921814604",
           "ref:FR:SIRET": "92181460400010",
@@ -2930,12 +2931,21 @@
         "lat": 43.7070246,
         "lon": 7.2574165,
         "tags": {
-          "access": "members",
+          "access": "private",
+          "check_date": "2026-12-28",
+          "contact:email": "nicecoop06@gmail.com",
+          "contact:facebook": "nicecoop2",
+          "contact:instagram": "nicecoop",
           "contact:website": "https://www.nicecoop.fr/",
           "description": "Association citoyenne pour un circuit alternatif et participatif de distribution de produits de consommation sur Nice.",
           "name": "Nice Coop",
+          "opening_hours": "We,Fr 14:00-20:00; Sa 09:30-12:30,16:00-19:00",
+          "operator": "Association Les Amis de Nice Coop",
           "operator:type": "association",
-          "shop": "convenience"
+          "organic": "yes",
+          "ref:FR:SIRET": "87922677700016",
+          "shop": "convenience",
+          "start_date": "2017-06-19"
         }
       },
       {
@@ -3054,6 +3064,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-27T10:57:08.565Z",
+  "fetchedAt": "2026-12-28T12:48:12.123Z",
   "staleDataWarning": true
 }
