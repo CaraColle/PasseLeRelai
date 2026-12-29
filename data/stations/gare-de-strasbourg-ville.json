@@ -273,11 +273,10 @@
   },
   "shops": {
     "version": 0.6,
-    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "generator": "Overpass API via overpass-rust v.0.5.0",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-26T10:50:04Z",
-      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-      "note": "Served by backend: Overpass9"
+      "timestamp_osm_base": "2026-12-29T11:59:19Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
       {
@@ -301,30 +300,6 @@
           "shop": "bakery",
           "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre;mise à jour : 2009",
           "wheelchair": "no"
-        }
-      },
-      {
-        "type": "node",
-        "id": 462670932,
-        "lat": 48.5956896,
-        "lon": 7.7222433,
-        "tags": {
-          "addr:city": "Strasbourg",
-          "addr:housenumber": "42",
-          "addr:postcode": "67200",
-          "addr:street": "Rue Saint-Florent",
-          "check_date:opening_hours": "2024-10-22",
-          "contact:phone": "+33 3 88 28 08 11",
-          "currency:XLT": "STUK",
-          "entrance": "yes",
-          "name": "La P'tite Boulange",
-          "opening_hours": "Mo-Fr 07:00-13:00,16:00-19:00; Sa,Su 07:00-13:00",
-          "payment:cash:XLT-STUK": "yes",
-          "payment:credit_cards": "yes",
-          "payment:debit_cards": "yes",
-          "ref:FR:NAF": "1071C",
-          "ref:FR:SIRET": "75167913500010",
-          "shop": "bakery"
         }
       },
       {
@@ -913,19 +888,36 @@
           "addr:housenumber": "2",
           "addr:postcode": "67000",
           "addr:street": "Place Clément",
+          "amenity": "cafe",
+          "check_date": "2026-12-27",
+          "contact:facebook": "https://www.facebook.com/mokka.strasbourg/",
+          "contact:instagram": "https://www.instagram.com/mokka_strasbourg/",
           "contact:phone": "+33 3 69 48 32 19",
+          "cuisine": "cake;breakfast;brunch;sandwich",
           "currency:XLT": "STUK",
-          "email": "contact@mokka-strasbourg.fr",
+          "email": "contact@mokka.fr",
+          "indoor_seating": "yes",
+          "internet_access": "wlan",
+          "internet_access:fee": "no",
           "name": "Mokka",
-          "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-18:00",
+          "opening_hours": "Mo-Sa 07:00-19:00; Su,PH 08:00-15:30; Jan 01,Dec 25-26 off",
           "operator": "LCM",
           "organic": "yes",
+          "outdoor_seating": "yes",
           "payment:cash:XLT-STUK": "yes",
+          "payment:cheque": "no",
+          "payment:contactless": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:NAF": "10.71C",
           "ref:FR:SIREN": "952141448",
           "ref:FR:SIRET": "95214144800029",
+          "reservation": "yes",
           "shop": "bakery",
-          "website": "https://mokka-strasbourg.fr/"
+          "takeaway": "yes",
+          "website": "https://mokka.fr/pages/boulangerie-les-halles-strasbourg",
+          "website:menu": "https://mokka.fr/pages/la-carte",
+          "wheelchair": "yes"
         }
       },
       {
@@ -1080,7 +1072,7 @@
           "contact:website": "https://www.canalbd.net/ca-va-buller",
           "delivery": "yes",
           "name": "Ça va Buller",
-          "opening_hours": "Mo-Sa 10:00-19:00; 2026 Dec 26 off",
+          "opening_hours": "Mo-Sa 10:00-19:00",
           "operator": "Canal BD",
           "payment:american_express": "yes",
           "payment:cash": "only",
@@ -1732,6 +1724,30 @@
         }
       },
       {
+        "type": "node",
+        "id": 14058717316,
+        "lat": 48.595706,
+        "lon": 7.7222291,
+        "tags": {
+          "check_date:opening_hours": "2024-10-22",
+          "contact:city": "Strasbourg",
+          "contact:housenumber": "42",
+          "contact:phone": "+33 3 88 28 08 11",
+          "contact:postcode": "67200",
+          "contact:street": "Rue Saint-Florent",
+          "currency:XLT": "STUK",
+          "entrance": "yes",
+          "name": "La P'tite Boulange",
+          "opening_hours": "Mo-Fr 07:00-13:00,16:00-19:00; Sa,Su 07:00-13:00",
+          "payment:cash:XLT-STUK": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "ref:FR:NAF": "10.71C",
+          "ref:FR:SIRET": "75167913500010",
+          "shop": "bakery"
+        }
+      },
+      {
         "type": "way",
         "id": 40992798,
         "center": {
@@ -1771,6 +1787,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-28T12:48:12.123Z",
+  "fetchedAt": "2026-12-29T12:00:02.949Z",
   "staleDataWarning": true
 }
