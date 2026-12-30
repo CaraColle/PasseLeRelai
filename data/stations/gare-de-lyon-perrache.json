@@ -283,7 +283,7 @@
     "version": 0.6,
     "generator": "Overpass API via overpass-rust v.0.5.0",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-29T11:58:17Z",
+      "timestamp_osm_base": "2026-12-30T11:31:35Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -499,8 +499,11 @@
           "harassment_prevention": "ask_angela",
           "name": "3 P’tits Pois",
           "opening_hours": "Mo-We,Fr 10:00-19:30; Th 10:00-13:00,15:00-19:30; Sa 10:00-19:00",
+          "operator": "GRAP",
+          "operator:type": "cooperative",
           "organic": "only",
           "phone": "+33 9 54 18 54 64",
+          "ref:FR:SIRET": "79005857200054",
           "shop": "convenience",
           "website": "https://www.3ptitspois.fr/"
         }
@@ -1359,10 +1362,15 @@
         "tags": {
           "check_date": "2025-03-06",
           "check_date:opening_hours": "2025-03-06",
+          "contact:housenumber": "51",
+          "contact:street": "Rue Victor Hugo",
           "name": "Momie Mangas",
           "opening_hours": "Mo-Sa 10:00-19:00",
+          "phone": "+33 4 78 37 04 92",
           "ref:FR:SIRET": "48486260200048",
-          "shop": "books"
+          "ref:vatin": "FR68484862602",
+          "shop": "books",
+          "website": "https://quoide9.momie.fr/nos-librairies/momie-lyon/momie-mangas-lyon/"
         }
       },
       {
@@ -2329,6 +2337,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-29T12:00:02.949Z",
+  "fetchedAt": "2026-12-30T11:33:51.053Z",
   "staleDataWarning": true
 }

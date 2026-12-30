@@ -283,7 +283,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-27T10:58:51Z",
+      "timestamp_osm_base": "2026-12-30T11:36:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
       "note": "Served by backend: Overpass3"
     },
@@ -312,23 +312,21 @@
       {
         "type": "node",
         "id": 1925388482,
-        "lat": 45.8198702,
-        "lon": 1.2658167,
+        "lat": 45.819888,
+        "lon": 1.2658543,
         "tags": {
           "addr:city": "Limoges",
           "addr:housenumber": "6",
           "addr:postcode": "87000",
           "addr:street": "Place Paul Parbelle",
-          "instagram": "https://www.instagram.com/patisserie_le_baccara/?hl=fr",
-          "name": "Le Baccara",
+          "contact:facebook": "https://www.facebook.com/p/GrainCopains-61562941547758/",
+          "name": "Grain&Copains",
           "opening_hours": "Tu-Sa 06:30-19:30; Su 06:30-13:00",
           "pastry": "yes",
           "phone": "+33 5 55 30 77 71",
-          "ref:FR:NAF": "1071C",
-          "ref:FR:SIREN": "894351279",
-          "ref:FR:SIRET": "89435127900019",
+          "ref:FR:NAF": "10.71C",
           "shop": "bakery",
-          "source": "INSEE - 2025-01"
+          "was:name": "Le Baccara"
         }
       },
       {
@@ -1381,6 +1379,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-29T12:00:02.949Z",
+  "fetchedAt": "2026-12-30T11:33:51.053Z",
   "staleDataWarning": true
 }
