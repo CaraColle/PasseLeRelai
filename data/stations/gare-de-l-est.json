@@ -323,7 +323,7 @@
     "version": 0.6,
     "generator": "Overpass API via overpass-rust v.0.5.0",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-30T11:32:36Z",
+      "timestamp_osm_base": "2026-12-31T11:54:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -5062,15 +5062,16 @@
         "lon": 2.3690408,
         "tags": {
           "branch": "Kelbongoo",
-          "check_date": "2026-11-15",
+          "check_date": "2026-12-31",
           "check_date:opening_hours": "2026-11-15",
           "contact:city": "Paris",
           "contact:housenumber": "3 bis",
           "contact:postcode": "75010",
           "contact:street": "Rue Bichat",
+          "contact:website": "https://www.pribon.org/magasin/bichat",
           "internet_access": "no",
           "level": "0",
-          "name": "PRIBON Bichat",
+          "name": "Pribon Bichat",
           "opening_hours": "Tu-Sa 10:00-20:00",
           "organic": "only",
           "phone": "+33 1 89 71 99 75",
@@ -5078,7 +5079,6 @@
           "shop": "convenience",
           "stroller": "yes",
           "toilets": "no",
-          "website": "http://pribon.org",
           "wheelchair": "yes"
         }
       },
@@ -6613,7 +6613,7 @@
         "lat": 48.8695041,
         "lon": 2.3691319,
         "tags": {
-          "check_date": "2026-06-27",
+          "check_date": "2026-12-31",
           "contact:city": "Paris",
           "contact:email": "librairielesnouveautes@gmail.com",
           "contact:housenumber": "45 bis",
@@ -9983,6 +9983,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-30T11:33:51.053Z",
+  "fetchedAt": "2026-12-31T11:56:10.059Z",
   "staleDataWarning": true
 }

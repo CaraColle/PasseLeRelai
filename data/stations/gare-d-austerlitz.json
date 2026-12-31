@@ -263,7 +263,7 @@
     "version": 0.6,
     "generator": "Overpass API via overpass-rust v.0.5.0",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-30T11:32:36Z",
+      "timestamp_osm_base": "2026-12-31T11:54:36Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -3725,11 +3725,21 @@
         "lat": 48.8428913,
         "lon": 2.3528357,
         "tags": {
-          "check_date": "2025-06-21",
+          "addr:floor": "0",
+          "addr:housenumber": "48",
+          "addr:street": "Rue de la Clef",
+          "check_date": "2026-12-30",
+          "contact:phone": "+33 1 47 07 28 19; +33 6 22 88 47 72",
+          "email": "latelierdemonge@yahoo.fr",
+          "level": "0",
           "name": "L'Atelier de Monge",
           "opening_hours": "Fr-We 07:00-20:00",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
           "ref:FR:SIRET": "82200690400012",
-          "shop": "bakery"
+          "shop": "bakery",
+          "wheelchair": "yes"
         }
       },
       {
@@ -3894,7 +3904,7 @@
         "lat": 48.848898,
         "lon": 2.3540614,
         "tags": {
-          "books": "detective_fiction",
+          "books": "crime",
           "check_date": "2025-06-20",
           "name": "L'Amour du Noir",
           "opening_hours": "12:00-19:00",
@@ -4989,6 +4999,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-30T11:33:51.053Z",
+  "fetchedAt": "2026-12-31T11:56:10.059Z",
   "staleDataWarning": true
 }

@@ -273,10 +273,11 @@
   },
   "shops": {
     "version": 0.6,
-    "generator": "Overpass API via overpass-rust v.0.5.0",
+    "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-30T11:33:36Z",
-      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+      "timestamp_osm_base": "2026-12-31T11:55:39Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "note": "Served by backend: Overpass8"
     },
     "elements": [
       {
@@ -1651,7 +1652,10 @@
         "lat": 48.5837879,
         "lon": 7.7373344,
         "tags": {
+          "check_date": "2026-12-29",
           "name": "Aux 4 Saisons",
+          "opening_hours": "08:30-21:00",
+          "phone": "+33 3 88 32 74 04",
           "ref:FR:SIRET": "48809380800019",
           "shop": "convenience",
           "survey:date": "2025-08-11",
@@ -1787,6 +1791,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-30T11:33:51.053Z",
+  "fetchedAt": "2026-12-31T11:56:10.059Z",
   "staleDataWarning": true
 }
