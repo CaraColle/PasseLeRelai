@@ -267,7 +267,7 @@
     "version": 0.6,
     "generator": "Overpass API via overpass-rust v.0.5.0",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-31T11:54:36Z",
+      "timestamp_osm_base": "2027-01-01T12:09:09Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -293,7 +293,7 @@
         "lat": 47.2174272,
         "lon": -1.5521577,
         "tags": {
-          "check_date": "2026-02-16",
+          "check_date": "2026-12-31",
           "contact:city": "Nantes",
           "contact:housenumber": "12",
           "contact:phone": "+33 2 40 35 58 78",
@@ -660,7 +660,7 @@
         "lat": 47.2172793,
         "lon": -1.5528855,
         "tags": {
-          "check_date": "2026-02-16",
+          "check_date": "2026-12-31",
           "check_date:opening_hours": "2023-04-15",
           "contact:housenumber": "7",
           "contact:street": "Rue Beau Soleil",
@@ -1709,11 +1709,32 @@
       },
       {
         "type": "node",
+        "id": 5978409012,
+        "lat": 47.2170337,
+        "lon": -1.5498793,
+        "tags": {
+          "check_date": "2026-12-31",
+          "check_date:opening_hours": "2026-12-31",
+          "contact:housenumber": "3",
+          "contact:instagram": "dpdelices",
+          "contact:phone": "+33 6 05 54 15 01",
+          "contact:street": "Rue Prémion",
+          "name": "DP Délices",
+          "opening_hours": "Tu-Sa 10:00-21:00",
+          "shop": "convenience",
+          "start_date": "2026-08-28",
+          "was:name": "L'épi du fermier",
+          "was:shop": "convenience",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
         "id": 5978409271,
         "lat": 47.2169735,
         "lon": -1.5502339,
         "tags": {
-          "check_date": "2026-07-14",
+          "check_date": "2026-12-31",
           "check_date:opening_hours": "2026-07-14",
           "contact:email": "listesratures.librairie@gmail.com",
           "contact:housenumber": "4",
@@ -2000,7 +2021,7 @@
         "lon": -1.5500745,
         "tags": {
           "charity": "yes",
-          "check_date": "2026-07-14",
+          "check_date": "2026-12-31",
           "check_date:opening_hours": "2024-10-20",
           "contact:email": "nantes.ecologie@free.fr",
           "contact:facebook": "nantesecologie",
@@ -2497,6 +2518,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-31T11:56:10.059Z",
+  "fetchedAt": "2027-01-01T12:10:54.983Z",
   "staleDataWarning": true
 }

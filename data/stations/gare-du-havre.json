@@ -243,9 +243,9 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-24T04:09:44Z",
+      "timestamp_osm_base": "2027-01-01T12:12:10Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-      "note": "Served by backend: Overpass1"
+      "note": "Served by backend: Overpass2"
     },
     "elements": [
       {
@@ -1045,20 +1045,64 @@
         "lat": 49.5000983,
         "lon": 0.1277852,
         "tags": {
+          "access": "private",
           "addr:city": "Le Havre",
           "addr:housenumber": "145",
           "addr:postcode": "76600",
           "addr:street": "Rue Maréchal Joffre",
-          "check_date": "2026-12-19",
+          "bulk_purchase": "yes",
+          "check_date": "2026-12-27",
           "contact:email": "contact@lamouette-coop.fr",
+          "contact:facebook": "LaMouette.epicerie.coop.havraise",
+          "contact:instagram": "magasin.cooperatif.lh",
           "contact:phone": "+33 9 51 21 13 53",
-          "description": "Magasin coopératif autogéré",
+          "contact:website": "https://www.lamouette-coop.fr/",
+          "contact:youtube": "@lamouetteepiceriecoopLH",
+          "description": "La Mouette c'est un magasin coopératif et participatif, co-crée et co-géré par ses membres",
           "name": "La Mouette",
           "opening_hours": "Tu-Fr 16:30-19:15; We 12:00-19:15; Sa 10:00-12:45",
+          "operator": "SAS La Mouette",
           "operator:type": "cooperative",
+          "organic": "yes",
           "ref:FR:SIRET": "88046066200039",
           "shop": "convenience",
-          "website": "https://www.lamouette-coop.fr/"
+          "start_date": "2022-02-02"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14525531448,
+        "lat": 49.494518,
+        "lon": 0.1115611,
+        "tags": {
+          "check_date": "2026-12-27",
+          "contact:city": "Le Havre",
+          "contact:facebook": "https://www.facebook.com/p/TN-%C3%A8picerie-61585480447806/",
+          "contact:housenumber": "14",
+          "contact:postcode": "76600",
+          "contact:street": "Rue Casimir Périer",
+          "name": "Tn épicerie",
+          "ref:FR:SIRET": "99181030000012",
+          "shop": "convenience"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14525768453,
+        "lat": 49.4979772,
+        "lon": 0.1159271,
+        "tags": {
+          "check_date": "2026-12-27",
+          "contact:city": "Le Havre",
+          "contact:housenumber": "110",
+          "contact:instagram": "entre_les_mots_lh",
+          "contact:postcode": "76600",
+          "contact:street": "Avenue René Coty",
+          "name": "Entre les mots",
+          "opening_hours": "Tu-Sa 10:00-19:00",
+          "ref:FR:SIRET": "13208552300018",
+          "shop": "books",
+          "was:name": "Havre de savoir"
         }
       },
       {
@@ -1093,6 +1137,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-31T11:56:10.059Z",
+  "fetchedAt": "2027-01-01T12:10:54.983Z",
   "staleDataWarning": true
 }

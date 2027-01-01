@@ -227,9 +227,9 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-23T11:04:51Z",
+      "timestamp_osm_base": "2027-01-01T12:12:10Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-      "note": "Served by backend: Overpass1"
+      "note": "Served by backend: Overpass2"
     },
     "elements": [
       {
@@ -302,10 +302,10 @@
           "brand": "World Market",
           "brand:wikidata": "Q5174750",
           "brand:wikipedia": "en:Cost Plus World Market",
-          "check_date": "2025-11-15",
+          "check_date": "2026-12-02",
           "name": "World Market",
           "official_name": "Cost Plus World Market",
-          "panoramax": "900e55fd-9b76-4191-92dd-ee6699431c5e",
+          "panoramax": "176a0c10-985b-4e06-8b6a-d2ebb2164ba0",
           "ref:FR:SIRET": "93005585000018",
           "shop": "convenience",
           "source": "survey",
@@ -458,12 +458,13 @@
           "addr:housenumber": "4",
           "addr:postcode": "38000",
           "addr:street": "Place de la Gare",
-          "check_date": "2026-03-07",
+          "check_date": "2026-12-03",
           "check_date:opening_hours": "2026-03-07",
           "indoor_seating": "no",
           "name": "L'Arrêt Gourmand",
           "opening_hours": "Mo-Fr 07:00-19:00",
           "outdoor_seating": "yes",
+          "panoramax": "1cb9b60a-1f17-4408-8cb8-280a1ed5eb24",
           "pastry": "yes",
           "phone": "+33 4 76 87 34 17",
           "ref:FR:SIRET": "98367615600018",
@@ -686,7 +687,7 @@
           "delivery": "yes",
           "elevator": "yes",
           "name": "Librairie Papeterie Arthaud",
-          "opening_hours": "Mo-Sa 10:00-19:00; 2026 Dec 21-23 09:45-19:30; 2026 Dec 24 09:45-18:00; 2026 Dec 25 off",
+          "opening_hours": "Mo-Sa 10:00-19:00; 2027 Jan 01 off",
           "payment:cash": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -820,11 +821,11 @@
         "lat": 45.1903569,
         "lon": 5.7166093,
         "tags": {
-          "check_date": "2026-12-18",
+          "check_date": "2026-12-02",
           "check_date:opening_hours": "2026-12-18",
           "name": "Supérette de la gare",
           "opening_hours": "Mo-Su 08:00-01:00",
-          "panoramax": "65ebf548-7aee-4fe1-8640-40ffa8254244",
+          "panoramax": "1b8a88fc-d6ad-4d20-9437-1f0888cda31c",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
           "shop": "convenience",
@@ -870,9 +871,10 @@
         "lat": 45.1882785,
         "lon": 5.7165421,
         "tags": {
-          "check_date": "2026-04-21",
+          "check_date": "2026-12-02",
           "name": "Jum's shop",
           "opening_hours": "Mo-Su 18:00-06:00",
+          "panoramax": "1d3287a4-05b1-4863-bc33-e7a95acbb8bd",
           "phone": "+33 4 56 45 14 45",
           "ref:FR:SIRET": "85002843200019",
           "shop": "convenience",
@@ -886,9 +888,10 @@
         "lat": 45.1882615,
         "lon": 5.7168363,
         "tags": {
-          "check_date": "2026-04-06",
+          "check_date": "2026-12-02",
           "name": "Tropical Food",
           "opening_hours": "Mo-Su 09:00-22:00",
+          "panoramax": "3ecd908c-0417-4954-abe3-2ba37557b782",
           "ref:FR:SIRET": "75238581500010",
           "shop": "convenience",
           "source": "survey",
@@ -1150,17 +1153,6 @@
       },
       {
         "type": "node",
-        "id": 2344376426,
-        "lat": 45.1913829,
-        "lon": 5.7209212,
-        "tags": {
-          "name": "World Market",
-          "shop": "convenience",
-          "source": "survey"
-        }
-      },
-      {
-        "type": "node",
         "id": 2361487673,
         "lat": 45.1911082,
         "lon": 5.7247602,
@@ -1196,18 +1188,6 @@
           "shop": "convenience",
           "source": "survey",
           "wheelchair": "yes"
-        }
-      },
-      {
-        "type": "node",
-        "id": 2364324777,
-        "lat": 45.1902641,
-        "lon": 5.7216665,
-        "tags": {
-          "check_date:opening_hours": "2026-07-25",
-          "name": "PopShop",
-          "opening_hours:signed": "no",
-          "shop": "convenience"
         }
       },
       {
@@ -1693,9 +1673,10 @@
         "lat": 45.188047,
         "lon": 5.717172,
         "tags": {
-          "check_date": "2026-04-21",
+          "check_date": "2026-12-02",
           "check_date:opening_hours": "2023-05-27",
           "name": "Mama Africa",
+          "panoramax": "463d0dc4-d490-42a4-821b-a7764b947fa1",
           "shop": "convenience",
           "source": "survey",
           "wheelchair": "no"
@@ -1851,10 +1832,11 @@
         "lat": 45.1881645,
         "lon": 5.7184576,
         "tags": {
-          "check_date": "2026-12-16",
+          "check_date": "2026-12-02",
           "check_date:opening_hours": "2026-12-16",
           "name": "Le magasin Elioss",
           "opening_hours:signed": "no",
+          "panoramax": "c86c3ec5-7cee-4769-8f70-c173efc33fb6",
           "ref:FR:SIRET": "89961058800043",
           "shop": "convenience",
           "wheelchair": "no"
@@ -2284,13 +2266,14 @@
           "addr:postcode": "38000",
           "addr:street": "Cours Berriat",
           "bulk_purchase": "yes",
-          "check_date": "2026-03-21",
+          "check_date": "2026-12-04",
           "check_date:opening_hours": "2026-03-21",
           "diet:halal": "yes",
           "diet:kosher": "yes",
           "name": "Le Petit Ravito",
           "opening_hours": "Mo 15:00-19:00; Tu-Sa 09:30-14:00,15:00-19:00",
           "organic": "yes",
+          "panoramax": "f729ed59-5609-4c0a-9b08-c6a903b5490e",
           "payment:credit_cards": "yes",
           "payment:debit_cards": "yes",
           "phone": "+33 4 76 09 75 37",
@@ -2362,7 +2345,7 @@
           "addr:housenumber": "54 bis",
           "addr:postcode": "38000",
           "addr:street": "Rue Abbé Grégoire",
-          "check_date": "2026-12-12",
+          "check_date": "2026-12-28",
           "contact:email": "contact@lepaindescairns.fr",
           "indoor_seating": "no",
           "level": "0",
@@ -2855,6 +2838,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-31T11:56:10.059Z",
+  "fetchedAt": "2027-01-01T12:10:54.983Z",
   "staleDataWarning": true
 }

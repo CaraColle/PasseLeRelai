@@ -271,9 +271,9 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-      "timestamp_osm_base": "2026-12-31T11:58:44Z",
+      "timestamp_osm_base": "2026-12-25T01:16:20Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-      "note": "Served by backend: Overpass8"
+      "note": "Served by backend: Overpass1"
     },
     "elements": [
       {
@@ -546,19 +546,13 @@
       {
         "type": "node",
         "id": 3893275634,
-        "lat": 47.4717059,
-        "lon": -0.5554927,
+        "lat": 47.471692,
+        "lon": -0.5554972,
         "tags": {
-          "check_date": "2026-12-27",
-          "contact:housenumber": "62",
-          "contact:street": "Rue Baudrière",
-          "name": "Itinérances",
-          "opening_hours": "Mo 14:00-19:00; Tu-Sa 10:00-19:00",
-          "phone": "+33 2 41 77 36 47",
+          "check_date": "2023-11-15",
+          "name": "Itinérance",
           "ref:FR:SIRET": "52903914100013",
-          "ref:vatin": "FR40529039141",
-          "shop": "books",
-          "website": "https://www.librairie-itinerances.fr/"
+          "shop": "books"
         }
       },
       {
@@ -1359,6 +1353,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-31T11:56:10.059Z",
+  "fetchedAt": "2027-01-01T12:10:54.983Z",
   "staleDataWarning": true
 }
