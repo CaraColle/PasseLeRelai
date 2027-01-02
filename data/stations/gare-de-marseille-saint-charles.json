@@ -239,7 +239,7 @@
     "version": 0.6,
     "generator": "Overpass API via overpass-rust v.0.5.0",
     "osm3s": {
-      "timestamp_osm_base": "2027-01-01T12:09:09Z",
+      "timestamp_osm_base": "2027-01-02T11:03:35Z",
       "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -1234,8 +1234,14 @@
         "lat": 43.3000265,
         "lon": 5.3879329,
         "tags": {
+          "contact:housenumber": "51",
+          "contact:street": "Boulevard de la Libération - Général de Monsabert",
           "email": "contact@transit-librairie.org",
           "name": "Librairie Transit",
+          "opening_hours": "Tu-Sa 13:00-19:00",
+          "phone": "+33 4 86 77 10 69",
+          "ref:FR:SIRET": "53766979800010",
+          "ref:vatin": "FR92537669798",
           "shop": "books",
           "website": "https://transit-librairie.org/"
         }
@@ -1520,7 +1526,7 @@
           "cuisine": "sandwich",
           "delivery": "yes",
           "name": "Monop'",
-          "opening_hours": "Mo-Sa 07:30-23:00; Su 08:30-23:00; 2027 Jan 01 08:00-22:00",
+          "opening_hours": "Mo-Sa 07:30-23:00; Su 08:30-23:00",
           "payment:american_express": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -2906,7 +2912,7 @@
           "cuisine": "sandwich",
           "delivery": "yes",
           "name": "Monop'",
-          "opening_hours": "Mo-Th 07:30-22:00; Fr-Sa 07:30-23:00; Su 08:30-22:00; 2027 Jan 01 08:00-20:00",
+          "opening_hours": "Mo-Th 07:30-22:00; Fr-Sa 07:30-23:00; Su 08:30-22:00",
           "payment:american_express": "yes",
           "payment:contactless": "yes",
           "payment:credit_cards": "yes",
@@ -3776,6 +3782,6 @@
       }
     ]
   },
-  "fetchedAt": "2027-01-01T12:10:54.983Z",
+  "fetchedAt": "2027-01-02T11:05:20.710Z",
   "staleDataWarning": true
 }
